@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIST Akşam Sinyal & Karne Bülteni</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --pos: #22c55e;
+      --warn: #eab308;
+      --neg: #ef4444;
+      --border: #334155;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 16px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 {
+      margin: 0 0 6px 0;
+      font-size: 1.35rem;
+    }
+    .meta {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 14px;
+    }
+    .box-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      margin: 0 0 8px 0;
+      color: var(--accent);
+    }
+    .stock-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+      margin-bottom: 12px;
+    }
+    .stock-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .symbol {
+      font-size: 1.1rem;
+      font-weight: 700;
+    }
+    .prob {
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      background: rgba(56, 189, 248, 0.15);
+      color: var(--accent);
+    }
+    .prob.high {
+      background: rgba(34, 197, 94, 0.18);
+      color: var(--pos);
+    }
+    .prob.low {
+      background: rgba(239, 68, 68, 0.16);
+      color: #fca5a5;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 8px;
+      font-size: 0.8rem;
+    }
+    .badge {
+      background: rgba(148, 163, 184, 0.14);
+      color: var(--text);
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+    .badge.kap {
+      background: rgba(234, 179, 8, 0.2);
+      color: #fde047;
+      font-weight: 600;
+    }
+    .comment {
+      font-size: 0.9rem;
+      color: #e2e8f0;
+      margin: 0;
+    }
+    ul.scorecard-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.9rem;
+    }
+    ul.scorecard-list li {
+      margin-bottom: 6px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>BIST Akşam Bülteni (21:00 TSİ)</h1>
+      <div class="meta" id="meta-info">Yükleniyor...</div>
+    </header>
+
+    <section class="box">
+      <div class="box-title">Makro & Piyasa Bağlamı</div>
+      <div id="macro-text" style="font-size:0.9rem;">Veri bekleniyor...</div>
+    </section>
+
+    <section class="box">
+      <div class="box-title">Dünkü Tahminlerin Performans Karnesi</div>
+      <ul class="scorecard-list" id="scorecard-list">
+        <li>Henüz karne verisi eklenmedi.</li>
+      </ul>
+    </section>
+
+    <section id="signals-container"></section>
+  </div>
+
+  <script>
+    async function loadReport() {
+      const res = await fetch("./latest_signal.json?t=" + Date.now());
+      const data = await res.json();
+
+      const wf = data.walk_forward_summary || {};
+      const wfText = wf.mean_roc_auc != null
+        ? ` | WF ROC-AUC: ${wf.mean_roc_auc}`
+        : "";
+      document.getElementById("meta-info").textContent =
+        `Veri Tarihi: ${data.as_of_date} | Endeks: ${data.benchmark}${wfText}`;
+
+      document.getElementById("macro-text").textContent =
+        data.macro_context || "Makro özet bulunamadı.";
+
+      const scList = document.getElementById("scorecard-list");
+      const scItems = data.yesterday_scorecard || [];
+      if (scItems.length > 0) {
+        scList.innerHTML = scItems.map(line => `<li>${line}</li>`).join("");
+      } else {
+        scList.innerHTML = "<li>Bir sonraki işlem günü kapanışında dünkü tahminlerin gün içi en yüksek yükseliş ve kapanış karnesi burada görünecek.</li>";
+      }
+
+      const container = document.getElementById("signals-container");
+      const signals = data.signals || [];
+      container.innerHTML = signals.map(s => {
+        const pct = (s.prob_up_t1 * 100).toFixed(1);
+        const probClass = s.prob_up_t1 >= 0.55 ? "high" : (s.prob_up_t1 <= 0.35 ? "low" : "");
+        const kapBadge = s.has_kap_event ? `<span class="badge kap">KAP Aktif</span>` : "";
+        return `
+          <article class="stock-card">
+            <div class="stock-top">
+              <span class="symbol">${s.symbol}</span>
+              <span class="prob ${probClass}">T+1 Yükseliş: %${pct}</span>
+            </div>
+            <div class="badges">
+              ${kapBadge}
+              <span class="badge">Kapanış: ${s.close}</span>
+              <span class="badge">1G: ${s.ret_1d >= 0 ? "+" : ""}${s.ret_1d}%</span>
+              <span class="badge">RSI(14): ${s.rsi_14}</span>
+              <span class="badge">Haber Tonu: ${s.news_sentiment >= 0 ? "+" : ""}${s.news_sentiment}</span>
+            </div>
+            <p class="comment">${s.commentary}</p>
+          </article>
+        `;
+      }).join("");
+    }
+
+    loadReport().catch(err => {
+      document.getElementById("meta-info").textContent = "latest_signal.json okunamadı: " + err.message;
+    });
+  </script>
+</body>
+</html>
