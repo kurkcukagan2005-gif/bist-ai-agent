@@ -1,112 +1,112 @@
 {
   "windows_count": 15,
-  "mean_roc_auc": 0.5086,
-  "mean_brier": 0.2414,
+  "mean_roc_auc": 0.5192,
+  "mean_brier": 0.2395,
   "windows": [
     {
       "test_start": "2023-01-11",
       "test_end": "2023-04-13",
-      "rows": 315,
-      "roc_auc": 0.4988,
-      "brier": 0.238
+      "rows": 252,
+      "roc_auc": 0.4906,
+      "brier": 0.2387
     },
     {
       "test_start": "2023-04-14",
       "test_end": "2023-07-19",
-      "rows": 315,
-      "roc_auc": 0.4992,
-      "brier": 0.2454
+      "rows": 252,
+      "roc_auc": 0.5414,
+      "brier": 0.2529
     },
     {
       "test_start": "2023-07-20",
       "test_end": "2023-10-17",
-      "rows": 315,
-      "roc_auc": 0.4947,
-      "brier": 0.2409
+      "rows": 252,
+      "roc_auc": 0.5188,
+      "brier": 0.2326
     },
     {
       "test_start": "2023-10-18",
       "test_end": "2024-01-15",
-      "rows": 315,
-      "roc_auc": 0.5526,
-      "brier": 0.2289
+      "rows": 252,
+      "roc_auc": 0.4997,
+      "brier": 0.2381
     },
     {
       "test_start": "2024-01-16",
       "test_end": "2024-04-17",
-      "rows": 315,
-      "roc_auc": 0.4774,
-      "brier": 0.2555
+      "rows": 252,
+      "roc_auc": 0.4869,
+      "brier": 0.2571
     },
     {
       "test_start": "2024-04-18",
       "test_end": "2024-07-23",
-      "rows": 315,
-      "roc_auc": 0.5225,
-      "brier": 0.2306
+      "rows": 252,
+      "roc_auc": 0.554,
+      "brier": 0.2294
     },
     {
       "test_start": "2024-07-24",
       "test_end": "2024-10-21",
-      "rows": 315,
-      "roc_auc": 0.5152,
-      "brier": 0.2416
+      "rows": 252,
+      "roc_auc": 0.5474,
+      "brier": 0.2363
     },
     {
       "test_start": "2024-10-22",
       "test_end": "2025-01-20",
-      "rows": 315,
-      "roc_auc": 0.5136,
-      "brier": 0.2301
+      "rows": 252,
+      "roc_auc": 0.5497,
+      "brier": 0.2277
     },
     {
       "test_start": "2025-01-21",
       "test_end": "2025-04-21",
-      "rows": 315,
-      "roc_auc": 0.4855,
-      "brier": 0.2475
+      "rows": 252,
+      "roc_auc": 0.517,
+      "brier": 0.2468
     },
     {
       "test_start": "2025-04-22",
       "test_end": "2025-07-25",
-      "rows": 315,
-      "roc_auc": 0.5062,
-      "brier": 0.25
+      "rows": 252,
+      "roc_auc": 0.4861,
+      "brier": 0.252
     },
     {
       "test_start": "2025-07-28",
       "test_end": "2025-10-22",
-      "rows": 315,
-      "roc_auc": 0.5949,
-      "brier": 0.2248
+      "rows": 252,
+      "roc_auc": 0.6018,
+      "brier": 0.2184
     },
     {
       "test_start": "2025-10-23",
       "test_end": "2026-01-21",
-      "rows": 315,
-      "roc_auc": 0.4812,
-      "brier": 0.2328
+      "rows": 252,
+      "roc_auc": 0.4783,
+      "brier": 0.2336
     },
     {
       "test_start": "2026-01-22",
       "test_end": "2026-04-21",
-      "rows": 315,
-      "roc_auc": 0.4835,
-      "brier": 0.2472
+      "rows": 252,
+      "roc_auc": 0.4997,
+      "brier": 0.2406
     },
     {
       "test_start": "2026-04-22",
       "test_end": "2026-07-28",
-      "rows": 315,
-      "roc_auc": 0.4665,
-      "brier": 0.2556
+      "rows": 252,
+      "roc_auc": 0.4869,
+      "brier": 0.2417
     },
     {
       "test_start": "2026-07-29",
       "test_end": "2026-10-23",
-      "rows": 315,
-      "roc_auc": 0.5366,
-      "brier": 0.2517
+      "rows": 252,
+      "roc_auc": 0.5292,
+      "brier": 0.2465
     }
   ]
 }

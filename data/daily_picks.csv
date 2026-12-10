@@ -1,4 +1,4 @@
 signal_date,rank,symbol,ref_close,prob_up_t1,news_sentiment,has_kap_event,macro_sentiment,target_date,intraday_high,next_close,max_intraday_up_pct,close_ret_pct
-2026-12-10,1,ASELS.IS,350.0,0.3494,0.2,1,-0.042,,,,,
-2026-12-10,2,THYAO.IS,314.0,0.3428,0.0,0,-0.042,,,,,
-2026-12-10,3,KCHOL.IS,183.2,0.323,0.115,1,-0.042,,,,,
+2026-12-10,1,THYAO.IS,314.0,0.4967,0.0,0,-0.035,,,,,
+2026-12-10,2,ASELS.IS,350.0,0.3602,0.2,1,-0.035,,,,,
+2026-12-10,3,KCHOL.IS,183.2,0.3169,0.115,1,-0.035,,,,,

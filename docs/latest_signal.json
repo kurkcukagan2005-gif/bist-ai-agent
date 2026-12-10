@@ -1,33 +1,20 @@
 {
-  "generated_at_utc": "2026-12-10T19:05:33.517874+00:00",
+  "generated_at_utc": "2026-12-10T19:20:42.856591+00:00",
   "as_of_date": "2026-12-10",
   "benchmark": "XU100.IS",
-  "macro_context": "Politika/enflasyon gündemi aktif (karışık/dengeli, ort. skor -0.05): Trump'ın itirazlarına rağmen Fed'den faiz artışı kararı - BBC | 10 Aralık 2026 Piyasa Kapanışı: BIST 100 %0,25 yükseldi, dolar 51,0902 ₺, gram altın 6.160 - Aposto | Merkez Bankası faiz kararı açıklandı! 2026 TCMB PPK Aralık ayı faiz kararı ne oldu? - Bigpara",
+  "macro_context": "Politika/enflasyon gündemi aktif (karışık/dengeli, ort. skor -0.04): Trump'ın itirazlarına rağmen Fed'den faiz artışı kararı - BBC | Fed yılı faiz artışıyla kapattı - Bloomberght | Ülke ülke dünyada asgari ücret nasıl belirleniyor? - Gazete Oksijen",
   "yesterday_scorecard": [
-    "Henüz değerlendirilecek geçmiş akşam tahmini bulunmuyor."
+    "Bugün için sonuçlanan dünkü tahmin kaydı henüz oluşmadı."
   ],
   "realized_performance": {
     "settled_count": 0
   },
   "walk_forward_summary": {
     "windows_count": 15,
-    "mean_roc_auc": 0.5086,
-    "mean_brier": 0.2414
+    "mean_roc_auc": 0.5192,
+    "mean_brier": 0.2395
   },
   "signals": [
-    {
-      "symbol": "ASELS.IS",
-      "close": 350.0,
-      "ret_1d": 0.0,
-      "rsi_14": 57.8,
-      "news_count": 3,
-      "news_sentiment": 0.2,
-      "has_kap_event": 1,
-      "macro_sentiment": -0.042,
-      "macro_policy_flag": 1,
-      "prob_up_t1": 0.3494,
-      "commentary": "T+1 yükseliş olasılığı %34.9 (temkinli/düşük olasılık bandı); KAP/olay sinyali tespit edildi, hisse haber tonu +0.20; makro gündem baskısı/hassasiyeti (-0.04) BIST geneliyle birlikte izlenmeli."
-    },
     {
       "symbol": "THYAO.IS",
       "close": 314.0,
@@ -36,10 +23,23 @@
       "news_count": 1,
       "news_sentiment": 0.0,
       "has_kap_event": 0,
-      "macro_sentiment": -0.042,
+      "macro_sentiment": -0.035,
       "macro_policy_flag": 1,
-      "prob_up_t1": 0.3428,
-      "commentary": "T+1 yükseliş olasılığı %34.3 (temkinli/düşük olasılık bandı); hisse özelinde belirgin yeni KAP/haber tonu yok; makro gündem baskısı/hassasiyeti (-0.04) BIST geneliyle birlikte izlenmeli."
+      "prob_up_t1": 0.4967,
+      "commentary": "T+1 yükseliş olasılığı %49.7 (nötr/kararsız bant); hisse özelinde belirgin yeni KAP/haber tonu yok; makro gündem baskısı/hassasiyeti (-0.04) BIST geneliyle birlikte izlenmeli."
+    },
+    {
+      "symbol": "ASELS.IS",
+      "close": 350.0,
+      "ret_1d": 0.0,
+      "rsi_14": 57.8,
+      "news_count": 3,
+      "news_sentiment": 0.2,
+      "has_kap_event": 1,
+      "macro_sentiment": -0.035,
+      "macro_policy_flag": 1,
+      "prob_up_t1": 0.3602,
+      "commentary": "T+1 yükseliş olasılığı %36.0 (temkinli/düşük olasılık bandı); KAP/olay sinyali tespit edildi, hisse haber tonu +0.20; makro gündem baskısı/hassasiyeti (-0.04) BIST geneliyle birlikte izlenmeli."
     },
     {
       "symbol": "KCHOL.IS",
@@ -49,10 +49,10 @@
       "news_count": 3,
       "news_sentiment": 0.115,
       "has_kap_event": 1,
-      "macro_sentiment": -0.042,
+      "macro_sentiment": -0.035,
       "macro_policy_flag": 1,
-      "prob_up_t1": 0.323,
-      "commentary": "T+1 yükseliş olasılığı %32.3 (temkinli/düşük olasılık bandı); KAP/olay sinyali tespit edildi; makro gündem baskısı/hassasiyeti (-0.04) BIST geneliyle birlikte izlenmeli."
+      "prob_up_t1": 0.3169,
+      "commentary": "T+1 yükseliş olasılığı %31.7 (temkinli/düşük olasılık bandı); KAP/olay sinyali tespit edildi; makro gündem baskısı/hassasiyeti (-0.04) BIST geneliyle birlikte izlenmeli."
     },
     {
       "symbol": "AKBNK.IS",
@@ -62,23 +62,10 @@
       "news_count": 1,
       "news_sentiment": 0.0,
       "has_kap_event": 1,
-      "macro_sentiment": -0.042,
+      "macro_sentiment": -0.035,
       "macro_policy_flag": 1,
-      "prob_up_t1": 0.2548,
-      "commentary": "T+1 yükseliş olasılığı %25.5 (temkinli/düşük olasılık bandı); KAP/olay sinyali tespit edildi; makro gündem baskısı/hassasiyeti (-0.04) BIST geneliyle birlikte izlenmeli."
-    },
-    {
-      "symbol": "TUPRS.IS",
-      "close": 332.25,
-      "ret_1d": -1.77,
-      "rsi_14": 46.2,
-      "news_count": 2,
-      "news_sentiment": 0.55,
-      "has_kap_event": 1,
-      "macro_sentiment": -0.042,
-      "macro_policy_flag": 1,
-      "prob_up_t1": 0.2214,
-      "commentary": "T+1 yükseliş olasılığı %22.1 (temkinli/düşük olasılık bandı); KAP/olay sinyali tespit edildi, hisse haber tonu +0.55; makro gündem baskısı/hassasiyeti (-0.04) BIST geneliyle birlikte izlenmeli."
+      "prob_up_t1": 0.2237,
+      "commentary": "T+1 yükseliş olasılığı %22.4 (temkinli/düşük olasılık bandı); KAP/olay sinyali tespit edildi; makro gündem baskısı/hassasiyeti (-0.04) BIST geneliyle birlikte izlenmeli."
     }
   ]
 }
