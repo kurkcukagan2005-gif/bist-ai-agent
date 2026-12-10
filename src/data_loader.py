@@ -1,7 +1,9 @@
 from __future__ import annotations
 
+import json
 import re
 from datetime import datetime
+from pathlib import Path
 from urllib.parse import quote
 
 import feedparser
@@ -111,6 +113,76 @@ def _parse_rss_entries(rss_url: str, max_items: int = 25) -> list[tuple[datetime
             continue
         parsed.append((datetime(*published[:6]), title))
     return parsed
+
+
+def load_universe(universe_path: str | Path = "data/bist_universe.json") -> list[str]:
+    """Taranacak .IS hisse listesini JSON dosyasından yükler; yoksa varsayılana döner."""
+    path = Path(universe_path)
+    if path.exists():
+        data = json.loads(path.read_text(encoding="utf-8"))
+        tickers = data.get("tickers", [])
+        if tickers:
+            normalized = [
+                str(t).strip().upper() if str(t).strip().upper().endswith(".IS") else f"{str(t).strip().upper()}.IS"
+                for t in tickers
+                if str(t).strip()
+            ]
+            if normalized:
+                return list(dict.fromkeys(normalized))
+    return list(DEFAULT_TICKERS)
+
+
+def filter_liquid_candidates(
+    tickers: list[str],
+    max_candidates: int = 50,
+    min_avg_dollar_volume: float = 25_000_000.0,
+) -> list[str]:
+    """Son 1 aylık veriye bakarak likit ve güncel veri sunan en güçlü adayları seçer."""
+    clean_tickers = list(dict.fromkeys(tickers))
+    if len(clean_tickers) <= max_candidates:
+        return clean_tickers
+
+    raw = yf.download(
+        tickers=clean_tickers,
+        period="1mo",
+        interval="1d",
+        group_by="ticker",
+        auto_adjust=True,
+        progress=False,
+        threads=True,
+    )
+
+    if raw.empty:
+        return clean_tickers[:max_candidates]
+
+    scores: list[tuple[str, float]] = []
+    for sym in clean_tickers:
+        try:
+            if isinstance(raw.columns, pd.MultiIndex):
+                if sym not in raw.columns.get_level_values(0):
+                    continue
+                df = raw[sym].copy()
+            else:
+                df = raw.copy()
+
+            df = df.dropna(subset=["Close", "Volume"])
+            if len(df) < 10:
+                continue
+
+            avg_vol_proxy = float((df["Close"] * df["Volume"]).tail(15).mean())
+            lookback_idx = max(0, len(df) - 6)
+            prev_close = float(df["Close"].iloc[lookback_idx])
+            last_close = float(df["Close"].iloc[-1])
+            ret_5d = (last_close / prev_close - 1.0) if prev_close > 0 else 0.0
+
+            if avg_vol_proxy >= min_avg_dollar_volume:
+                scores.append((sym, avg_vol_proxy * (1.0 + max(ret_5d, -0.2))))
+        except Exception:
+            continue
+
+    scores.sort(key=lambda x: x[1], reverse=True)
+    selected = [sym for sym, _ in scores[:max_candidates]]
+    return selected if selected else clean_tickers[:max_candidates]
 
 
 def fetch_ohlcv(

@@ -8,10 +8,11 @@ import pandas as pd
 
 from src.data_loader import (
     BENCHMARK_TICKER,
-    DEFAULT_TICKERS,
     fetch_macro_news,
     fetch_ohlcv,
     fetch_stock_news,
+    filter_liquid_candidates,
+    load_universe,
 )
 from src.evaluate import (
     log_predictions,
@@ -129,10 +130,15 @@ def build_stock_commentary(row: pd.Series) -> str:
 
 def run_pipeline(
     tickers: list[str] | None = None,
+    universe_path: str | Path = "data/bist_universe.json",
+    max_candidates: int = 50,
+    top_k: int = 10,
     output_json: str | Path = "docs/latest_signal.json",
     run_wf: bool = True,
 ) -> dict:
-    symbols = tickers or DEFAULT_TICKERS
+    raw_universe = tickers or load_universe(universe_path)
+    symbols = filter_liquid_candidates(raw_universe, max_candidates=max_candidates)
+
     stocks_df, bench_df = fetch_ohlcv(
         tickers=symbols, benchmark=BENCHMARK_TICKER, period="6y"
     )
@@ -167,10 +173,11 @@ def run_pipeline(
     live_enriched["prob_up_t1"] = model.predict_proba(live_enriched[FEATURE_COLS])[:, 1]
     live_enriched = live_enriched.sort_values("prob_up_t1", ascending=False)
 
+    top_df = live_enriched.head(max(1, min(top_k, 10)))
     macro_note = build_macro_context_note(macro_df, latest_date)
 
     signals = []
-    for _, row in live_enriched.iterrows():
+    for _, row in top_df.iterrows():
         signals.append(
             {
                 "symbol": row["symbol"],
@@ -189,13 +196,16 @@ def run_pipeline(
 
     as_of_str = str(latest_date.date())
     log_predictions(signals, as_of_str)
-    record_evening_picks(signals, as_of_str, top_n=3)
+    record_evening_picks(signals, as_of_str, top_n=min(5, len(signals)))
     realized_summary = summarize_realized_performance()
 
     payload = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "as_of_date": as_of_str,
         "benchmark": BENCHMARK_TICKER,
+        "universe_size": len(raw_universe),
+        "screened_candidates": len(symbols),
+        "top_k": len(signals),
         "macro_context": macro_note,
         "yesterday_scorecard": yesterday_scorecard,
         "realized_performance": realized_summary,
@@ -225,9 +235,9 @@ if __name__ == "__main__":
     print("Dünkü Tahmin Karnesi:")
     for line in result["yesterday_scorecard"]:
         print(f"  * {line}")
-    print("Yarın (T+1) İçin Öne Çıkan Hisseler:")
-    for item in result["signals"]:
+    print(f"Yarın (T+1) İçin Öne Çıkan İlk {result['top_k']} Hisse:")
+    for idx, item in enumerate(result["signals"], start=1):
         print(
-            f"  - {item['symbol']}: prob_up_t1={item['prob_up_t1']:.2f} | "
+            f"  {idx}. {item['symbol']}: prob_up_t1={item['prob_up_t1']:.2f} | "
             f"KAP={item['has_kap_event']} | sent={item['news_sentiment']:+.2f} | {item['commentary']}"
         )
