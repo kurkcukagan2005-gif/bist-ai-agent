@@ -1,131 +1,1291 @@
 symbol,published_at,date,title,sentiment,is_kap
-KCHOL.IS,2026-12-10 11:30:17,2026-12-10,BIMAS ve KCHOL dahil 9 hisse için hedef fiyat açıklandı - Paratic Haber,0.3,0
-THYAO.IS,2026-12-09 10:52:39,2026-12-09,THYAO Hedef Fiyat Ve 'Al' Tavsiyesi: Deniz Yatırım'dan Açıklama - Finans Hattı,0.7,0
+ASTOR.IS,2026-12-11 02:59:08,2026-12-11,"MSCI'dan Türkiye kararı: İki hissenin endeksi değişti, 18 hisse listeden silindi - Gazete Oksijen",0.0,0
+CWENE.IS,2026-12-10 06:23:43,2026-12-10,CWENE: Yönetim Kurulu Başkanı Tarık Sarvan’dan 12 Milyon Lot Hisse Satışı - Finans Hattı,0.0,0
+KCHOL.IS,2026-12-10 11:30:17,2026-12-10,BIMAS ve KCHOL dahil 9 hisse için hedef fiyat açıklandı - Paratic Haber,0.15,0
+ENKAI.IS,2026-12-10 06:08:33,2026-12-10,ENKAI: Mehmet Sinan Tara'dan Hissedar Hareketliliği - Finans Hattı,0.0,0
+EUPWR.IS,2026-12-10 19:46:21,2026-12-10,EUROPOWER ENERJI Hisse Senedi Canlı Grafik - Mynet Finans,0.0,0
+ASTOR.IS,2026-12-10 17:25:00,2026-12-10,ASTOR TRANSFORMA - KAP Haberleri - 2026-12-10 tarihli - Bloomberght,0.0,1
+SAHOL.IS,2026-12-10 13:22:53,2026-12-10,"BofA, SAHOL'deki Payını %3'ün Altına İndirdi: KAP Açıklaması - Finans Hattı",0.0,1
+ENERY.IS,2026-12-10 15:30:18,2026-12-10,Enerya Enerji (ENERY) pay geri alım programı kapsamında 181 bin 407 hisse aldı - Borsatek,0.5,1
+CWENE.IS,2026-12-10 13:37:39,2026-12-10,CWENE: Emeklilik Fonu Yüzde 3 Sınırını Aştı - Finans Hattı,0.0,0
+BIMAS.IS,2026-12-10 11:30:17,2026-12-10,BIMAS ve KCHOL dahil 9 hisse için hedef fiyat açıklandı - Paratic Haber,0.15,0
+BIMAS.IS,2026-12-09 10:56:00,2026-12-09,BIMAS temettü ödemesi Aralık 2026 || BİM Birleşik Mağazalar (BIMAS) temettü ödemesi ne zaman yatacak? - Bigpara,0.7,1
+ULKER.IS,2026-12-09 20:18:32,2026-12-09,ULKER Hisse Yorumları (ULKER BISKUVI Güncel Yorumlar) - Mynet Finans,0.0,0
+TKFEN.IS,2026-12-09 05:45:00,2026-12-09,KAP *** KAMUYU AYDINLATMA PLATFORMU *** TKFEN *** Pay Alım Satım Bildirimi - Yeni Şafak,0.0,1
+TCELL.IS,2026-12-09 07:06:00,2026-12-09,TCELL Temettü Tarihi Belli Oldu: OYAKC ve SUMAS Ödemeleri - Manşet Haber,0.35,1
+AHGAZ.IS,2026-12-09 15:30:16,2026-12-09,Ahlatcı Doğal Gaz (AHGAZ) pay geri alım kapsamında 10 bin hisse daha aldı - Borsatek,0.5,1
 THYAO.IS,2026-12-09 14:06:00,2026-12-09,"Yabancıların Kasım Ayı Hisse Karnesi: THYAO Alımda, KCHOL Satışta Zirvede - Borsa Gundem",0.0,0
 KCHOL.IS,2026-12-09 14:06:00,2026-12-09,"Yabancıların Kasım Ayı Hisse Karnesi: THYAO Alımda, KCHOL Satışta Zirvede - Borsa Gundem",0.0,0
+THYAO.IS,2026-12-09 10:52:39,2026-12-09,THYAO Hedef Fiyat Ve 'Al' Tavsiyesi: Deniz Yatırım'dan Açıklama - Finans Hattı,0.7,0
+ENERY.IS,2026-12-09 15:30:02,2026-12-09,Enerya Enerji (ENERY) pay geri alım programı kapsamında 25 bin hisse aldı - Borsatek,0.5,1
+TTKOM.IS,2026-12-09 15:47:35,2026-12-09,"Türk Telekom'un (TTKOM) 1,22 milyar dolarlık kredisine iki banka daha katıldı - CNBC-e",0.0,0
+AKSA.IS,2026-12-09 09:32:00,2026-12-09,KAP *** KAMUYU AYDINLATMA PLATFORMU *** AKSA *** Pay Alım Satım Bildirimi - Yeni Şafak,0.0,1
+BRSAN.IS,2026-12-09 18:48:06,2026-12-09,BRSAN Hisse Yorumları (BORUSAN BORU SANAYI Güncel Yorumlar) - Mynet Finans,0.0,0
+OYAKC.IS,2026-12-09 07:06:00,2026-12-09,TCELL Temettü Tarihi Belli Oldu: OYAKC ve SUMAS Ödemeleri - Manşet Haber,0.35,1
+OYAKC.IS,2026-12-09 14:22:37,2026-12-09,OYAKC Ve SUMAS Temettü Ödemeleri Hesaba Yattı - Finans Hattı,0.7,1
+MGROS.IS,2026-12-09 00:45:40,2026-12-09,MGROS Hisse Yorumları (MIGROS TICARET Güncel Yorumlar) - Mynet Finans,0.0,0
+TOASO.IS,2026-12-09 18:54:50,2026-12-09,***TOASO*** TOFAŞ TÜRK OTOMOBİL FABRİKASI A.Ş. (İlişkili Taraf İşlemleri) - Bigpara,0.0,0
+TOASO.IS,2026-12-09 18:52:49,2026-12-09,***TOASO*** TOFAŞ TÜRK OTOMOBİL FABRİKASI A.Ş. (Yeni İş İlişkisi) - Bigpara,0.0,0
+TOASO.IS,2026-12-09 18:53:39,2026-12-09,***TOASO*** TOFAŞ TÜRK OTOMOBİL FABRİKASI A.Ş. (Geleceğe Dönük Değerlendirmeler) - Bigpara,0.0,0
+TOASO.IS,2026-12-09 18:53:13,2026-12-09,***TOASO*** TOFAŞ TÜRK OTOMOBİL FABRİKASI A.Ş. (Özel Durum Açıklaması (Genel)) - Bigpara,0.0,1
+TCELL.IS,2026-12-09 16:38:17,2026-12-09,"BofA’dan THYAO, TCELL, SAHOL Gibi Hisselerde Yüklü Satış - Finans Hattı",0.0,0
+TCELL.IS,2026-12-09 06:23:15,2026-12-09,Turkcell (TCELL) Temettü Açıklaması: Brüt 4 TL Nakit Ödeme - Finans Hattı,0.7,1
+TCELL.IS,2026-12-09 10:31:52,2026-12-09,"Turkcell, TCELL.E kodu ile pay başına 4 TL brüt temettü dağıtıyor - Investing.com Türkiye",0.7,1
+BIMAS.IS,2026-12-09 06:52:41,2026-12-09,İş Yatırım'dan BIMAS Için Teknik Analiz Ve Beklenti - Finans Hattı,0.4,0
+TCELL.IS,2026-12-09 06:42:22,2026-12-09,"Turkcell’den (TCELL) 3,4 TL temettü geliyor, fiyat düzeltmesi yapıldı - Paratic Haber",0.7,1
+ENERY.IS,2026-12-08 15:30:00,2026-12-08,KAP *** ENERYA ENERJİ A.Ş. *** ENERY *** Payların Geri Alınmasına İlişkin Bildirim - GZT,0.0,1
+ENERY.IS,2026-12-08 15:30:00,2026-12-08,KAP *** ENERYA ENERJİ A.Ş. *** ENERY *** Payların Geri Alınmasına İlişkin Bildirim - Yeni Şafak,0.0,1
+ALARK.IS,2026-12-08 14:31:00,2026-12-08,KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** ALARK *** Pay Bazında Devre Kesici Bildirimi - Yeni Şafak,0.0,1
+ODAS.IS,2026-12-08 22:42:02,2026-12-08,ODAS ELEKTRIK UR - KAP Haberleri - 2026-12-08 tarihli - Bloomberght,0.0,1
+AHGAZ.IS,2026-12-08 15:30:00,2026-12-08,KAP *** AHLATCI DOĞAL GAZ DAĞITIM ENERJİ VE YATIRIM A.Ş. *** AHGAZ *** Payların Geri Alınmasına İlişkin Bildirim - Yeni Şafak,0.0,1
+AEFES.IS,2026-12-08 02:36:46,2026-12-08,ANALİZ- AEFES 2. Çeyrek 2026 Finansal Değerlendirme (Ahlatcı Yatırım) [FNC-NEWS] - Uzmanpara,0.4,0
+TKFEN.IS,2026-12-08 06:00:00,2026-12-08,KAP *** KAMUYU AYDINLATMA PLATFORMU *** TKFEN *** Pay Alım Satım Bildirimi - GZT,0.0,1
 AKBNK.IS,2026-12-08 13:53:00,2026-12-08,KAP *** AKBANK T.A.Ş. *** AKBNK *** Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren) - Yeni Şafak,0.0,1
+ENKAI.IS,2026-12-08 05:46:00,2026-12-08,KAP *** KAMUYU AYDINLATMA PLATFORMU *** ENKAI *** Pay Alım Satım Bildirimi - Yeni Şafak,0.0,1
+ENJSA.IS,2026-12-08 14:52:00,2026-12-08,KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** ENJSA *** Pay Bazında Devre Kesici Bildirimi - Yeni Şafak,0.0,1
+GUBRF.IS,2026-12-08 03:19:12,2026-12-08,GUBRF Hisse Yorumları (GUBRE FABRIK. Güncel Yorumlar) - Mynet Finans,0.0,0
+GUBRF.IS,2026-12-08 06:15:00,2026-12-08,KAP *** GÜBRE FABRİKALARI T.A.Ş. *** GUBRF *** Payların Geri Alınmasına İlişkin Bildirim - Yeni Şafak,0.0,1
+TTKOM.IS,2026-12-08 15:48:00,2026-12-08,KAP *** TÜRK TELEKOMÜNİKASYON A.Ş. *** TTKOM *** Payların Geri Alınmasına İlişkin Bildirim - Yeni Şafak,0.0,1
+HEKTS.IS,2026-12-08 16:52:40,2026-12-08,SPK Onayladı: Hektaş’ın (HEKTS) Sermaye Artırımı Başvurusu Kabul Edildi - Finans Hattı,0.0,1
+ECILC.IS,2026-12-08 15:37:00,2026-12-08,"KAP *** ECZACIBAŞI YATIRIM HOLDİNG ORTAKLIĞI A.Ş. *** ECILC,ECZYT *** Pay Alım Satım Bildirimi - GZT",0.0,1
+TCELL.IS,2026-12-08 13:47:00,2026-12-08,KAP *** BORSA İSTANBUL A.Ş. *** TCELL *** Hak Kullanımı - Yeni Şafak,0.0,1
+TCELL.IS,2026-12-08 17:53:32,2026-12-08,Turkcell (TCELL) Temettü Haberi Ve Fiyat Düzeltmesi - Finans Hattı,0.7,1
+AKSEN.IS,2026-12-08 13:21:00,2026-12-08,KAP *** AKSA ENERJİ ÜRETİM A.Ş. *** AKSEN *** Özel Durum Açıklaması (Genel) - GZT,0.0,1
+GUBRF.IS,2026-12-08 06:22:40,2026-12-08,Gübretaş’tan (GUBRF) 5.3 Milyon TL’lik Yeni Pay Geri Alımı - Finans Hattı,0.0,1
+MIATK.IS,2026-12-08 12:18:00,2026-12-08,KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** MIATK *** Pay Bazında Devre Kesici Bildirimi - Yeni Şafak,0.0,1
+MIATK.IS,2026-12-07 16:13:00,2026-12-07,KAP *** MİA TEKNOLOJİ A.Ş. *** MIATK *** Şirket Genel Bilgi Formu - Yeni Şafak,0.0,1
+AHGAZ.IS,2026-12-07 11:15:00,2026-12-07,"Global Menkul: AHGAZ İçin 48,52 TL’ye Kadar Teknik Hedef Paylaştı - Para Ajansı",0.0,0
 ASELS.IS,2026-12-07 19:22:47,2026-12-07,ASELS Hisse Haberleri: Bank Of America'dan Yüklü Alım - Finans Hattı,0.0,0
-ASELS.IS,2026-12-07 20:05:38,2026-12-07,BofA’dan Aselsan’da (ASELS) 495 milyon TL’lik hisse alımı - Paratic Haber,0.0,0
+MIATK.IS,2026-12-07 16:14:00,2026-12-07,KAP *** MİA TEKNOLOJİ A.Ş. *** MIATK *** Kurumsal Yönetim Bilgi Formu (Güncelleme) - Pay Sahipleri - Yeni Şafak,0.0,1
+ECILC.IS,2026-12-07 15:47:00,2026-12-07,"KAP *** ECZACIBAŞI YATIRIM HOLDİNG ORTAKLIĞI A.Ş. *** ECILC,ECZYT *** Pay Alım Satım Bildirimi - Yeni Şafak",0.0,1
 KCHOL.IS,2026-12-07 05:30:00,2026-12-07,KAP *** KOÇ HOLDİNG A.Ş. *** KCHOL *** Finansal Duran Varlık Edinimi - Yeni Şafak,0.0,1
+TRALT.IS,2026-12-07 05:55:00,2026-12-07,"KAP *** KAMUYU AYDINLATMA PLATFORMU *** BINHO,DZGYO,FORMT,KGYO,LTS,TRALT *** Kamuyu Aydınlatma Platformu Duyurusu - Yeni Şafak",0.0,1
+OYAKC.IS,2026-12-07 06:23:23,2026-12-07,OYAKC Ve SUMAS Temettü Fiyat Düzeltmesi Belli Oldu - Finans Hattı,0.7,1
+CWENE.IS,2026-12-07 12:11:00,2026-12-07,KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** CWENE *** Pay Bazında Devre Kesici Bildirimi - Yeni Şafak,0.0,1
+OYAKC.IS,2026-12-07 12:42:00,2026-12-07,KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** OYAKC *** Pay Bazında Devre Kesici Bildirimi - Yeni Şafak,0.0,1
+ENJSA.IS,2026-12-07 12:49:00,2026-12-07,KAP *** ENERJİSA ENERJİ A.Ş. *** ENJSA *** İhraç Tavanına İlişkin Bildirim - Yeni Şafak,0.0,1
+EREGL.IS,2026-12-07 15:57:15,2026-12-07,EREGL Hisse Yorumları (EREGLI DEMIR CELIK Güncel Yorumlar) - Mynet Finans,0.0,0
+VESTL.IS,2026-12-07 13:52:00,2026-12-07,KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** VESTL *** Pay Bazında Devre Kesici Bildirimi - Yeni Şafak,0.0,1
+ASELS.IS,2026-12-07 20:05:38,2026-12-07,BofA’dan Aselsan’da (ASELS) 495 milyon TL’lik hisse alımı - Paratic Haber,0.0,0
+GESAN.IS,2026-12-07 12:11:00,2026-12-07,KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** GESAN *** Pay Bazında Devre Kesici Bildirimi - Yeni Şafak,0.0,1
+ENKAI.IS,2026-12-07 06:23:32,2026-12-07,ENKAI’de Mehmet Sinan Tara’dan 300 Bin Lotluk Hisse Alımı - Finans Hattı,0.0,0
+BIMAS.IS,2026-12-07 09:17:36,2026-12-07,"Aralık temettü takvimi belli oldu, TCELL ve BIMAS dahil 14 şirket öne çıkıyor - Paratic Haber",0.35,1
+TCELL.IS,2026-12-07 09:17:36,2026-12-07,"Aralık temettü takvimi belli oldu, TCELL ve BIMAS dahil 14 şirket öne çıkıyor - Paratic Haber",0.35,1
+TRALT.IS,2026-12-07 06:10:00,2026-12-07,KAP *** KAMUYU AYDINLATMA PLATFORMU *** TRALT *** Pay Alım Satım Bildirimi - Yeni Şafak,0.0,1
+OYAKC.IS,2026-12-06 14:53:27,2026-12-06,OYAKC Ve SUMAS Temettü Fiyat Düzeltmesi (7 Aralık) - Finans Hattı,0.7,1
 TUPRS.IS,2026-12-06 12:37:39,2026-12-06,TUPRS Hisse Haberleri: Yapı Kredi Yatırım'dan Yüklü Alım - Finans Hattı,0.4,0
-ASELS.IS,2026-12-05 09:08:36,2026-12-05,ASELS: Aselsan 2026/3Ç Bilanço Ve Bedelsiz Potansiyeli - Finans Hattı,0.6,1
+OYAKC.IS,2026-12-06 10:07:37,2026-12-06,OYAKC ve SUMAS Temettü Ödemesi: 7 Aralık Tarihli Takvim - Finans Hattı,0.7,1
+OYAKC.IS,2026-12-05 07:40:36,2026-12-05,OYAKC ve ARDYZ’den Temettü Kararı: İşte Ödeme Tarihleri - Finans Hattı,0.7,1
 TUPRS.IS,2026-12-05 08:40:14,2026-12-05,TUPRS 2027 Temettü Tahminleri Ve Aracı Kurum Beklentileri - Finans Hattı,0.7,1
+ASELS.IS,2026-12-05 09:08:36,2026-12-05,ASELS: Aselsan 2026/3Ç Bilanço Ve Bedelsiz Potansiyeli - Finans Hattı,0.6,1
+OYAKC.IS,2026-12-05 18:37:41,2026-12-05,"TCELL, OYAKC Ve SUMAS Temettü Ödeme Takvimi - Finans Hattı",0.35,1
+TCELL.IS,2026-12-05 18:37:41,2026-12-05,"TCELL, OYAKC Ve SUMAS Temettü Ödeme Takvimi - Finans Hattı",0.35,1
+VESTL.IS,2026-12-04 15:21:00,2026-12-04,KAP *** VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş. *** VESTL *** Şirket Genel Bilgi Formu - Yeni Şafak,0.0,1
+MIATK.IS,2026-12-04 06:45:00,2026-12-04,KAP *** MİA TEKNOLOJİ A.Ş. *** MIATK *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+ENERY.IS,2026-12-04 08:00:00,2026-12-04,ENERY Hisse Yorumları (ENERYA ENERJI Güncel Yorumlar) - Mynet Finans,0.0,0
+TRALT.IS,2026-12-04 06:02:12,2026-12-04,TRALT Hisse Yorumları (TURK ALTIN ISLETMELERI Güncel Yorumlar) - Mynet Finans,0.0,0
+ENJSA.IS,2026-12-04 08:00:00,2026-12-04,ENJSA Hisse Yorumları (ENERJISA ENERJI Güncel Yorumlar) - Mynet Finans,0.0,0
+SAHOL.IS,2026-12-04 05:54:00,2026-12-04,KAP *** KAMUYU AYDINLATMA PLATFORMU *** SAHOL *** Pay Alım Satım Bildirimi - Yeni Şafak,0.0,1
+VESTL.IS,2026-12-03 15:37:00,2026-12-03,KAP *** VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş. *** VESTL *** Finansal Duran Varlık Satışı - Yeni Şafak,0.0,1
+GUBRF.IS,2026-12-03 16:07:47,2026-12-03,GUBRF Hisse Geri Alım Açıklaması: Kritik Detaylar - Finans Hattı,0.5,1
+ENERY.IS,2026-12-03 16:44:49,2026-12-03,ENERY: Fiyat Düşüşüne Karşı 2 Milyar TL’lik Geri Alım Güvencesi - Finans Hattı,0.5,1
+TCELL.IS,2026-12-03 09:49:00,2026-12-03,Turkcell (TCELL) temettü ödemesi Aralık 2026 || Turkcell temettü ödemesi ne zaman yapılacak? - Bigpara,0.7,1
+OYAKC.IS,2026-12-02 17:40:00,2026-12-02,KAP *** OYAK ÇİMENTO FABRİKALARI A.Ş. *** OYAKC *** Kar Payı Dağıtım İşlemlerine İlişkin Bildirim - Yeni Şafak,0.4,1
+SASA.IS,2026-12-02 16:55:57,2026-12-02,SASA Neden Düştü! SASA’da Sert Satış Paniği! - ParaMedya,0.0,0
+HEKTS.IS,2026-12-02 09:05:00,2026-12-02,KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** HEKTS *** Pay Bazında Devre Kesici Bildirimi - Yeni Şafak,0.0,1
+ENKAI.IS,2026-12-02 09:14:04,2026-12-02,"ENKAI, TAVHL ve TOASO dahil 8 hisse için kritik seviyeler belli oldu - Paratic Haber",0.0,0
+EKGYO.IS,2026-12-02 17:31:00,2026-12-02,"KAP *** ZİRAAT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. *** EKGYO,ZRGYO *** Maddi Duran Varlık Alımı - Yeni Şafak",0.0,1
 ASELS.IS,2026-12-02 08:51:13,2026-12-02,"THYAO, SASA ve ASELS'i geçti... İşte borsada en fazla yatırımcıya sahip hisse - Ekonomim",0.0,0
+SOKM.IS,2026-12-02 15:24:37,2026-12-02,SOKM Hisse Senedi Fiyatı ve Grafiği - Şok Marketler Ticaret A.Ş. - Sanayi Gazetesi,0.0,0
+TAVHL.IS,2026-12-02 09:14:04,2026-12-02,"ENKAI, TAVHL ve TOASO dahil 8 hisse için kritik seviyeler belli oldu - Paratic Haber",0.0,0
+SASA.IS,2026-12-02 08:51:13,2026-12-02,"THYAO, SASA ve ASELS'i geçti... İşte borsada en fazla yatırımcıya sahip hisse - Ekonomim",0.0,0
+TOASO.IS,2026-12-02 09:14:04,2026-12-02,"ENKAI, TAVHL ve TOASO dahil 8 hisse için kritik seviyeler belli oldu - Paratic Haber",0.0,0
 THYAO.IS,2026-12-02 08:51:13,2026-12-02,"THYAO, SASA ve ASELS'i geçti... İşte borsada en fazla yatırımcıya sahip hisse - Ekonomim",0.0,0
-THYAO.IS,2026-12-01 08:00:00,2026-12-01,"Kasım’ın son günü HSBC üzerinden en fazla alım yapılan 5 hisse! TUPRS, THYAO, ASELS, BIMAS… - Ekonomim",0.0,0
 ASELS.IS,2026-12-01 08:00:00,2026-12-01,"Kasım’ın son günü HSBC üzerinden en fazla alım yapılan 5 hisse! TUPRS, THYAO, ASELS, BIMAS… - Ekonomim",0.0,0
+TRMET.IS,2026-12-01 09:29:00,2026-12-01,KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** TRMET *** Pay Bazında Devre Kesici Bildirimi - Yeni Şafak,0.0,1
+THYAO.IS,2026-12-01 08:00:00,2026-12-01,"Kasım’ın son günü HSBC üzerinden en fazla alım yapılan 5 hisse! TUPRS, THYAO, ASELS, BIMAS… - Ekonomim",0.0,0
+BIMAS.IS,2026-12-01 18:25:00,2026-12-01,KAP *** BİM BİRLEŞİK MAĞAZALAR A.Ş. *** BIMAS *** Şirket Genel Bilgi Formu - Yeni Şafak,0.0,1
 TUPRS.IS,2026-12-01 17:32:02,2026-12-01,TUPRS ve ARCLK dahil 11 hisse için hedef fiyat - Paratic Haber,0.3,0
 TUPRS.IS,2026-12-01 08:00:00,2026-12-01,"Kasım’ın son günü HSBC üzerinden en fazla alım yapılan 5 hisse! TUPRS, THYAO, ASELS, BIMAS… - Ekonomim",0.0,0
-KCHOL.IS,2026-11-25 10:10:00,2026-11-25,"BofA’nın gün ortasına kadar en fazla alım satım yaptığı 10 hisse; THYAO, TUPRS, EFOR, KCHOL… - Ekonomim",0.0,0
+BIMAS.IS,2026-12-01 08:00:00,2026-12-01,"Kasım’ın son günü HSBC üzerinden en fazla alım yapılan 5 hisse! TUPRS, THYAO, ASELS, BIMAS… - Ekonomim",0.0,0
+FROTO.IS,2026-11-30 08:02:00,2026-11-30,"Borsa İstanbul’da yeni hafta başlıyor: VakıfBank, FROTO ve PKART gündemde - Manşet Haber",0.0,0
+ASTOR.IS,2026-11-30 08:00:00,2026-11-30,"Aselsan, THY, Astor: Hangisi ucuz? %60’a varan indirim yarın bitiyor - Investing.com Türkiye",0.0,0
+CCOLA.IS,2026-11-30 06:51:00,2026-11-30,"İş Yatırım'ın radarındaki 10 hisse belli oldu, CCOLA da öneri listesinde - Ekonomim",0.4,0
+FROTO.IS,2026-11-30 08:00:00,2026-11-30,FROTO temettü ne zaman yatacak? Ford Otosan ödeme tarihi - Haberci TV,0.7,1
+TRALT.IS,2026-11-30 14:55:00,2026-11-30,TRALT Hisse Analizi: BofA'dan Büyük Alım Ve Yeni Seviye - Finans Hattı,0.0,0
+ENJSA.IS,2026-11-27 08:31:03,2026-11-27,ENJSA Hisse Hedef Fiyat 2027: Gedik Yatırım Güncelledi - Finans Hattı,0.7,0
+EKGYO.IS,2026-11-27 08:00:00,2026-11-27,SAHOL Ve EKGYO Hisselerinde Özel Emir İşlemi - Finans Hattı,0.0,0
+AKSEN.IS,2026-11-27 08:00:00,2026-11-27,"ENJSA, GWIND, AKSEN Hedef Fiyat Güncellemesi - Finans Hattı",0.15,0
+AKSA.IS,2026-11-27 08:00:00,2026-11-27,İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi,0.0,0
+BRSAN.IS,2026-11-26 08:00:00,2026-11-26,Borusan Boru'nun ABD'deki iştirakinden 127 milyon dolarlık sipariş - Forbes Türkiye,0.6,0
+FROTO.IS,2026-11-26 08:00:00,2026-11-26,Ford Otomotiv (FROTO) hissesinde temettü düzeltmesi yapılacak - Borsa Gundem,0.7,1
+FROTO.IS,2026-11-26 06:30:37,2026-11-26,FROTO Temettü Düzeltmesi: Yeni Fiyat Belli Oldu - Finans Hattı,0.7,1
 TUPRS.IS,2026-11-25 10:10:00,2026-11-25,"BofA’nın gün ortasına kadar en fazla alım satım yaptığı 10 hisse; THYAO, TUPRS, EFOR, KCHOL… - Ekonomim",0.0,0
+ENERY.IS,2026-11-25 08:00:00,2026-11-25,Enerya’nın (ENERY) Kapadokya lisans genişletme başvurusu onaylandı - Paratic Haber,0.0,1
+EKGYO.IS,2026-11-25 17:07:00,2026-11-25,"KAP *** EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. *** HLVKS,EKGYO *** Özel Durum Açıklaması (Genel) - Yeni Şafak",0.0,1
+ECILC.IS,2026-11-25 08:00:00,2026-11-25,ECILC Hisse Haberleri: Eczacıbaşı Yatırım Paylarını Artırdı - Finans Hattı,0.4,0
 THYAO.IS,2026-11-25 10:10:00,2026-11-25,"BofA’nın gün ortasına kadar en fazla alım satım yaptığı 10 hisse; THYAO, TUPRS, EFOR, KCHOL… - Ekonomim",0.0,0
-ASELS.IS,2026-11-24 08:00:00,2026-11-24,ASELSAN TEMETTÜ ÖDEMESİ NE ZAMAN? Aselsan Ne Kadar Temettü Verdi? İşte Kasım Ayı Aselsan Hisse Temettü Bedeli - CNN Türk,0.7,1
-ASELS.IS,2026-11-24 08:00:00,2026-11-24,KAP *** BORSA İSTANBUL A.Ş. *** ASELS *** BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu - Yeni Şafak,0.0,1
+HEKTS.IS,2026-11-25 08:00:00,2026-11-25,HEKTS Yönetim Kurulu Komitelerinde Görev Değişimi - Finans Hattı,0.0,0
+FROTO.IS,2026-11-25 08:00:00,2026-11-25,FROTO Temettü Ödemesi Ve Fiyat Düzeltmesi Detayları - Finans Hattı,0.7,1
+FROTO.IS,2026-11-25 08:00:00,2026-11-25,Ford Otosan’da temettü onayı ve hissenin teknik görünümü - Midas,0.7,1
+KCHOL.IS,2026-11-25 10:10:00,2026-11-25,"BofA’nın gün ortasına kadar en fazla alım satım yaptığı 10 hisse; THYAO, TUPRS, EFOR, KCHOL… - Ekonomim",0.0,0
+FROTO.IS,2026-11-25 08:00:00,2026-11-25,FROTO Temettü Ödemesi Yarın: Net Tutar Ve Tarih Detayları - Finans Hattı,0.7,1
+GUBRF.IS,2026-11-24 21:42:31,2026-11-24,GUBRE FABRIKALAR - KAP Haberleri - 2026-11-24 tarihli - Bloomberght,0.0,1
+VESTL.IS,2026-11-24 15:37:36,2026-11-24,VESTL Hisse Senedi Fiyatı ve Grafiği - Vestel Elektronik Sanayi ve Ticaret A.Ş. - Sanayi Gazetesi,0.0,0
+ENERY.IS,2026-11-24 09:48:14,2026-11-24,"ENERY, HEDEF ve PSGYO dahil 8 payda fiili dolaşım oranları 25 Kasım’da değişiyor - Paratic Haber",0.0,0
+FROTO.IS,2026-11-24 08:00:00,2026-11-24,KAP *** FORD OTOMOTİV SANAYİ A.Ş. *** FROTO *** Genel Kurul İşlemlerine İlişkin Bildirim - Yeni Şafak,0.0,1
+FROTO.IS,2026-11-24 08:00:00,2026-11-24,"BVSAN, FROTO, GLYHO Temettü Kararı Ve Ödeme Tarihleri - Finans Hattı",0.7,1
+FROTO.IS,2026-11-24 12:15:17,2026-11-24,"FROTO Temettü Kararı: Hisse Başına Net 2,6095 TL - Finans Hattı",0.7,1
 ASELS.IS,2026-11-24 08:00:00,2026-11-24,Aselsan’ın hisse fiyatında temettü düzeltmesi yapıldı - Borsa Gundem,0.7,1
+FROTO.IS,2026-11-24 08:00:00,2026-11-24,"Ford Otosan'dan 10,77 milyar liralık nakit temettü kararı - Forbes Türkiye",0.7,1
 ASELS.IS,2026-11-24 08:00:00,2026-11-24,"Aselsan (ASELS) temettü ödemesi 2026 || Aselsan temettü ödemesi ne zaman yatacak, hangi gün saat kaçta hesaba geçer? - Bigpara",0.7,1
+FROTO.IS,2026-11-24 08:00:00,2026-11-24,"Ford (FROTO) 10,77 milyar TL temettü dağıtacak: Ödeme tarihi açıklandı - Paratic Haber",0.7,1
+TCELL.IS,2026-11-24 08:00:00,2026-11-24,KAP *** TURKCELL İLETİŞİM HİZMETLERİ A.Ş. *** TCELL *** Finansal Duran Varlık Satışı - Yeni Şafak,0.0,1
+ASELS.IS,2026-11-24 08:00:00,2026-11-24,KAP *** BORSA İSTANBUL A.Ş. *** ASELS *** BISTECH Pay Piyasası Alım Satım Sistemi Duyurusu - Yeni Şafak,0.0,1
 ASELS.IS,2026-11-24 08:00:00,2026-11-24,"ASELSAN temettü ödemesi bugün başlıyor: ASELSAN temettüsü ne kadar, hesaplara ne zaman yatacak? - Sözcü Gazetesi",0.7,1
-ASELS.IS,2026-11-23 13:07:20,2026-11-23,ASELSAN'dan temettü kararı - Platin Dergisi,0.7,1
-ASELS.IS,2026-11-23 08:00:00,2026-11-23,ASELSAN yatırımcılarına temettü ödemesi yarın: Hisse başına ne kadar dağıtılacak? - CNBC-e,0.7,1
-ASELS.IS,2026-11-23 08:00:00,2026-11-23,ASELS Temettü Ödemesi: 2026 Ödeme Tarihi Ve Detayları - Finans Hattı,0.7,1
-ASELS.IS,2026-11-23 08:00:00,2026-11-23,"Aselsan yatırımcılarına temettü verecek, işte bilinmesi gerekenler - Paratic Haber",0.7,1
+ASELS.IS,2026-11-24 08:00:00,2026-11-24,ASELSAN TEMETTÜ ÖDEMESİ NE ZAMAN? Aselsan Ne Kadar Temettü Verdi? İşte Kasım Ayı Aselsan Hisse Temettü Bedeli - CNN Türk,0.7,1
+PETKM.IS,2026-11-23 08:00:00,2026-11-23,"MKK, PETKM dahil 6 şirkette pay sahipliği değişimini açıkladı - Borsa Gundem",0.0,0
+PGSUS.IS,2026-11-23 17:05:00,2026-11-23,Pegasus (PGSUS) Hisse Geri Alım Kararı Detayları - Finans Hattı,0.5,1
 ASELS.IS,2026-11-23 08:00:00,2026-11-23,Geçen Hafta En Çok Açığa Satış Yapılan Hisse ASELS Oldu - Borsa Gundem,0.0,0
+ASELS.IS,2026-11-23 08:00:00,2026-11-23,ASELSAN yatırımcılarına temettü ödemesi yarın: Hisse başına ne kadar dağıtılacak? - CNBC-e,0.7,1
+ASELS.IS,2026-11-23 13:07:20,2026-11-23,ASELSAN'dan temettü kararı - Platin Dergisi,0.7,1
+ULKER.IS,2026-11-23 17:22:00,2026-11-23,ULKER BISKUVI - KAP Haberleri - 2026-11-23 tarihli - Bloomberght,0.0,1
+ASELS.IS,2026-11-23 08:00:00,2026-11-23,"Aselsan yatırımcılarına temettü verecek, işte bilinmesi gerekenler - Paratic Haber",0.7,1
+ASELS.IS,2026-11-23 08:00:00,2026-11-23,ASELS Temettü Ödemesi: 2026 Ödeme Tarihi Ve Detayları - Finans Hattı,0.7,1
 TUPRS.IS,2026-11-22 08:00:00,2026-11-22,Tüpraş (TUPRS) 2027 Temettü Tahminleri Ve Verim Beklentisi - Finans Hattı,0.7,1
 ASELS.IS,2026-11-21 08:00:00,2026-11-21,Aselsan (ASELS) Temettü Ödemesi: Tarih Ve Detaylar Belli Oldu - Finans Hattı,0.7,1
+FROTO.IS,2026-11-21 08:00:00,2026-11-21,"FROTO Temettü Ödemesi: 3,07 TL Temettü Tarihi Belli Oldu - Finans Hattı",0.7,1
+HEKTS.IS,2026-11-20 08:00:00,2026-11-20,"BIST 100'de Yabancı Payı En Çok HEKTS’te Arttı, KCHOL’de Azaldı - Borsa Gundem",0.0,0
+TOASO.IS,2026-11-20 09:38:44,2026-11-20,TOASO Yerli Dobló Üretimi Başladı: Hisse Ve Piyasaya Etkisi - Finans Hattı,0.0,0
+SAHOL.IS,2026-11-20 08:00:00,2026-11-20,KAP *** HACI ÖMER SABANCI HOLDİNG A.Ş. *** SAHOL *** Yönetim Kurulu Komiteleri - Yeni Şafak,0.0,1
+TOASO.IS,2026-11-20 08:00:00,2026-11-20,KAP *** TOFAŞ TÜRK OTOMOBİL FABRİKASI A.Ş. *** TOASO *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+GUBRF.IS,2026-11-20 08:00:00,2026-11-20,GUBRF Hisse Geri Alım Açıklaması - Güncel Detaylar - Finans Hattı,0.5,1
+THYAO.IS,2026-11-19 08:00:00,2026-11-19,"Borsada 6 hisse için kritik analiz: THYAO, TUPRS, OTKAR, ENJSA, TAVHL ve AKBNK - CNBC-e",0.0,0
+FROTO.IS,2026-11-19 08:00:00,2026-11-19,"ASELS, FROTO, TUPRS ve 7 hisse için destek ve direnç seviyeleri - Paratic Haber",0.0,0
 ASELS.IS,2026-11-19 08:00:00,2026-11-19,"ASELS, FROTO, TUPRS ve 7 hisse için destek ve direnç seviyeleri - Paratic Haber",0.0,0
+CIMSA.IS,2026-11-19 08:00:00,2026-11-19,KAP *** ÇİMSA ÇİMENTO SANAYİ VE TİCARET A.Ş. *** CIMSA *** Şirket Genel Bilgi Formu - Yeni Şafak,0.0,1
 AKBNK.IS,2026-11-19 08:00:00,2026-11-19,"Borsada 6 hisse için kritik analiz: THYAO, TUPRS, OTKAR, ENJSA, TAVHL ve AKBNK - CNBC-e",0.0,0
+TAVHL.IS,2026-11-19 08:00:00,2026-11-19,"Borsada 6 hisse için kritik analiz: THYAO, TUPRS, OTKAR, ENJSA, TAVHL ve AKBNK - CNBC-e",0.0,0
+ENJSA.IS,2026-11-19 08:00:00,2026-11-19,"Borsada 6 hisse için kritik analiz: THYAO, TUPRS, OTKAR, ENJSA, TAVHL ve AKBNK - CNBC-e",0.0,0
+ASTOR.IS,2026-11-19 08:00:00,2026-11-19,ASTOR Hisse Analizi: HSBC'den 272 TL Hedef Fiyat - Finans Hattı,0.3,0
 TUPRS.IS,2026-11-19 08:00:00,2026-11-19,"Borsada 6 hisse için kritik analiz: THYAO, TUPRS, OTKAR, ENJSA, TAVHL ve AKBNK - CNBC-e",0.0,0
 TUPRS.IS,2026-11-19 08:00:00,2026-11-19,"ASELS, FROTO, TUPRS ve 7 hisse için destek ve direnç seviyeleri - Paratic Haber",0.0,0
-THYAO.IS,2026-11-19 08:00:00,2026-11-19,"Borsada 6 hisse için kritik analiz: THYAO, TUPRS, OTKAR, ENJSA, TAVHL ve AKBNK - CNBC-e",0.0,0
+SISE.IS,2026-11-18 08:00:00,2026-11-18,TURK SISE CAM - KAP Haberleri - 2026-11-18 tarihli - Bloomberght,0.0,1
+BIMAS.IS,2026-11-18 08:00:00,2026-11-18,BIMAS Hisse Hedef Fiyatı Güncellendi: %57 Yükseliş Potansiyeli - Finans Hattı,0.0,0
+GUBRF.IS,2026-11-18 08:00:00,2026-11-18,GUBRF Hisse Geri Alım Açıklaması: 150 Bin Lot Toplandı - Finans Hattı,0.5,1
+HEKTS.IS,2026-11-18 08:00:00,2026-11-18,HEKTS Hisse Haberleri: SPK İmtiyaz İptalini Onayladı - Finans Hattı,0.0,0
+ULKER.IS,2026-11-17 08:00:00,2026-11-17,"TUPRS, ULKER, HEKTS, MGROS… Borsadaki 45 hisse için hedef fiyatlar değişiyor. - Ekonomim",0.0,0
+ULKER.IS,2026-11-17 08:00:00,2026-11-17,ULKER BISKUVI - KAP Haberleri - 2026-11-17 tarihli - Bloomberght,0.0,1
+AKSA.IS,2026-11-17 08:00:00,2026-11-17,El-Sen: AKSA’ya 35 MW ilave kapasite izni veren karar iptal edilmeli - Bugün Kıbrıs,-0.6,1
+ASTOR.IS,2026-11-17 08:00:00,2026-11-17,ASTOR Hisse Hedef Fiyatı Güncellendi: İşte Yeni Beklenti - Finans Hattı,0.0,0
+HEKTS.IS,2026-11-17 08:00:00,2026-11-17,"TUPRS, ULKER, HEKTS, MGROS… Borsadaki 45 hisse için hedef fiyatlar değişiyor. - Ekonomim",0.0,0
+ULKER.IS,2026-11-17 08:00:00,2026-11-17,ULKER: CEO'dan Kritik Hisse Alım Haberi - 2026 - Finans Hattı,0.0,0
+FROTO.IS,2026-11-17 08:16:56,2026-11-17,FROTO Hisse Hedef Fiyat: QNB İnvest'ten Yeni Beklenti! - Finans Hattı,0.3,0
+PGSUS.IS,2026-11-17 08:00:00,2026-11-17,PGSUS Hisse Hedef Fiyat Güncellemesi: Yeni Beklenti 232 TL - Finans Hattı,0.3,0
+ODAS.IS,2026-11-17 08:00:00,2026-11-17,ODAS ELEKTRIK UR - KAP Haberleri - 2026-11-17 tarihli - Bloomberght,0.0,1
+ODAS.IS,2026-11-17 08:00:00,2026-11-17,ODAS Temettü Kararı: 2026'da Temettü Ödenecek Mi? - Finans Hattı,0.7,1
+ENJSA.IS,2026-11-17 08:00:00,2026-11-17,***ENJSA*** ENERJİSA ENERJİ A.Ş. (Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren)) - Bigpara,0.0,0
 TUPRS.IS,2026-11-17 08:00:00,2026-11-17,"TUPRS, ULKER, HEKTS, MGROS… Borsadaki 45 hisse için hedef fiyatlar değişiyor. - Ekonomim",0.0,0
+MGROS.IS,2026-11-17 08:00:00,2026-11-17,"TUPRS, ULKER, HEKTS, MGROS… Borsadaki 45 hisse için hedef fiyatlar değişiyor. - Ekonomim",0.0,0
+AKSA.IS,2026-11-16 08:00:00,2026-11-16,AKSA’ya yeni imtiyazın arkasında tartışmalı ihale: 3 yıl yerine neden 18 ay? - Bugün Kıbrıs,0.6,1
 TUPRS.IS,2026-11-15 08:00:00,2026-11-15,TUPRS Hisse Haberleri: 2 Kurumdan Yüklü Alım - Finans Hattı,0.0,0
 TUPRS.IS,2026-11-14 08:00:00,2026-11-14,TUPRS Hisse Hedef Fiyatı: 9 Kurumdan Yeni Rapor (2026) - Finans Hattı,0.0,0
+ALARK.IS,2026-11-14 08:00:00,2026-11-14,14 şirketin temettü kararı belli oldu! İki şirket öne çıktı - Borsa Gundem,0.7,1
+EUPWR.IS,2026-11-13 08:00:00,2026-11-13,"EUPWR tavana gidiyor, yeni ihale hisseye pozitif yansıdı - Paratic Haber",0.6,1
+ALARK.IS,2026-11-13 08:00:00,2026-11-13,ALARK Hisse Haberi: Rekabet Kurumu Onayı Geldi - Finans Hattı,0.0,0
+ENKAI.IS,2026-11-13 08:00:00,2026-11-13,ENKAI Hisse Alımı: Mehmet Sinan Tara'dan Stratejik Hamle - Finans Hattı,0.0,0
+SAHOL.IS,2026-11-12 08:00:00,2026-11-12,"MSCI kararı: Sabancı ve Astor küçük ölçekli endekse indi, 18 hisse listeden çıktı - Investing.com Türkiye",0.0,0
+SAHOL.IS,2026-11-12 08:00:00,2026-11-12,"MSCI'dan Türkiye kararı: Sabancı Holding ve Astor'un endeksi değişti, 18 hisse listeden silindi - Ekonomim",0.0,0
 TUPRS.IS,2026-11-12 08:00:00,2026-11-12,"TUPRS hisse kaç TL, Tüpraş neden yükseldi ve hedef fiyat beklentileri neler? (Son Dakika Bugün 12 Kasım 2026 Perşembe) - Doğubayazıt Gazetesi",0.3,0
-THYAO.IS,2026-11-08 08:00:00,2026-11-08,SASA ASTOR THYAO PGSUS VESTL EUPWR GESAN TUPRS ASELS CWENE Hisse Analizleri - Investing.com Türkiye,0.0,0
+ASTOR.IS,2026-11-12 08:00:00,2026-11-12,"MSCI kararı: Sabancı ve Astor küçük ölçekli endekse indi, 18 hisse listeden çıktı - Investing.com Türkiye",0.0,0
+PETKM.IS,2026-11-12 08:00:00,2026-11-12,KAP *** KAMUYU AYDINLATMA PLATFORMU *** PETKM *** Pay Alım Satım Bildirimi - Yeni Şafak,0.0,1
+ASTOR.IS,2026-11-12 08:00:00,2026-11-12,"MSCI, Sabancı ve Astor'u standart endeksinden çıkardı - Diken",0.0,0
+ASTOR.IS,2026-11-12 08:00:00,2026-11-12,"MSCI'dan Türkiye kararı: Sabancı Holding ve Astor'un endeksi değişti, 18 hisse listeden silindi - Ekonomim",0.0,0
+BIMAS.IS,2026-11-11 08:00:00,2026-11-11,BofA’nın en çok sattığı hisse 499 milyon TL ile BIMAS oldu - Paratic Haber,0.0,0
+ODAS.IS,2026-11-11 08:00:00,2026-11-11,Odaş Elektrik’ten (ODAS) geri alım açıklaması - Rota Borsa,0.5,1
+ODAS.IS,2026-11-11 08:00:00,2026-11-11,Odaş Elektrik (ODAS) 3 milyon adet hisse geri aldı - Borsatek,0.0,0
+MGROS.IS,2026-11-11 08:00:00,2026-11-11,Borsa İstanbul’da İki Hisse Temettü Dağıtıyor: MGROS ve FLAP - Borsa Gundem,0.7,1
+ENKAI.IS,2026-11-11 08:00:00,2026-11-11,ENKAI Hisse Haberleri: Mehmet Sinan Tara'dan Patron Alımı - Finans Hattı,0.0,0
+ODAS.IS,2026-11-11 08:00:00,2026-11-11,ODAS Hisse Geri Alımı: Şirketten Yeni 3 Milyon Lotluk Destek - Finans Hattı,0.0,1
+DOAS.IS,2026-11-10 08:00:00,2026-11-10,DOAS Hisse Hedef Fiyat: 5 Kurumun 2027 Beklentisi - Finans Hattı,0.3,0
+TRALT.IS,2026-11-10 13:16:48,2026-11-10,TRALT Hisse Hedef Fiyat 2027: 4 Kurumdan Yeni Rapor - Finans Hattı,0.3,0
+PGSUS.IS,2026-11-10 08:00:00,2026-11-10,"Pegasus (PGSUS) KAP'a duyurdu: Yolcu trafiği 37,6 milyona dayandı! - CNBC-e",0.0,1
+TKFEN.IS,2026-11-10 08:00:00,2026-11-10,Tekfen Holding'de (TKFEN) ortaklık değişikliği! Yüzde... - Hisse.net,0.0,0
+AKSEN.IS,2026-11-10 08:00:00,2026-11-10,AKSEN Hisse Hedef Fiyat: 7 Kurumun Beklentisi Ve Analizler - Finans Hattı,0.3,0
+AKSEN.IS,2026-11-10 08:00:00,2026-11-10,Aksa Enerji (AKSEN) hisse hedef fiyat 2027! 7 aracı kurum açıkladı - Rota Borsa,0.15,0
+ODAS.IS,2026-11-10 08:00:00,2026-11-10,KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** ODAS *** Pay Bazında Devre Kesici Bildirimi - GZT,0.0,1
+ODAS.IS,2026-11-09 08:00:00,2026-11-09,Odaş Elektrik (ODAS) 2026 yılı 3. çeyrek bilançosunu açıkladı! İşte detaylar - Rota Borsa,0.0,0
+HEKTS.IS,2026-11-09 08:00:00,2026-11-09,HEKTS Hisse Hedef Fiyatı Güncellendi (2027 Beklentisi) - Finans Hattı,0.0,0
+DOAS.IS,2026-11-09 08:00:00,2026-11-09,DOAS Temettü Kararı: Şirketten Resmi Açıklama Geldi - Finans Hattı,0.7,1
+DOAS.IS,2026-11-09 08:00:00,2026-11-09,Doğuş Otomotiv (DOAS) beklentileri karşılayamadı! Şirket 3. çeyrekte zarar etti - CNBC-e,-0.7,0
+AEFES.IS,2026-11-09 15:31:34,2026-11-09,AEFES Kredi Notu Açıklandı: Fitch Kararı Ve Detaylar - Finans Hattı,0.0,0
+TRALT.IS,2026-11-09 08:00:00,2026-11-09,Türk Altın'ın (TRALT) 3. çeyrek kârı beklentileri neredeyse ikiye katladı! İşte detaylar - CNBC-e,0.0,0
+ENKAI.IS,2026-11-09 08:00:00,2026-11-09,ENKAI Hisse Hedef Fiyat: 6 Aracı Kurum Analizi - Finans Hattı,0.3,0
+ODAS.IS,2026-11-09 08:00:00,2026-11-09,Odaş Elektrik (ODAS) bilanço zararının sebeplerini açıkladı - Rota Borsa,0.0,0
+BRSAN.IS,2026-11-09 08:00:00,2026-11-09,BRSAN Hisse Hedef Fiyat 2027: 2 Kurumdan Güncelleme - Finans Hattı,0.3,0
+TRMET.IS,2026-11-09 08:00:00,2026-11-09,TR Anadolu Metal'in (TRMET) 9 aylık kârı yüzde 39 geriledi! İşte 3. çeyrek bilançosu - CNBC-e,0.0,0
+ALARK.IS,2026-11-09 08:00:00,2026-11-09,ALARK Temettü Kararı: Alarko Holding Avans Dağıtmayacak - Finans Hattı,0.7,1
+ULKER.IS,2026-11-09 08:00:00,2026-11-09,ULKER Hisse Hedef Fiyat: 5 Kurumdan Güncel Analiz - Finans Hattı,0.3,0
+CWENE.IS,2026-11-09 08:00:00,2026-11-09,KAP *** CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş. *** CWENE *** Sorumluluk Beyanı (Konsolide) - Yeni Şafak,0.0,1
+VESTL.IS,2026-11-09 08:00:00,2026-11-09,Vestel Elektronik (VESTL) hisse hedef fiyat 2027 - Rota Borsa,0.3,0
+AKSA.IS,2026-11-09 08:00:00,2026-11-09,KAP *** AKSA ENERJİ ÜRETİM A.Ş. *** AKSEN *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+ENJSA.IS,2026-11-09 08:00:00,2026-11-09,KAP *** ENERJİSA ENERJİ A.Ş. *** ENJSA *** Esas Sözleşme - Yeni Şafak,0.6,1
+CWENE.IS,2026-11-08 08:00:00,2026-11-08,SASA ASTOR THYAO PGSUS VESTL EUPWR GESAN TUPRS ASELS CWENE Hisse Analizleri - Investing.com Türkiye,0.0,0
+GESAN.IS,2026-11-08 08:00:00,2026-11-08,SASA ASTOR THYAO PGSUS VESTL EUPWR GESAN TUPRS ASELS CWENE Hisse Analizleri - Investing.com Türkiye,0.0,0
+VESTL.IS,2026-11-08 08:00:00,2026-11-08,SASA ASTOR THYAO PGSUS VESTL EUPWR GESAN TUPRS ASELS CWENE Hisse Analizleri - Investing.com Türkiye,0.0,0
 ASELS.IS,2026-11-08 08:00:00,2026-11-08,SASA ASTOR THYAO PGSUS VESTL EUPWR GESAN TUPRS ASELS CWENE Hisse Analizleri - Investing.com Türkiye,0.0,0
+ASTOR.IS,2026-11-08 08:00:00,2026-11-08,SASA ASTOR THYAO PGSUS VESTL EUPWR GESAN TUPRS ASELS CWENE Hisse Analizleri - Investing.com Türkiye,0.0,0
 TUPRS.IS,2026-11-08 08:00:00,2026-11-08,SASA ASTOR THYAO PGSUS VESTL EUPWR GESAN TUPRS ASELS CWENE Hisse Analizleri - Investing.com Türkiye,0.0,0
+THYAO.IS,2026-11-08 08:00:00,2026-11-08,SASA ASTOR THYAO PGSUS VESTL EUPWR GESAN TUPRS ASELS CWENE Hisse Analizleri - Investing.com Türkiye,0.0,0
+EUPWR.IS,2026-11-08 08:00:00,2026-11-08,SASA ASTOR THYAO PGSUS VESTL EUPWR GESAN TUPRS ASELS CWENE Hisse Analizleri - Investing.com Türkiye,0.0,0
+PGSUS.IS,2026-11-08 08:00:00,2026-11-08,SASA ASTOR THYAO PGSUS VESTL EUPWR GESAN TUPRS ASELS CWENE Hisse Analizleri - Investing.com Türkiye,0.0,0
+SASA.IS,2026-11-08 08:00:00,2026-11-08,SASA ASTOR THYAO PGSUS VESTL EUPWR GESAN TUPRS ASELS CWENE Hisse Analizleri - Investing.com Türkiye,0.0,0
+TOASO.IS,2026-11-07 07:23:47,2026-11-07,"Tam 20 hisse için hedef fiyatlar değişti; SISE, FROTO, THYAO, TOASO… - Ekonomim",0.0,0
+SISE.IS,2026-11-07 07:23:47,2026-11-07,"Tam 20 hisse için hedef fiyatlar değişti; SISE, FROTO, THYAO, TOASO… - Ekonomim",0.0,0
+MGROS.IS,2026-11-06 08:00:00,2026-11-06,MGROS Hisse Analizi: 10 Kurumdan Güncel Hedef Fiyatlar - Finans Hattı,0.0,0
+OYAKC.IS,2026-11-06 08:00:00,2026-11-06,"Oyak Çimento’dan (OYAKC) 2,4 milyar TL temettü önerisi - Paratic Haber",0.7,1
+SISE.IS,2026-11-06 08:00:00,2026-11-06,Şişecam (SISE) Hisse Hedef Fiyatları: 5 Kurumdan Analiz - Finans Hattı,0.0,0
+VESTL.IS,2026-11-06 08:00:00,2026-11-06,Vestel'in (VESTL) satışları yüzde 47 düştü: 3. çeyrekte zarar beklentileri aştı - CNBC-e,-0.7,0
+ENKAI.IS,2026-11-06 08:00:00,2026-11-06,Enka İnşaat’tan yatırımcılara 6 milyar TL temettü avansı - Paratic Haber,0.7,1
+OYAKC.IS,2026-11-06 08:00:00,2026-11-06,OYAKC Temettü Kararı Açıklandı: İşte Ödeme Tarihi Ve Tutarı - Finans Hattı,0.7,1
+DOHOL.IS,2026-11-06 08:00:00,2026-11-06,DOHOL Hisse Hedef Fiyat 2027: 6 Kurumun Tahminleri - Finans Hattı,0.3,0
+ENKAI.IS,2026-11-06 08:00:00,2026-11-06,ENKAI Temettü Kararı: 2027 Ödemeleri Ve Detaylar - Finans Hattı,0.7,1
+AEFES.IS,2026-11-05 08:00:00,2026-11-05,AEFES Hisse Hedef Fiyat: 6 Kurumdan Analiz Ve Tavsiyeler - Finans Hattı,0.3,0
+TTKOM.IS,2026-11-05 08:00:00,2026-11-05,TTKOM Hisse Hedef Fiyat: 10 Kurumdan Yeni Beklentiler - Finans Hattı,0.3,0
+SAHOL.IS,2026-11-05 08:00:00,2026-11-05,SAHOL Hisse Analizi: 7 Kurumdan 2027 Hedef Fiyatları - Finans Hattı,0.0,0
 TUPRS.IS,2026-11-05 22:18:09,2026-11-05,"HSBC aracılığıyla en fazla alım/satım yapılan 10 hisse; TUPRS, SASA, DOHOL, THYAO - Ekonomim",0.0,0
+TOASO.IS,2026-11-05 08:00:00,2026-11-05,Tofaş'tan (TOASO) beklentileri aşan 3.çeyrek bilançosu: İşte detaylar! - CNBC-e,0.0,0
+SOKM.IS,2026-11-05 08:00:00,2026-11-05,Şok Marketler (SOKM) bilanço: Üç çeyreğin ardından kara döndü - Paratic Haber,0.0,0
+SOKM.IS,2026-11-05 08:00:00,2026-11-05,Borsanın perakende devi ŞOK Marketler'den (SOKM) beklentileri aşan bilanço: Satış gelirleri arttı - CNBC-e,0.0,0
+DOHOL.IS,2026-11-05 08:00:00,2026-11-05,KAP *** DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş. *** DOHOL *** Özel Durum Açıklaması (Genel) - GZT,0.0,1
+OYAKC.IS,2026-11-05 08:00:00,2026-11-05,OYAKC Hisse Hedef Fiyat: 6 Kurumun Analizi Ve Beklentiler - Finans Hattı,0.3,0
+MPARK.IS,2026-11-05 08:00:00,2026-11-05,MLP Sağlık Bilançosu Sonrası Kurumların MPARK Hissesinde Beklentileri - borsagundem.com.tr,0.0,0
+DOHOL.IS,2026-11-05 22:18:09,2026-11-05,"HSBC aracılığıyla en fazla alım/satım yapılan 10 hisse; TUPRS, SASA, DOHOL, THYAO - Ekonomim",0.0,0
+TRALT.IS,2026-11-05 10:29:49,2026-11-05,Türk Altın İşletmeleri Haberleri ve TRALT Hisse Analizleri - Paratic Haber,0.0,0
+SASA.IS,2026-11-05 22:18:09,2026-11-05,"HSBC aracılığıyla en fazla alım/satım yapılan 10 hisse; TUPRS, SASA, DOHOL, THYAO - Ekonomim",0.0,0
+MGROS.IS,2026-11-05 08:00:00,2026-11-05,KAP *** MİGROS TİCARET A.Ş. *** MGROS *** Sorumluluk Beyanı (Konsolide) - Yeni Şafak,0.0,1
+SAHOL.IS,2026-11-04 08:00:00,2026-11-04,Sabancı Holding (SAHOL) 3. çeyrek bilançosunu açıkladı: Zarardan güçlü kâra geçti! - CNBC-e,0.0,0
+CCOLA.IS,2026-11-04 08:00:00,2026-11-04,CCOLA Hisse Hedef Fiyat 2027: 7 Aracı Kurumdan Analiz - Finans Hattı,0.3,0
+OYAKC.IS,2026-11-04 08:00:00,2026-11-04,OYAK Çimento (OYAKC) 3. çeyrek bilançosunu açıkladı: Kârı yüzde 44 geriledi - CNBC-e,0.0,0
+SAHOL.IS,2026-11-04 08:00:00,2026-11-04,KAP *** HACI ÖMER SABANCI HOLDİNG A.Ş. *** SAHOL *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+TTKOM.IS,2026-11-04 08:00:00,2026-11-04,Türk Telekom'dan (TTKOM) beklentileri aşan bilanço: İşte detaylar! - CNBC-e,0.0,0
 TUPRS.IS,2026-11-04 08:00:00,2026-11-04,Tüpraş (TUPRS) Hisse Hedef Fiyatı Ve Analist Beklentileri - Finans Hattı,0.0,0
-ASELS.IS,2026-10-28 07:00:00,2026-10-28,"Ata Yatırım kolları sıvadı! ASELS, TUPRS, DOAS, MGROS, FROTO... Tam 35 hisse için fiyat tahmini - Ekonomim",0.2,0
+CCOLA.IS,2026-11-03 08:00:00,2026-11-03,KAP *** COCA-COLA İÇECEK A.Ş. *** CCOLA *** Faaliyet Raporu (Konsolide) - Yeni Şafak,0.0,1
+VESTL.IS,2026-11-03 08:00:00,2026-11-03,KAP *** VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş. *** VESTL *** Finansal Duran Varlık Satışı - GZT,0.0,1
+SISE.IS,2026-11-02 08:00:00,2026-11-02,TURK SISE CAM - KAP Haberleri - 2026-11-02 tarihli - Bloomberght,0.0,1
+CWENE.IS,2026-11-02 08:00:00,2026-11-02,CW Enerji (CWENE) Hisselerinde Hukuki Süreçte Son Durum - Finans Hattı,0.0,0
+ENJSA.IS,2026-11-02 08:00:00,2026-11-02,KAP *** ENERJİSA ENERJİ A.Ş. *** ENJSA *** Faaliyet Raporu (Konsolide) - Yeni Şafak,0.0,1
+GESAN.IS,2026-10-30 07:00:00,2026-10-30,Girişim Elektrik (GESAN) 2026 3. Çeyrek Bilanço Beklentisi - Finans Hattı,0.0,0
+DOAS.IS,2026-10-30 07:00:00,2026-10-30,Doğuş Otomotiv’den Volkswagen ile üretim hamlesi: KAP'a bildirildi - Ekonomim,0.0,1
+DOAS.IS,2026-10-28 07:00:00,2026-10-28,"Ata Yatırım kolları sıvadı! ASELS, TUPRS, DOAS, MGROS, FROTO... Tam 35 hisse için fiyat tahmini - Ekonomim",0.08,0
+FROTO.IS,2026-10-28 07:00:00,2026-10-28,"Ata Yatırım kolları sıvadı! ASELS, TUPRS, DOAS, MGROS, FROTO... Tam 35 hisse için fiyat tahmini - Ekonomim",0.08,0
+TKFEN.IS,2026-10-28 07:00:00,2026-10-28,BIST 100’de Yıllık Getirisi Yüzde 50’yi Aşan 11 Hisse - borsagundem.com.tr,0.0,0
+ASELS.IS,2026-10-28 07:00:00,2026-10-28,"Ata Yatırım kolları sıvadı! ASELS, TUPRS, DOAS, MGROS, FROTO... Tam 35 hisse için fiyat tahmini - Ekonomim",0.08,0
+MGROS.IS,2026-10-28 07:00:00,2026-10-28,"Ata Yatırım kolları sıvadı! ASELS, TUPRS, DOAS, MGROS, FROTO... Tam 35 hisse için fiyat tahmini - Ekonomim",0.08,0
+FROTO.IS,2026-10-27 07:00:00,2026-10-27,FROTO’dan yatırımcılarına nakit temettü: Hisse başına ne kadar ödenecek? - Paratic Haber,0.7,1
+GESAN.IS,2026-10-27 07:00:00,2026-10-27,Girişim Elektrik (GESAN) 454 Milyon TL'lik İhale Kazandı - Finans Hattı,0.0,0
+ECILC.IS,2026-10-27 07:00:00,2026-10-27,"ECILC Zarar Açıkladı: Satışlar Düştü, Özkaynaklar Azaldı - Finans Hattı",-1.0,0
+CWENE.IS,2026-10-27 07:00:00,2026-10-27,"Borsada CWENE, PETKM dahil 9 hisse için FDPO güncelleniyor - Paratic Haber",0.0,0
+PETKM.IS,2026-10-27 07:00:00,2026-10-27,"Borsada CWENE, PETKM dahil 9 hisse için FDPO güncelleniyor - Paratic Haber",0.0,0
+EREGL.IS,2026-10-27 07:00:00,2026-10-27,Investing Pro+ ile EREGL Analizi! - Investing.com Türkiye,0.0,0
+EUPWR.IS,2026-10-26 07:00:00,2026-10-26,Hisse Analizleri: ASTOR EUPWR GESAN MİATK YEOTK ASELS TUPRS SASA KTLEV GLRMK GESAN - Investing.com Türkiye,0.0,0
+MIATK.IS,2026-10-26 07:00:00,2026-10-26,Hisse Analizleri: ASTOR EUPWR GESAN MİATK YEOTK ASELS TUPRS SASA KTLEV GLRMK GESAN - Investing.com Türkiye,0.0,0
 ASELS.IS,2026-10-26 07:00:00,2026-10-26,Hisse Analizleri: ASTOR EUPWR GESAN MİATK YEOTK ASELS TUPRS SASA KTLEV GLRMK GESAN - Investing.com Türkiye,0.0,0
-ASELS.IS,2026-10-26 07:00:00,2026-10-26,İntegral Yatırım haftalık listesine ASELS dahil 7 hisse aldı - Paratic Haber,0.4,0
+DOHOL.IS,2026-10-26 07:00:00,2026-10-26,DOHOL: Kanal D Romanya Satılıyor - 109 Milyon Euro - Finans Hattı,0.0,0
 TUPRS.IS,2026-10-26 07:00:00,2026-10-26,Hisse Analizleri: ASTOR EUPWR GESAN MİATK YEOTK ASELS TUPRS SASA KTLEV GLRMK GESAN - Investing.com Türkiye,0.0,0
+KRDMD.IS,2026-10-26 07:00:00,2026-10-26,Kardemir (KRDMD) Hisse Geri Alım Açıklaması (26 Ekim 2026) - Finans Hattı,0.5,1
+SASA.IS,2026-10-26 07:00:00,2026-10-26,Hisse Analizleri: ASTOR EUPWR GESAN MİATK YEOTK ASELS TUPRS SASA KTLEV GLRMK GESAN - Investing.com Türkiye,0.0,0
+ASTOR.IS,2026-10-26 07:00:00,2026-10-26,Hisse Analizleri: ASTOR EUPWR GESAN MİATK YEOTK ASELS TUPRS SASA KTLEV GLRMK GESAN - Investing.com Türkiye,0.0,0
+ASTOR.IS,2026-10-26 07:00:00,2026-10-26,Astor Enerji'den KAP açıklaması: ABD'li firma ile 33 milyon dolarlık sözleşme - CNBC-e,0.6,1
+AKSEN.IS,2026-10-26 07:00:00,2026-10-26,KAP *** AKSA ENERJİ ÜRETİM A.Ş. *** AKSEN *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+GESAN.IS,2026-10-26 07:00:00,2026-10-26,Hisse Analizleri: ASTOR EUPWR GESAN MİATK YEOTK ASELS TUPRS SASA KTLEV GLRMK GESAN - Investing.com Türkiye,0.0,0
+ASELS.IS,2026-10-26 07:00:00,2026-10-26,İntegral Yatırım haftalık listesine ASELS dahil 7 hisse aldı - Paratic Haber,0.4,0
+AKSA.IS,2026-10-26 07:00:00,2026-10-26,KAP *** AKSA ENERJİ ÜRETİM A.Ş. *** AKSEN *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+ECILC.IS,2026-10-25 07:00:00,2026-10-25,"Eczacıbaşı Holding sattı, ECILC yatırımcısı kaybetti: Hisse yarı yarıya düştü, kötü haberler peş peşe geldi - ParaMedya",0.0,0
+MPARK.IS,2026-10-25 07:00:00,2026-10-25,"MPARK'ta 26,8 milyon lotluk hisse devri! Şirketin %14'ü el... - Hisse.net",0.0,0
+MPARK.IS,2026-10-25 07:00:00,2026-10-25,MPARK: Medical Park’ta Hisse Devri Tamamlandı - Finans Hattı,0.0,0
+MPARK.IS,2026-10-25 07:00:00,2026-10-25,MPARK'ta ortaklık yapısı değişti: Lightyear hisselerini devretti - CNBC-e,0.0,0
+MPARK.IS,2026-10-25 07:00:00,2026-10-25,MPARK Ortaklık Yapısı Değişti: Lightyear Hisselerini Devretti - Finans Hattı,0.0,0
+MPARK.IS,2026-10-25 07:00:00,2026-10-25,MLP SAGLIK HIZME - KAP Haberleri - 2026-10-25 tarihli - Bloomberght,0.0,1
+MPARK.IS,2026-10-25 07:00:00,2026-10-25,Medical Park’ta (MPARK) hisse devri - Rota Borsa,0.0,0
+ODAS.IS,2026-10-23 07:00:00,2026-10-23,Odaş Elektrik’ten (ODAS) geri alım açıklaması - Rota Borsa,0.5,1
+ODAS.IS,2026-10-23 07:00:00,2026-10-23,Odaş Elektrik (ODAS) Hisse Geri Alımını Artırdı - Finans Hattı,0.0,1
+BRSAN.IS,2026-10-23 07:00:00,2026-10-23,Borusan (BRSAN) Hisse Hedef Fiyatı Ve Tavsiyesi Güncellendi - Finans Hattı,0.0,0
+GESAN.IS,2026-10-22 07:00:00,2026-10-22,"GESAN’dan 284,7 milyon TL’lik TEİAŞ ihalesi - Paratic Haber",0.0,1
+TKFEN.IS,2026-10-21 07:00:00,2026-10-21,KAP *** TEKFEN HOLDİNG A.Ş. *** TKFEN *** Özel Durum Açıklaması (Genel) - GZT,0.0,1
+SOKM.IS,2026-10-21 07:00:00,2026-10-21,Şok Marketler (SOKM) hisseleri 12 ay içinde bu fiyatı görebilir - Rota Borsa,0.0,0
+ENERY.IS,2026-10-21 07:00:00,2026-10-21,KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** ENERY *** Pay Bazında Devre Kesici Bildirimi - Yeni Şafak,0.0,1
+VESTL.IS,2026-10-16 07:00:00,2026-10-16,"KAP *** VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş. *** VESBE,VESTL *** Özel Durum Açıklaması (Genel) - Yeni Şafak",0.0,1
+HEKTS.IS,2026-10-15 07:00:00,2026-10-15,KAP *** HEKTAŞ TİCARET T.A.Ş. *** HEKTS *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+ASTOR.IS,2026-10-14 07:00:00,2026-10-14,Astor Enerji temettü ödemesi yarın: Hesaplara ne zaman geçecek? - CNBC-e,0.7,1
+SOKM.IS,2026-10-14 07:00:00,2026-10-14,"ASELS, ULKER, BIMAS, MGROS, SOKM… Tam 34 hisse için aracı kurumlar fiyat tahmini açıkladı. - Ekonomim",0.0,0
+ULKER.IS,2026-10-14 07:00:00,2026-10-14,"ASELS, ULKER, BIMAS, MGROS, SOKM… Tam 34 hisse için aracı kurumlar fiyat tahmini açıkladı. - Ekonomim",0.0,0
 ASELS.IS,2026-10-14 07:00:00,2026-10-14,"ASELS, ULKER, BIMAS, MGROS, SOKM… Tam 34 hisse için aracı kurumlar fiyat tahmini açıkladı. - Ekonomim",0.0,0
+BIMAS.IS,2026-10-14 07:00:00,2026-10-14,"ASELS, ULKER, BIMAS, MGROS, SOKM… Tam 34 hisse için aracı kurumlar fiyat tahmini açıkladı. - Ekonomim",0.0,0
+ASTOR.IS,2026-10-14 07:00:00,2026-10-14,"Borsa İstanbul, ASTOR ve Ebebek için temettü hak kullanım tarihini duyurdu - Investing.com Türkiye",0.7,1
+MGROS.IS,2026-10-14 07:00:00,2026-10-14,"ASELS, ULKER, BIMAS, MGROS, SOKM… Tam 34 hisse için aracı kurumlar fiyat tahmini açıkladı. - Ekonomim",0.0,0
+CWENE.IS,2026-10-13 07:00:00,2026-10-13,Hisse Analizleri: KTLEV TERA ASTOR ASELSAN SASA EUPWR GESAN YEOTK TÜPRAŞ CWENE MİA - Investing.com Türkiye,0.0,0
+EUPWR.IS,2026-10-13 07:00:00,2026-10-13,Hisse Analizleri: KTLEV TERA ASTOR ASELSAN SASA EUPWR GESAN YEOTK TÜPRAŞ CWENE MİA - Investing.com Türkiye,0.0,0
+GESAN.IS,2026-10-13 07:00:00,2026-10-13,Hisse Analizleri: KTLEV TERA ASTOR ASELSAN SASA EUPWR GESAN YEOTK TÜPRAŞ CWENE MİA - Investing.com Türkiye,0.0,0
+ASTOR.IS,2026-10-13 07:00:00,2026-10-13,Hisse Analizleri: KTLEV TERA ASTOR ASELSAN SASA EUPWR GESAN YEOTK TÜPRAŞ CWENE MİA - Investing.com Türkiye,0.0,0
+SASA.IS,2026-10-13 07:00:00,2026-10-13,Hisse Analizleri: KTLEV TERA ASTOR ASELSAN SASA EUPWR GESAN YEOTK TÜPRAŞ CWENE MİA - Investing.com Türkiye,0.0,0
+GUBRF.IS,2026-10-13 07:00:00,2026-10-13,GUBRF Temettü Detayları: Brüt Ve Net Ödeme Miktarları - Finans Hattı,0.7,1
+SOKM.IS,2026-10-12 07:00:00,2026-10-12,Günlük hisse önerileri AGHOL ve SOKM oldu - Paratic Haber,0.0,0
+DOAS.IS,2026-10-12 07:00:00,2026-10-12,DOAS 2027 Temettü Tahmini: İş Yatırım'dan Yeni Rapor - Finans Hattı,1.0,1
+AHGAZ.IS,2026-10-12 07:00:00,2026-10-12,"KAP *** KAMUYU AYDINLATMA PLATFORMU *** AHGAZ,AVHOL,BIOEN,DHS,GSDHO,ICUGS,KTLEV,MMCAS,OYLUM,PETKM,RALYH,RVS,TERA,TRA,TUCLK,ZJB *** - Yeni Şafak",0.0,1
+TRMET.IS,2026-10-12 07:00:00,2026-10-12,TR ANADOLU METAL MADENCILIK (TRMET) 13 Ekim Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 TUPRS.IS,2026-10-11 07:00:00,2026-10-11,TÜPRAŞ (TUPRS) 12 Ekim Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
-THYAO.IS,2026-10-09 07:00:00,2026-10-09,"THYAO, SOKM ve ISCTR dahil 9 hisse için hedef fiyat açıklandı - Paratic Haber",0.3,0
+GUBRF.IS,2026-10-11 07:00:00,2026-10-11,GUBRE FABRIK (GUBRF) 12 Ekim Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SOKM.IS,2026-10-09 07:00:00,2026-10-09,"THYAO, SOKM ve ISCTR dahil 9 hisse için hedef fiyat açıklandı - Paratic Haber",0.15,0
+SOKM.IS,2026-10-09 07:00:00,2026-10-09,Şok Marketler (SOKM) hisseleri 12 ay içinde bu rakamı görebilir - Rota Borsa,0.0,0
+SOKM.IS,2026-10-09 12:17:05,2026-10-09,"SOKM 57,55 TL'den 97 TL'ye yükselecek mi? Gedik Yatırım açıkladı - YatırımX",0.4,0
+KRDMD.IS,2026-10-09 07:00:00,2026-10-09,"Kardemir’de 1,7 milyon TL nominal tutarlı hisse alımı - Paratic Haber",0.0,0
+THYAO.IS,2026-10-09 07:00:00,2026-10-09,"THYAO, SOKM ve ISCTR dahil 9 hisse için hedef fiyat açıklandı - Paratic Haber",0.15,0
+AHGAZ.IS,2026-10-08 05:30:02,2026-10-08,AHGAZ Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+ASTOR.IS,2026-10-08 07:00:00,2026-10-08,İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi,0.0,0
+CCOLA.IS,2026-10-08 07:00:00,2026-10-08,Günlük hisse önerisi CCOLA: Hedef ve zarar kes açıklandı - Paratic Haber,-0.7,0
+ENERY.IS,2026-10-07 07:00:00,2026-10-07,"KAP *** DÜNYA KATILIM BANKASI A.Ş. *** AHGAZ,ENERY,ADA *** Özel Durum Açıklaması (Genel) - Yeni Şafak",0.0,1
+AHGAZ.IS,2026-10-07 07:00:00,2026-10-07,"KAP *** DÜNYA KATILIM BANKASI A.Ş. *** AHGAZ,ENERY,ADA *** Özel Durum Açıklaması (Genel) - Yeni Şafak",0.0,1
 ASELS.IS,2026-10-07 07:00:00,2026-10-07,Aselsan (ASELS) Hisseleri Bank Of America Satışıyla Düştü - Finans Hattı,0.0,0
+ENERY.IS,2026-10-07 19:19:03,2026-10-07,ENERY Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+ASTOR.IS,2026-10-06 07:00:00,2026-10-06,BIST:ASTOR için evrenaksu tarafından ASTOR YÜKSELİŞİ DEVAM EDER Mİ? YTD - TradingView,0.0,0
+ENERY.IS,2026-10-06 07:00:00,2026-10-06,Borsada şok karar: O 3 hissede işlemler neden aniden durduruldu? - MANŞETİZ,0.0,0
+HEKTS.IS,2026-10-06 07:00:00,2026-10-06,"BIST:HEKTS için ahmetguventp tarafından HEKTS Neden Düşürüldü? Tahsisli Neden 3,39 TL den yapılıyor? - TradingView",0.0,0
 THYAO.IS,2026-10-06 07:00:00,2026-10-06,Yurtdışına 3 milyarlık transfer! - Sabah,0.0,0
-TUPRS.IS,2026-09-30 07:00:00,2026-09-30,TÜPRAŞ 2. TAKSİT TEMETTÜ ÖDEME TARİHİ AÇIKLANDI! Tüpraş (TUPRS) 2026 2. taksit ödemesi ne zaman hesaplara yansıyacak? - Uzmanpara,0.7,1
+BRSAN.IS,2026-10-06 07:00:00,2026-10-06,Borusan (BRSAN) 3. Çeyrek Bilanço Tarihi Ve Detayları - Finans Hattı,0.0,0
+TRALT.IS,2026-10-06 07:00:00,2026-10-06,"Borsa İstanbul, TRALT için 0,5 TL temettü açıkladı - Investing.com Türkiye",0.7,1
+MGROS.IS,2026-10-05 07:00:00,2026-10-05,MIGROS TICARET A - KAP Haberleri - 2026-10-05 tarihli - Bloomberght,0.0,1
+ASTOR.IS,2026-10-05 07:00:00,2026-10-05,İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi,0.0,0
+AKSEN.IS,2026-10-05 07:00:00,2026-10-05,AKSEN hissesi için dikkat çeken hedef fiyat! İş Yatırım model portföye aldı - Yeşil Afşin Gazetesi,0.7,0
+AEFES.IS,2026-10-05 07:00:00,2026-10-05,Bugün Temettü Ödeyen 2 Hissenin Fiyatında Düzeltme Yapıldı! - borsagundem.com.tr,0.7,1
+HEKTS.IS,2026-10-05 07:00:00,2026-10-05,"KAP *** OYAK YATIRIM MENKUL DEĞERLER A.Ş. *** HEKTS,OYA,OYYAT *** Özel Durum Açıklaması (Genel) - Yeni Şafak",0.0,1
+TKFEN.IS,2026-10-05 07:00:00,2026-10-05,KAP *** TEKFEN HOLDİNG A.Ş. *** TKFEN *** Genel Kurul İşlemlerine İlişkin Bildirim - Yeni Şafak,0.0,1
+AEFES.IS,2026-10-05 07:00:00,2026-10-05,"AEFES ve SUNTK, 5 Ekim’den itibaren ex-dividend işlem görecek - Investing.com Türkiye",0.0,0
+TRALT.IS,2026-10-05 07:00:00,2026-10-05,"Türk Altın İşletmeleri, hisse başına 0,50 TL temettü dağıtacak - Investing.com Türkiye",0.7,1
+TRALT.IS,2026-10-05 07:00:00,2026-10-05,Türk Altın İşletmeleri (TRALT) Temettü Ödeme Tarihi Açıklandı - Finans Hattı,0.7,1
+HEKTS.IS,2026-10-05 07:00:00,2026-10-05,KAP *** HEKTAŞ TİCARET T.A.Ş. *** HEKTS *** Sermaye Artırımı - Azaltımı İşlemlerine İlişkin Bildirim - Yeni Şafak,0.0,1
+AKSA.IS,2026-10-04 07:00:00,2026-10-04,BIST:AKSA için onursayilgan tarafından AKSA - TradingView,0.0,0
+GESAN.IS,2026-10-02 07:00:00,2026-10-02,KAP *** GİRİŞİM ELEKTRİK SANAYİ TAAHHÜT VE TİCARET A.Ş. *** GESAN *** İhale Süreci / Sonucu - Yeni Şafak,0.0,1
+AKSA.IS,2026-10-01 07:00:00,2026-10-01,Aksa Enerji'den temettü açıklaması - Habertürk,0.7,1
+VESTL.IS,2026-10-01 07:00:00,2026-10-01,KAP *** VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş. *** VESTL *** Kredi Derecelendirmesi - Yeni Şafak,0.0,1
+SASA.IS,2026-10-01 07:00:00,2026-10-01,SASA eylül ayı satış rakamlarını açıkladı | ForInvest - Foreks.com,0.0,0
+PETKM.IS,2026-10-01 07:00:00,2026-10-01,PETKİM PETROKİMYA (PETKM) 02 Ekim Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AKSEN.IS,2026-09-30 07:00:00,2026-09-30,Aksa Enerji’den (AKSEN) 6.200 MW kurulu güç hedefi - Paratic Haber,0.0,0
+MPARK.IS,2026-09-30 07:00:00,2026-09-30,"KAP *** BORSA İSTANBUL A.Ş. *** GRSEL,MPARK,NETAS *** Endeks Şirketlerinde Değişiklik - Yeni Şafak",0.0,1
 TUPRS.IS,2026-09-30 07:00:00,2026-09-30,"TÜPRAŞ 2. taksit temettü ödemesi ne zaman yatacak, saat kaçta hesaba geçer? TÜPRAŞ (TUPRS) temettü ödemesi 2026 || - Bigpara",0.7,1
+MPARK.IS,2026-09-30 07:00:00,2026-09-30,"KAP *** BORSA İSTANBUL A.Ş. *** GRSEL,MPARK,NETAS *** Endeks Şirketlerinde Değişiklik - GZT",0.0,1
+GUBRF.IS,2026-09-30 07:00:00,2026-09-30,Gübretaş (GUBRF) Temettü Kararı Ve Detayları - Finans Hattı,0.7,1
+CCOLA.IS,2026-09-30 07:00:00,2026-09-30,COCA COLA ICECEK (CCOLA) 01 Ekim Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+GUBRF.IS,2026-09-30 07:00:00,2026-09-30,KAP *** GÜBRE FABRİKALARI T.A.Ş. *** GUBRF *** Kar Payı Dağıtım İşlemlerine İlişkin Bildirim - Yeni Şafak,0.4,1
+TUPRS.IS,2026-09-30 07:00:00,2026-09-30,TÜPRAŞ 2. TAKSİT TEMETTÜ ÖDEME TARİHİ AÇIKLANDI! Tüpraş (TUPRS) 2026 2. taksit ödemesi ne zaman hesaplara yansıyacak? - Uzmanpara,0.7,1
 TUPRS.IS,2026-09-30 07:00:00,2026-09-30,Borsa İstanbul'da temettü ödemesi: 4 hissede fiyatlar değişiyor - CNBC-e,0.7,1
 TUPRS.IS,2026-09-30 07:00:00,2026-09-30,TÜPRAŞ 2. TAKSİT TEMETTÜ ÖDEME TARİHİ BELLİ OLDU! TÜPRAŞ Temettü Ödemesi Ne Zaman Hesaplara Yatacak? TUPRS Temettü Takvimi - CNN Türk,0.7,1
+ENJSA.IS,2026-09-30 07:00:00,2026-09-30,KAP *** ENERJİSA ENERJİ A.Ş. *** ENJSA *** Pay Dışında Sermaye Piyasası Aracı İşlemlerine İlişkin Bildirim (Faiz İçeren) - Yeni Şafak,0.0,1
+ENJSA.IS,2026-09-29 07:00:00,2026-09-29,KAP *** ENERJİSA ENERJİ A.Ş. *** ENJSA *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+EKGYO.IS,2026-09-29 07:00:00,2026-09-29,"Emlak Konut'tan EKGYO hisselerinde geri alım: 5,79 milyon adede ulaştı - Herbir Emlak",0.5,1
+CWENE.IS,2026-09-29 07:00:00,2026-09-29,CW Enerji hisselerinde sert düşüş! Hisse yine taban seviyesinde - ekovitrin,-0.4,0
+CWENE.IS,2026-09-28 07:00:00,2026-09-28,KAP *** CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş. *** CWENE *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+TCELL.IS,2026-09-28 07:00:00,2026-09-28,TURKCELL (TCELL) 29 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ASTOR.IS,2026-09-28 07:00:00,2026-09-28,"Astor Enerji, medyada yer alan haberlere ilişkin açıklama yayınladı - Foreks.com",0.0,0
+SASA.IS,2026-09-27 07:00:00,2026-09-27,SASA POLYESTER (SASA) 28 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+FROTO.IS,2026-09-27 07:00:00,2026-09-27,FORD OTOSAN (FROTO) 28 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AEFES.IS,2026-09-27 07:00:00,2026-09-27,Borsa İstanbul'da temettü rüzgarı: İşte kar payı dağıtacak 41 şirket ve tarihler - CNBC-e,1.0,1
 TUPRS.IS,2026-09-27 07:00:00,2026-09-27,TÜPRAŞ TEMETTÜ 2. TAKSİT ÖDEMESİ NE ZAMAN? 2026 TUPRS (TÜPRAŞ) temettü 2. taksit ödeme tarihi ve hisse başına yatacak tutar belli oldu! - Habertürk,0.7,1
 TUPRS.IS,2026-09-26 07:00:00,2026-09-26,"TÜPRAŞ temettü 2. taksit ödemesi ne zaman yatacak, hangi gün hesaba geçer? TUPRS (TÜPRAŞ) temettü 2. taksit ödeme tarihi 2026 - Bigpara",0.7,1
+EKGYO.IS,2026-09-26 07:00:00,2026-09-26,KAP *** EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. *** EKGYO *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+KRDMD.IS,2026-09-25 07:00:00,2026-09-25,KRDMD: Kardemir'den 750 Milyon TL Geri Alım Kararı - Finans Hattı,0.5,1
+MPARK.IS,2026-09-25 07:00:00,2026-09-25,"Günün öne çıkan gelişmeleri: MPARK, AKFIS, PETKM, TCELL, TMPOL - Midas",0.0,0
+MPARK.IS,2026-09-25 07:00:00,2026-09-25,MLP Sağlık büyüme yolunda adım attı: Hisse için hedef fiyat ne? - Paratic Haber,0.7,0
+PETKM.IS,2026-09-24 07:00:00,2026-09-24,PETKİM PETROKİMYA (PETKM) 25 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ULKER.IS,2026-09-24 07:00:00,2026-09-24,ULKER BISKUVI (ULKER) 25 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 KCHOL.IS,2026-09-24 07:00:00,2026-09-24,KOÇ HOLDİNG (KCHOL) 25 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-09-24 07:00:00,2026-09-24,ŞİŞECAM (SISE) 25 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SASA.IS,2026-09-24 07:00:00,2026-09-24,SASA POLYESTER (SASA) 25 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 THYAO.IS,2026-09-24 07:00:00,2026-09-24,TÜRK HAVA YOLLARI (THYAO) 25 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+BIMAS.IS,2026-09-24 07:00:00,2026-09-24,BİM BİRLEŞİK MAĞAZALAR (BIMAS) 25 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+GUBRF.IS,2026-09-24 07:00:00,2026-09-24,"GUBRF'den 1,5 milyar TL'lik kâr payı kararı - CNBC-e",0.4,0
+GUBRF.IS,2026-09-24 07:00:00,2026-09-24,GUBRE FABRIK (GUBRF) 25 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MIATK.IS,2026-09-24 07:00:00,2026-09-24,MIA TEKNOLOJI (MIATK) 25 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-09-24 07:00:00,2026-09-24,KARDEMIR (KRDMD) 25 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-09-24 07:00:00,2026-09-24,TAV HAVALIMANLARI (TAVHL) 25 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AKSEN.IS,2026-09-24 07:00:00,2026-09-24,"7 Hissede Temerrüt Alışı: KTLEV, AKSEN Ve Diğerleri - Finans Hattı",0.0,0
+EKGYO.IS,2026-09-24 07:00:00,2026-09-24,EMLAK KONUT GMYO (EKGYO) 25 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+GUBRF.IS,2026-09-24 07:00:00,2026-09-24,KAP *** GÜBRE FABRİKALARI T.A.Ş. *** GUBRF *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+AKSA.IS,2026-09-24 07:00:00,2026-09-24,KAP *** AKSA AKRİLİK KİMYA SANAYİİ A.Ş. *** AKSA *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+CIMSA.IS,2026-09-23 07:00:00,2026-09-23,CIMSA (CIMSA) 24 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+BRSAN.IS,2026-09-23 07:00:00,2026-09-23,BORUSAN BORU SANAYI (BRSAN) 24 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-09-23 07:00:00,2026-09-23,ALARKO HOLDING (ALARK) 24 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EREGL.IS,2026-09-23 07:00:00,2026-09-23,EREĞLİ DEMİR ÇELİK (EREGL) 23 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ASTOR.IS,2026-09-23 07:00:00,2026-09-23,İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi,0.0,0
+GUBRF.IS,2026-09-23 07:00:00,2026-09-23,GUBRE FABRIK (GUBRF) 24 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-09-23 07:00:00,2026-09-23,TAV HAVALIMANLARI (TAVHL) 24 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TOASO.IS,2026-09-23 07:00:00,2026-09-23,TOFAS OTO. FAB. (TOASO) 24 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MIATK.IS,2026-09-23 07:00:00,2026-09-23,MIA TEKNOLOJI (MIATK) 24 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SASA.IS,2026-09-23 07:00:00,2026-09-23,SASA POLYESTER (SASA) 24 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+OYAKC.IS,2026-09-23 07:00:00,2026-09-23,OYAK CIMENTO (OYAKC) 24 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EKGYO.IS,2026-09-23 07:00:00,2026-09-23,EMLAK KONUT GMYO (EKGYO) 24 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-09-23 07:00:00,2026-09-23,KARDEMIR (KRDMD) 24 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-09-23 07:00:00,2026-09-23,ŞİŞECAM (SISE) 24 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EREGL.IS,2026-09-23 07:00:00,2026-09-23,EREĞLİ DEMİR ÇELİK (EREGL) 24 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EKGYO.IS,2026-09-22 07:00:00,2026-09-22,KAP *** EMLAK KONUT GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. *** EKGYO *** Payların Geri Alınmasına İlişkin Bildirim - Yeni Şafak,0.0,1
+ULKER.IS,2026-09-22 07:00:00,2026-09-22,ULKER BISKUVI (ULKER) 23 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+GESAN.IS,2026-09-22 07:00:00,2026-09-22,"GESAN, 74 milyon dolarlık sözleşme imzaladı - Paratic Haber",0.6,1
+ENKAI.IS,2026-09-22 07:00:00,2026-09-22,ENKA INSAAT (ENKAI) 23 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MIATK.IS,2026-09-22 07:00:00,2026-09-22,MIA TEKNOLOJI (MIATK) 23 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-09-22 07:00:00,2026-09-22,Borsada üç şirket için temettü ödeme günü: Yeni fiyatlar açıklandı - Paratic Haber,0.7,1
+TCELL.IS,2026-09-22 07:00:00,2026-09-22,TURKCELL (TCELL) 23 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 THYAO.IS,2026-09-22 07:00:00,2026-09-22,TÜRK HAVA YOLLARI (THYAO) 23 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-09-22 07:00:00,2026-09-22,PEGASUS (PGSUS) 23 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-09-22 07:00:00,2026-09-22,ALARKO HOLDING (ALARK) 23 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CIMSA.IS,2026-09-22 07:00:00,2026-09-22,CIMSA (CIMSA) 23 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EKGYO.IS,2026-09-22 07:00:00,2026-09-22,Emlak Konut’tan (EKGYO) 1 milyar TL’lik geri alım programı - Paratic Haber,0.5,1
+SASA.IS,2026-09-22 07:00:00,2026-09-22,SASA POLYESTER (SASA) 23 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-09-21 07:00:00,2026-09-21,Borsada 3 şirket yarın temettü ödeyecek - CNBC-e,0.7,1
+FROTO.IS,2026-09-21 07:00:00,2026-09-21,FORD OTOSAN (FROTO) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ASTOR.IS,2026-09-21 07:00:00,2026-09-21,"Astor Enerji için Gedik Yatırım hedef fiyat belirlerken, Alnus model portföyüne ekledi - Foreks.com",0.7,0
+EREGL.IS,2026-09-21 07:00:00,2026-09-21,EREĞLİ DEMİR ÇELİK (EREGL) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-09-21 07:00:00,2026-09-21,"KAP *** TÜRK ALTIN İŞLETMELERİ A.Ş. *** TRMET,TRALT *** Pay Alım Satım Bildirimi - Yeni Şafak",0.0,1
+ENKAI.IS,2026-09-21 07:00:00,2026-09-21,ENKA INSAAT (ENKAI) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-09-21 07:00:00,2026-09-21,"Borsa İstanbul, GIPTA, MACKO ve TAVHL için temettü duyurusu yaptı - Investing.com Türkiye",0.7,1
+AKSA.IS,2026-09-21 07:00:00,2026-09-21,İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi,0.0,0
+KRDMD.IS,2026-09-21 07:00:00,2026-09-21,KARDEMIR (KRDMD) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MIATK.IS,2026-09-21 07:00:00,2026-09-21,MIA TEKNOLOJI (MIATK) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MGROS.IS,2026-09-21 07:00:00,2026-09-21,MIGROS TICARET (MGROS) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ASTOR.IS,2026-09-21 07:00:00,2026-09-21,ASTOR ENERJI (ASTOR) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CIMSA.IS,2026-09-21 07:00:00,2026-09-21,CIMSA (CIMSA) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRALT.IS,2026-09-21 07:00:00,2026-09-21,TURK ALTIN ISLETMELERI (TRALT) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TTKOM.IS,2026-09-21 07:00:00,2026-09-21,TURK TELEKOM (TTKOM) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TOASO.IS,2026-09-21 07:00:00,2026-09-21,TOFAS OTO. FAB. (TOASO) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+GUBRF.IS,2026-09-21 07:00:00,2026-09-21,GUBRE FABRIK (GUBRF) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-09-21 07:00:00,2026-09-21,ŞİŞECAM (SISE) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EKGYO.IS,2026-09-21 07:00:00,2026-09-21,EMLAK KONUT GMYO (EKGYO) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-09-21 07:00:00,2026-09-21,TR ANADOLU METAL MADENCILIK (TRMET) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-09-21 07:00:00,2026-09-21,ALARKO HOLDING (ALARK) 22 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CIMSA.IS,2026-09-20 07:00:00,2026-09-20,CIMSA (CIMSA) 21 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SASA.IS,2026-09-20 07:00:00,2026-09-20,SASA POLYESTER (SASA) 21 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+GUBRF.IS,2026-09-20 07:00:00,2026-09-20,GUBRE FABRIK (GUBRF) 21 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 KCHOL.IS,2026-09-20 07:00:00,2026-09-20,KOÇ HOLDİNG (KCHOL) 21 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EREGL.IS,2026-09-20 07:00:00,2026-09-20,EREĞLİ DEMİR ÇELİK (EREGL) 21 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-09-20 07:00:00,2026-09-20,ALARKO HOLDING (ALARK) 21 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EKGYO.IS,2026-09-20 07:00:00,2026-09-20,EMLAK KONUT GMYO (EKGYO) 21 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 THYAO.IS,2026-09-20 07:00:00,2026-09-20,TÜRK HAVA YOLLARI (THYAO) 21 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 AKBNK.IS,2026-09-20 07:00:00,2026-09-20,AKBANK (AKBNK) 21 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TOASO.IS,2026-09-20 07:00:00,2026-09-20,TOFAS OTO. FAB. (TOASO) 21 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MIATK.IS,2026-09-18 07:00:00,2026-09-18,MİA Teknoloji’den yatırım fonlarının payı için açıklama - Paratic Haber,0.4,0
+EUPWR.IS,2026-09-18 07:00:00,2026-09-18,KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** EUPWR *** Pay Bazında Devre Kesici Bildirimi - Yeni Şafak,0.0,1
+BIMAS.IS,2026-09-18 07:00:00,2026-09-18,BİM'den temettü ödemesi: Yatırımcıların hesabına geçti - CNBC-e,0.7,1
+KRDMD.IS,2026-09-18 07:00:00,2026-09-18,QNB Invest’ten hisse değişikliği: KRDMD listeye girdi - Paratic Haber,0.0,0
+CCOLA.IS,2026-09-17 07:00:00,2026-09-17,COCA COLA ICECEK (CCOLA) 18 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-09-17 07:00:00,2026-09-17,ALARKO HOLDING (ALARK) 18 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CIMSA.IS,2026-09-17 07:00:00,2026-09-17,CIMSA (CIMSA) 18 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENERY.IS,2026-09-17 07:00:00,2026-09-17,Enerya Enerji (ENERY) Geri Alım Programını Başlattı: Detaylar - Finans Hattı,0.5,1
+GUBRF.IS,2026-09-17 07:00:00,2026-09-17,GUBRE FABRIK (GUBRF) 18 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MIATK.IS,2026-09-17 07:00:00,2026-09-17,MIA TEKNOLOJI (MIATK) 18 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TTKOM.IS,2026-09-17 07:00:00,2026-09-17,TURK TELEKOM (TTKOM) 18 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-09-17 07:00:00,2026-09-17,KARDEMIR (KRDMD) 18 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TOASO.IS,2026-09-17 07:00:00,2026-09-17,TOFAS OTO. FAB. (TOASO) 18 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AKSA.IS,2026-09-17 07:00:00,2026-09-17,Akkök Holding (AKSA) Hisse Alımını Açıklayarak Payını Artırdı - Finans Hattı,0.0,0
+EREGL.IS,2026-09-17 07:00:00,2026-09-17,EREĞLİ DEMİR ÇELİK (EREGL) 18 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-09-17 07:00:00,2026-09-17,ŞİŞECAM (SISE) 18 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MGROS.IS,2026-09-17 07:00:00,2026-09-17,MIGROS TICARET (MGROS) 18 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 AKBNK.IS,2026-09-17 07:00:00,2026-09-17,AKBANK (AKBNK) 18 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AEFES.IS,2026-09-17 07:00:00,2026-09-17,ANADOLU EFES (AEFES) 18 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 AKBNK.IS,2026-09-16 07:00:00,2026-09-16,AKBANK (AKBNK) 17 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CCOLA.IS,2026-09-16 07:00:00,2026-09-16,COCA COLA ICECEK (CCOLA) 17 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TTKOM.IS,2026-09-16 07:00:00,2026-09-16,TURK TELEKOM (TTKOM) 17 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-09-16 07:00:00,2026-09-16,KARDEMIR (KRDMD) 17 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-09-16 07:00:00,2026-09-16,TAV HAVALIMANLARI (TAVHL) 17 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ECILC.IS,2026-09-16 07:00:00,2026-09-16,KAP *** BORSA İSTANBUL BISTECH DEVRE KESİCİ UYGULAMASI *** ECILC *** Pay Bazında Devre Kesici Bildirimi - GZT,0.0,1
+GUBRF.IS,2026-09-16 07:00:00,2026-09-16,GUBRE FABRIK (GUBRF) 17 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-09-16 07:00:00,2026-09-16,ALARKO HOLDING (ALARK) 17 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EKGYO.IS,2026-09-16 07:00:00,2026-09-16,EMLAK KONUT GMYO (EKGYO) 17 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENKAI.IS,2026-09-16 07:00:00,2026-09-16,ENKA INSAAT (ENKAI) 17 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AEFES.IS,2026-09-16 07:00:00,2026-09-16,ANADOLU EFES (AEFES) 17 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENERY.IS,2026-09-15 21:07:46,2026-09-15,ENERYA ENERJI AS - KAP Haberleri - 2026-09-15 tarihli - Bloomberght,0.0,1
+TTKOM.IS,2026-09-15 07:00:00,2026-09-15,TURK TELEKOM (TTKOM) 16 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-09-15 07:00:00,2026-09-15,TR ANADOLU METAL MADENCILIK (TRMET) 16 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TOASO.IS,2026-09-15 07:00:00,2026-09-15,TOFAS OTO. FAB. (TOASO) 16 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AEFES.IS,2026-09-15 07:00:00,2026-09-15,ANADOLU EFES (AEFES) 16 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-09-15 07:00:00,2026-09-15,TAV HAVALIMANLARI (TAVHL) 16 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AHGAZ.IS,2026-09-15 21:07:44,2026-09-15,AHLATCI DOGAL GA - KAP Haberleri - 2026-09-15 tarihli - Bloomberght,0.0,1
 AKBNK.IS,2026-09-15 07:00:00,2026-09-15,AKBANK (AKBNK) 16 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EKGYO.IS,2026-09-15 07:00:00,2026-09-15,Borsada 13 hisse için hedef fiyat: EKGYO ve BIMAS listede - Paratic Haber,0.15,0
+ALARK.IS,2026-09-15 07:00:00,2026-09-15,ALARKO HOLDING (ALARK) 16 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MIATK.IS,2026-09-15 07:00:00,2026-09-15,MIA TEKNOLOJI (MIATK) 16 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+BIMAS.IS,2026-09-15 07:00:00,2026-09-15,Borsada 13 hisse için hedef fiyat: EKGYO ve BIMAS listede - Paratic Haber,0.15,0
+KRDMD.IS,2026-09-15 07:00:00,2026-09-15,KARDEMIR (KRDMD) 16 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+GUBRF.IS,2026-09-15 07:00:00,2026-09-15,GUBRE FABRIK (GUBRF) 16 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PETKM.IS,2026-09-15 07:00:00,2026-09-15,PETKİM PETROKİMYA (PETKM) 16 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CCOLA.IS,2026-09-15 07:00:00,2026-09-15,COCA COLA ICECEK (CCOLA) 16 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-09-15 07:00:00,2026-09-15,ŞİŞECAM (SISE) 16 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ULKER.IS,2026-09-14 07:00:00,2026-09-14,"ULKER Hisse Grafiği, Fiyatı, Yorumu — BIST:ULKER - TradingView",0.0,0
 AKBNK.IS,2026-09-14 07:00:00,2026-09-14,AKBANK (AKBNK) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
-ASELS.IS,2026-09-13 07:00:00,2026-09-13,"Aracı kurumlar 12 hisse için hedef fiyat açıkladı. TUPRS, ASELS, FROTO, PETKM, MGROS… - Ekonomim",0.15,0
-TUPRS.IS,2026-09-13 07:00:00,2026-09-13,"Aracı kurumlar 12 hisse için hedef fiyat açıkladı. TUPRS, ASELS, FROTO, PETKM, MGROS… - Ekonomim",0.15,0
-KCHOL.IS,2026-09-10 07:00:00,2026-09-10,KOÇ HOLDİNG (KCHOL) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
-AKBNK.IS,2026-09-10 07:00:00,2026-09-10,AKBANK (AKBNK) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EREGL.IS,2026-09-14 07:00:00,2026-09-14,EREĞLİ DEMİR ÇELİK (EREGL) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-09-14 07:00:00,2026-09-14,ŞİŞECAM (SISE) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-09-14 07:00:00,2026-09-14,KARDEMIR (KRDMD) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TTKOM.IS,2026-09-14 07:00:00,2026-09-14,TURK TELEKOM (TTKOM) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+GUBRF.IS,2026-09-14 07:00:00,2026-09-14,GUBRE FABRIK (GUBRF) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TOASO.IS,2026-09-14 07:00:00,2026-09-14,TOFAS OTO. FAB. (TOASO) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+BRSAN.IS,2026-09-14 07:00:00,2026-09-14,BORUSAN BORU SANAYI (BRSAN) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AEFES.IS,2026-09-14 07:00:00,2026-09-14,ANADOLU EFES (AEFES) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EKGYO.IS,2026-09-14 07:00:00,2026-09-14,EMLAK KONUT GMYO (EKGYO) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CCOLA.IS,2026-09-14 07:00:00,2026-09-14,COCA COLA ICECEK (CCOLA) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+VESTL.IS,2026-09-14 07:00:00,2026-09-14,KAP *** VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş. *** VESTL *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+TAVHL.IS,2026-09-14 07:00:00,2026-09-14,TAV HAVALIMANLARI (TAVHL) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SOKM.IS,2026-09-14 07:00:00,2026-09-14,"Hareketli Olması Beklenen Hisseler: TUPRS, SOKM Teknik Analiz - Finans Hattı",0.0,0
+ENERY.IS,2026-09-14 07:00:00,2026-09-14,Enerya Enerji (ENERY) Için Hedef Fiyat 20 TL Oldu - Finans Hattı,0.3,0
+PETKM.IS,2026-09-14 07:00:00,2026-09-14,PETKİM PETROKİMYA (PETKM) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-09-14 07:00:00,2026-09-14,ALARKO HOLDING (ALARK) 15 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AHGAZ.IS,2026-09-14 07:00:00,2026-09-14,AHGAZ ve ENERY için hedef fiyat: Potansiyeller belli oldu - Paratic Haber,0.15,0
+AEFES.IS,2026-09-13 07:00:00,2026-09-13,ANADOLU EFES (AEFES) 14 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SASA.IS,2026-09-13 07:00:00,2026-09-13,SASA POLYESTER (SASA) 14 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PETKM.IS,2026-09-13 07:00:00,2026-09-13,"Aracı kurumlar 12 hisse için hedef fiyat açıkladı. TUPRS, ASELS, FROTO, PETKM, MGROS… - Ekonomim",0.06,0
+MGROS.IS,2026-09-13 07:00:00,2026-09-13,"Aracı kurumlar 12 hisse için hedef fiyat açıkladı. TUPRS, ASELS, FROTO, PETKM, MGROS… - Ekonomim",0.06,0
+EREGL.IS,2026-09-13 07:00:00,2026-09-13,EREĞLİ DEMİR ÇELİK (EREGL) 14 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TUPRS.IS,2026-09-13 07:00:00,2026-09-13,"Aracı kurumlar 12 hisse için hedef fiyat açıkladı. TUPRS, ASELS, FROTO, PETKM, MGROS… - Ekonomim",0.06,0
+FROTO.IS,2026-09-13 07:00:00,2026-09-13,"Aracı kurumlar 12 hisse için hedef fiyat açıkladı. TUPRS, ASELS, FROTO, PETKM, MGROS… - Ekonomim",0.06,0
+CIMSA.IS,2026-09-13 07:00:00,2026-09-13,CIMSA (CIMSA) 14 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TTKOM.IS,2026-09-13 07:00:00,2026-09-13,TURK TELEKOM (TTKOM) 14 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ASELS.IS,2026-09-13 07:00:00,2026-09-13,"Aracı kurumlar 12 hisse için hedef fiyat açıkladı. TUPRS, ASELS, FROTO, PETKM, MGROS… - Ekonomim",0.06,0
+ENERY.IS,2026-09-11 22:31:17,2026-09-11,ENERYA ENERJI AS - KAP Haberleri - 2026-09-11 tarihli - Bloomberght,0.0,1
+EKGYO.IS,2026-09-10 07:00:00,2026-09-10,EMLAK KONUT GMYO (EKGYO) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-09-10 07:00:00,2026-09-10,TAV HAVALIMANLARI (TAVHL) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 THYAO.IS,2026-09-10 07:00:00,2026-09-10,TÜRK HAVA YOLLARI (THYAO) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
-AKBNK.IS,2026-09-09 07:00:00,2026-09-09,AKBANK (AKBNK) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SASA.IS,2026-09-10 07:00:00,2026-09-10,SASA POLYESTER (SASA) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-09-10 07:00:00,2026-09-10,ŞİŞECAM (SISE) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AKBNK.IS,2026-09-10 07:00:00,2026-09-10,AKBANK (AKBNK) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EREGL.IS,2026-09-10 07:00:00,2026-09-10,EREĞLİ DEMİR ÇELİK (EREGL) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AHGAZ.IS,2026-09-10 07:00:00,2026-09-10,KAP *** AHLATCI DOĞAL GAZ DAĞITIM ENERJİ VE YATIRIM A.Ş. *** AHGAZ *** Yatırımcı Raporu - GZT,0.0,1
+TTKOM.IS,2026-09-10 07:00:00,2026-09-10,TURK TELEKOM (TTKOM) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PETKM.IS,2026-09-10 07:00:00,2026-09-10,PETKİM PETROKİMYA (PETKM) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-09-10 07:00:00,2026-09-10,PEGASUS (PGSUS) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CCOLA.IS,2026-09-10 07:00:00,2026-09-10,COCA COLA ICECEK (CCOLA) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-09-10 07:00:00,2026-09-10,ALARKO HOLDING (ALARK) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EKGYO.IS,2026-09-10 07:00:00,2026-09-10,BofA’nın sattığı Emlak Konut GYO (EKGYO) yüzde 7’den fazla düştü - Paratic Haber,0.0,0
+KCHOL.IS,2026-09-10 07:00:00,2026-09-10,KOÇ HOLDİNG (KCHOL) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-09-10 07:00:00,2026-09-10,KARDEMIR (KRDMD) 11 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AHGAZ.IS,2026-09-09 07:00:00,2026-09-09,KAP *** AHLATCI DOĞAL GAZ DAĞITIM ENERJİ VE YATIRIM A.Ş. *** AHGAZ *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+TRMET.IS,2026-09-09 07:00:00,2026-09-09,TR ANADOLU METAL MADENCILIK (TRMET) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CWENE.IS,2026-09-09 07:00:00,2026-09-09,"CW Enerji’de sermaye avansı 2,84 milyar TL’ye ulaştı - Paratic Haber",0.0,0
+TKFEN.IS,2026-09-09 07:00:00,2026-09-09,Cevahir İnşaat’ın TKFEN alımları 121 milyon lirayı geçti - Hisse.net,0.0,0
 KCHOL.IS,2026-09-09 07:00:00,2026-09-09,KOÇ HOLDİNG (KCHOL) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PETKM.IS,2026-09-09 07:00:00,2026-09-09,PETKİM PETROKİMYA (PETKM) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AEFES.IS,2026-09-09 07:00:00,2026-09-09,ANADOLU EFES (AEFES) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MIATK.IS,2026-09-09 07:00:00,2026-09-09,MIA TEKNOLOJI (MIATK) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-09-09 07:00:00,2026-09-09,ALARKO HOLDING (ALARK) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-09-09 07:00:00,2026-09-09,ŞİŞECAM (SISE) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MGROS.IS,2026-09-09 07:00:00,2026-09-09,MIGROS TICARET (MGROS) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TCELL.IS,2026-09-09 07:00:00,2026-09-09,TURKCELL (TCELL) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CIMSA.IS,2026-09-09 07:00:00,2026-09-09,CIMSA (CIMSA) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TOASO.IS,2026-09-09 07:00:00,2026-09-09,TOFAS OTO. FAB. (TOASO) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EREGL.IS,2026-09-09 07:00:00,2026-09-09,EREĞLİ DEMİR ÇELİK (EREGL) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EKGYO.IS,2026-09-09 07:00:00,2026-09-09,EMLAK KONUT GMYO (EKGYO) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-09-09 07:00:00,2026-09-09,TAV HAVALIMANLARI (TAVHL) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRALT.IS,2026-09-09 07:00:00,2026-09-09,TURK ALTIN ISLETMELERI (TRALT) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AKBNK.IS,2026-09-09 07:00:00,2026-09-09,AKBANK (AKBNK) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SASA.IS,2026-09-09 07:00:00,2026-09-09,SASA POLYESTER (SASA) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TTKOM.IS,2026-09-09 07:00:00,2026-09-09,TURK TELEKOM (TTKOM) 10 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-09-08 07:00:00,2026-09-08,ALARKO HOLDING (ALARK) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ULKER.IS,2026-09-08 11:59:34,2026-09-08,"TUPRS, FROTO, PGSUS, ULKER… Tam 30 hisse için aracı kurumlar fiyat beklentilerini açıkladı. - Ekonomim",0.0,0
+SISE.IS,2026-09-08 07:00:00,2026-09-08,ŞİŞECAM (SISE) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CWENE.IS,2026-09-08 07:00:00,2026-09-08,CW Enerji (CWENE) ABD’de 1 GW kapasiteli tesis kuracak - Paratic Haber,0.0,1
+GUBRF.IS,2026-09-08 07:00:00,2026-09-08,GUBRE FABRIK (GUBRF) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-09-08 07:00:00,2026-09-08,TAV HAVALIMANLARI (TAVHL) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TTKOM.IS,2026-09-08 07:00:00,2026-09-08,TURK TELEKOM (TTKOM) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TOASO.IS,2026-09-08 07:00:00,2026-09-08,TOFAS OTO. FAB. (TOASO) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-09-08 07:00:00,2026-09-08,PEGASUS (PGSUS) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENKAI.IS,2026-09-08 07:00:00,2026-09-08,ENKA INSAAT (ENKAI) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+FROTO.IS,2026-09-08 11:59:34,2026-09-08,"TUPRS, FROTO, PGSUS, ULKER… Tam 30 hisse için aracı kurumlar fiyat beklentilerini açıkladı. - Ekonomim",0.0,0
+OYAKC.IS,2026-09-08 07:00:00,2026-09-08,OYAK CIMENTO (OYAKC) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MIATK.IS,2026-09-08 07:00:00,2026-09-08,MIA TEKNOLOJI (MIATK) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-09-08 07:00:00,2026-09-08,TR ANADOLU METAL MADENCILIK (TRMET) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 TUPRS.IS,2026-09-08 11:59:34,2026-09-08,"TUPRS, FROTO, PGSUS, ULKER… Tam 30 hisse için aracı kurumlar fiyat beklentilerini açıkladı. - Ekonomim",0.0,0
-KCHOL.IS,2026-09-07 07:00:00,2026-09-07,KOÇ HOLDİNG (KCHOL) 08 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-09-08 07:00:00,2026-09-08,"Yatırımcı borsada nelere dikkat etmeli? Sertaç Ekeke'den PETKM, SISE ve SASA hisse analizi! - CNBC-e",0.0,0
+PETKM.IS,2026-09-08 07:00:00,2026-09-08,TUPRS Ve PETKM Hisse Hedef Fiyatları Güncellendi - Finans Hattı,0.0,0
+EREGL.IS,2026-09-08 07:00:00,2026-09-08,EREĞLİ DEMİR ÇELİK (EREGL) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+FROTO.IS,2026-09-08 07:00:00,2026-09-08,FORD OTOSAN (FROTO) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PETKM.IS,2026-09-08 07:00:00,2026-09-08,"Yatırımcı borsada nelere dikkat etmeli? Sertaç Ekeke'den PETKM, SISE ve SASA hisse analizi! - CNBC-e",0.0,0
+CIMSA.IS,2026-09-08 07:00:00,2026-09-08,CIMSA (CIMSA) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SASA.IS,2026-09-08 07:00:00,2026-09-08,SASA POLYESTER (SASA) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-09-08 11:59:34,2026-09-08,"TUPRS, FROTO, PGSUS, ULKER… Tam 30 hisse için aracı kurumlar fiyat beklentilerini açıkladı. - Ekonomim",0.0,0
+TCELL.IS,2026-09-08 07:00:00,2026-09-08,TURKCELL (TCELL) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AEFES.IS,2026-09-08 07:00:00,2026-09-08,ANADOLU EFES (AEFES) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PETKM.IS,2026-09-08 07:00:00,2026-09-08,PETKİM PETROKİMYA (PETKM) 09 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SASA.IS,2026-09-08 07:00:00,2026-09-08,"InvestingPro, SASA Polyester’de %46’lık düşüşü önceden işaretledi - Investing.com Türkiye",0.0,0
+SASA.IS,2026-09-08 07:00:00,2026-09-08,"Yatırımcı borsada nelere dikkat etmeli? Sertaç Ekeke'den PETKM, SISE ve SASA hisse analizi! - CNBC-e",0.0,0
+TOASO.IS,2026-09-07 07:00:00,2026-09-07,TOFAS OTO. FAB. (TOASO) 08 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EREGL.IS,2026-09-07 07:00:00,2026-09-07,EREĞLİ DEMİR ÇELİK (EREGL) 08 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CIMSA.IS,2026-09-07 07:00:00,2026-09-07,CIMSA (CIMSA) 08 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 AKBNK.IS,2026-09-07 07:00:00,2026-09-07,AKBANK (AKBNK) 08 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CWENE.IS,2026-09-07 07:00:00,2026-09-07,Borsa İstanbul'da dikkat çeken liste: 34 hisse için yeni dönem - CNBC-e,0.0,0
+KCHOL.IS,2026-09-07 07:00:00,2026-09-07,KOÇ HOLDİNG (KCHOL) 08 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENKAI.IS,2026-09-07 07:00:00,2026-09-07,ENKA INSAAT (ENKAI) 08 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-09-07 07:00:00,2026-09-07,ŞİŞECAM (SISE) 08 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CCOLA.IS,2026-09-07 07:00:00,2026-09-07,COCA COLA ICECEK (CCOLA) 08 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+GESAN.IS,2026-09-07 07:00:00,2026-09-07,Borsa İstanbul'da dikkat çeken liste: 34 hisse için yeni dönem - CNBC-e,0.0,0
+VESTL.IS,2026-09-07 07:00:00,2026-09-07,Vestel Elektronik: Meta Nikel Ruhsatını Polimetal'e Devretti - Finans Hattı,0.0,0
 KCHOL.IS,2026-09-06 07:00:00,2026-09-06,KOÇ HOLDİNG (KCHOL) 07 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ULKER.IS,2026-09-06 07:00:00,2026-09-06,ULKER BISKUVI (ULKER) 07 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-09-06 07:00:00,2026-09-06,TR ANADOLU METAL MADENCILIK (TRMET) 07 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 THYAO.IS,2026-09-06 07:00:00,2026-09-06,TÜRK HAVA YOLLARI (THYAO) 07 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
-KCHOL.IS,2026-09-03 07:00:00,2026-09-03,KOÇ HOLDİNG (KCHOL) 04 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EKGYO.IS,2026-09-06 07:00:00,2026-09-06,EMLAK KONUT GMYO (EKGYO) 07 Eylül Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+VESTL.IS,2026-09-05 07:00:00,2026-09-05,Borsa İstanbul’da Geçen Haftanın Şampiyonu Vestel Elektronik: İşte Kazandıran 5 Hisse - Para Analiz,0.0,0
+SOKM.IS,2026-09-04 07:00:00,2026-09-04,KAP *** ŞOK MARKETLER TİCARET A.Ş. *** SOKM *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+PGSUS.IS,2026-09-03 07:00:00,2026-09-03,Pegasus’ta yakıt maliyeti arttı: Hisse için hedef fiyat açıklandı - Paratic Haber,0.3,0
+BRSAN.IS,2026-09-03 07:00:00,2026-09-03,"SPK'dan borsada 3 hisse için kritik karar, SPK düğmeye bastı: 3 hisse için yaptırım - CNBC-e",0.0,0
 AKBNK.IS,2026-09-03 07:00:00,2026-09-03,AKBANK (AKBNK) 04 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 THYAO.IS,2026-09-03 07:00:00,2026-09-03,"BofA’dan THY’de (THYAO) 1,8 milyar TL’lik alım - Paratic Haber",0.0,0
-TUPRS.IS,2026-09-02 07:00:00,2026-09-02,ANALİZ- Hisse Notu: KCHOL & TUPRS - Hisse satışı hakkında (Deniz Yatırım) [FNC-NEWS] - Uzmanpara,0.2,0
-KCHOL.IS,2026-09-02 07:00:00,2026-09-02,ANALİZ- Hisse Notu: KCHOL & TUPRS - Hisse satışı hakkında (Deniz Yatırım) [FNC-NEWS] - Uzmanpara,0.2,0
+EUPWR.IS,2026-09-03 07:00:00,2026-09-03,Europower Enerji (EUPWR) Hisseleri İçin Tedbir Kararı Açıklandı - Finans Hattı,0.0,0
+KCHOL.IS,2026-09-03 07:00:00,2026-09-03,KOÇ HOLDİNG (KCHOL) 04 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-09-03 07:00:00,2026-09-03,PEGASUS (PGSUS) 04 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CIMSA.IS,2026-09-03 07:00:00,2026-09-03,CIMSA (CIMSA) 04 Eylül Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TKFEN.IS,2026-09-03 07:00:00,2026-09-03,Tekfen Holding (TKFEN) temettü kararını açıkladı - Rota Borsa,0.7,1
+TRMET.IS,2026-09-02 07:00:00,2026-09-02,TR ANADOLU METAL MADENCILIK (TRMET) 03 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+GUBRF.IS,2026-09-02 07:00:00,2026-09-02,"Gübre Fabrikaları’ndan 1,5 milyar TL’lik temettü teklifi - Paratic Haber",0.7,1
+ENKAI.IS,2026-09-02 07:00:00,2026-09-02,ENKA INSAAT (ENKAI) 03 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CCOLA.IS,2026-09-02 07:00:00,2026-09-02,COCA COLA ICECEK (CCOLA) 03 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 THYAO.IS,2026-09-02 07:00:00,2026-09-02,TÜRK HAVA YOLLARI (THYAO) 03 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TUPRS.IS,2026-09-02 07:00:00,2026-09-02,ANALİZ- Hisse Notu: KCHOL & TUPRS - Hisse satışı hakkında (Deniz Yatırım) [FNC-NEWS] - Uzmanpara,0.2,0
+SOKM.IS,2026-09-02 07:00:00,2026-09-02,BIST 100'de ucuz hisseler belli oldu: SOKM ve 7 hisse öne çıktı - YatırımX,0.0,0
+PETKM.IS,2026-09-02 07:00:00,2026-09-02,PETKİM PETROKİMYA (PETKM) 03 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+VESTL.IS,2026-09-02 07:00:00,2026-09-02,VESTL Neden Yükseldi? Vestel Hisseleri Yüzde 10 Artarak Tavan Oldu! TOGG Haberi Sonrası Hisselerde Son Durum - politikam.com,0.0,0
+KCHOL.IS,2026-09-02 07:00:00,2026-09-02,ANALİZ- Hisse Notu: KCHOL & TUPRS - Hisse satışı hakkında (Deniz Yatırım) [FNC-NEWS] - Uzmanpara,0.2,0
+CIMSA.IS,2026-09-02 07:00:00,2026-09-02,CIMSA (CIMSA) 03 Eylül Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 THYAO.IS,2026-09-01 07:00:00,2026-09-01,TÜRK HAVA YOLLARI (THYAO) 02 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 KCHOL.IS,2026-09-01 07:00:00,2026-09-01,KOÇ HOLDİNG (KCHOL) 02 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
-KCHOL.IS,2026-08-31 07:00:00,2026-08-31,KOÇ HOLDİNG (KCHOL) 01 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-09-01 07:00:00,2026-09-01,ALARKO HOLDING (ALARK) 02 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MGROS.IS,2026-09-01 07:00:00,2026-09-01,MIGROS TICARET (MGROS) 02 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SAHOL.IS,2026-09-01 07:00:00,2026-09-01,SABANCI HOLDİNG (SAHOL) 02 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TTKOM.IS,2026-09-01 07:00:00,2026-09-01,TURK TELEKOM (TTKOM) 02 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+BRSAN.IS,2026-09-01 07:00:00,2026-09-01,BORUSAN BORU SANAYI (BRSAN) 02 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CCOLA.IS,2026-09-01 07:00:00,2026-09-01,COCA COLA ICECEK (CCOLA) 02 Eylül Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ASTOR.IS,2026-09-01 07:00:00,2026-09-01,İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi,0.0,0
+PETKM.IS,2026-09-01 07:00:00,2026-09-01,BIST:PETKM için BrkBarbarosoglu tarafından petkm - TradingView,0.0,0
 THYAO.IS,2026-08-31 07:00:00,2026-08-31,TÜRK HAVA YOLLARI (THYAO) 01 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRALT.IS,2026-08-31 07:00:00,2026-08-31,TURK ALTIN ISLETMELERI (TRALT) 01 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MGROS.IS,2026-08-31 07:00:00,2026-08-31,MIGROS TICARET (MGROS) 01 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TCELL.IS,2026-08-31 07:00:00,2026-08-31,TURKCELL (TCELL) 01 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SAHOL.IS,2026-08-31 07:00:00,2026-08-31,SABANCI HOLDİNG (SAHOL) 01 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-08-31 07:00:00,2026-08-31,PEGASUS (PGSUS) 01 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 ASELS.IS,2026-08-31 07:00:00,2026-08-31,ASELSAN (ASELS) 01 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+VESTL.IS,2026-08-31 07:00:00,2026-08-31,Borsada TOGG rüzgarı: Reuters haberi sonrası hisselere sert hareket getirdi - CNBC-e,0.0,0
+KRDMD.IS,2026-08-31 07:00:00,2026-08-31,KARDEMIR (KRDMD) 01 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SASA.IS,2026-08-31 07:00:00,2026-08-31,SASA POLYESTER (SASA) 01 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KCHOL.IS,2026-08-31 07:00:00,2026-08-31,KOÇ HOLDİNG (KCHOL) 01 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-08-31 07:00:00,2026-08-31,TAV HAVALIMANLARI (TAVHL) 01 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TTKOM.IS,2026-08-31 07:00:00,2026-08-31,TURK TELEKOM (TTKOM) 01 Eylül Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CIMSA.IS,2026-08-30 07:00:00,2026-08-30,CIMSA (CIMSA) 31 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TOASO.IS,2026-08-30 07:00:00,2026-08-30,TOFAS OTO. FAB. (TOASO) 31 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MGROS.IS,2026-08-30 07:00:00,2026-08-30,MIGROS TICARET (MGROS) 31 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+BRSAN.IS,2026-08-30 07:00:00,2026-08-30,BORUSAN BORU SANAYI (BRSAN) 31 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-08-30 07:00:00,2026-08-30,TR ANADOLU METAL MADENCILIK (TRMET) 31 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MIATK.IS,2026-08-28 07:00:00,2026-08-28,MIATK temettü duyurusu: Bilanço yapısı güçlendirilecek - Paratic Haber,0.7,1
+TRGYO.IS,2026-08-27 07:00:00,2026-08-27,Günlük hisse önerileri geldi: DOHOL ve TRGYO - Paratic Haber,0.0,0
+SAHOL.IS,2026-08-27 07:00:00,2026-08-27,SABANCI HOLDİNG (SAHOL) 28 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+DOHOL.IS,2026-08-27 07:00:00,2026-08-27,Günlük hisse önerileri geldi: DOHOL ve TRGYO - Paratic Haber,0.0,0
 KCHOL.IS,2026-08-27 07:00:00,2026-08-27,KOÇ HOLDİNG (KCHOL) 28 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-08-27 07:00:00,2026-08-27,TAV HAVALIMANLARI (TAVHL) 28 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENKAI.IS,2026-08-27 07:00:00,2026-08-27,ENKA INSAAT (ENKAI) 28 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EREGL.IS,2026-08-27 07:00:00,2026-08-27,EREĞLİ DEMİR ÇELİK (EREGL) 28 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SASA.IS,2026-08-27 07:00:00,2026-08-27,SASA hisselerinde kritik başvuru süreci: Son tarih açıklandı - CNBC-e,0.0,0
+TRMET.IS,2026-08-27 07:00:00,2026-08-27,TR ANADOLU METAL MADENCILIK (TRMET) 28 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-08-26 07:00:00,2026-08-26,TR ANADOLU METAL MADENCILIK (TRMET) 27 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MGROS.IS,2026-08-26 07:00:00,2026-08-26,MIGROS TICARET (MGROS) 27 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CWENE.IS,2026-08-26 07:00:00,2026-08-26,CW Enerji yüzde 53 bedelsiz için SPK’ya başvurdu - Paratic Haber,0.6,1
+SISE.IS,2026-08-26 07:00:00,2026-08-26,ŞİŞECAM (SISE) 27 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-08-26 07:00:00,2026-08-26,PEGASUS (PGSUS) 27 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENJSA.IS,2026-08-26 07:00:00,2026-08-26,Borsada al sinyali veren 13 hisse: ENJSA ve ASTOR listede - Paratic Haber,0.0,0
+CCOLA.IS,2026-08-26 07:00:00,2026-08-26,COCA COLA ICECEK (CCOLA) 27 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-08-26 07:00:00,2026-08-26,TAV HAVALIMANLARI (TAVHL) 27 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+BRSAN.IS,2026-08-26 07:00:00,2026-08-26,BORUSAN BORU SANAYI (BRSAN) 27 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CIMSA.IS,2026-08-26 07:00:00,2026-08-26,CIMSA (CIMSA) 27 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PETKM.IS,2026-08-26 07:00:00,2026-08-26,PETKİM PETROKİMYA (PETKM) 27 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 AKBNK.IS,2026-08-26 07:00:00,2026-08-26,AKBANK (AKBNK) 27 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TCELL.IS,2026-08-26 07:00:00,2026-08-26,TURKCELL (TCELL) 27 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 THYAO.IS,2026-08-26 07:00:00,2026-08-26,TÜRK HAVA YOLLARI (THYAO) 27 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MIATK.IS,2026-08-25 07:00:00,2026-08-25,MIA TEKNOLOJI (MIATK) 26 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TTKOM.IS,2026-08-25 07:00:00,2026-08-25,TURK TELEKOM (TTKOM) 26 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+GUBRF.IS,2026-08-25 07:00:00,2026-08-25,GUBRE FABRIK (GUBRF) 26 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+OYAKC.IS,2026-08-25 07:00:00,2026-08-25,OYAK CIMENTO (OYAKC) 26 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 AKBNK.IS,2026-08-25 07:00:00,2026-08-25,AKBANK (AKBNK) 26 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
-ASELS.IS,2026-08-24 07:00:00,2026-08-24,Borsada 4 hisse için hedef fiyat: ASELS ve EKGYO listeye girdi - Paratic Haber,0.3,0
-AKBNK.IS,2026-08-20 07:00:00,2026-08-20,AKBANK (AKBNK) 21 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRALT.IS,2026-08-25 07:00:00,2026-08-25,TURK ALTIN ISLETMELERI (TRALT) 26 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AHGAZ.IS,2026-08-25 07:00:00,2026-08-25,Borsada geri alım atağı! 3 şirket hisselerini toplamaya devam ediyor - CNBC-e,0.5,1
+PGSUS.IS,2026-08-25 07:00:00,2026-08-25,PEGASUS (PGSUS) 26 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-08-25 07:00:00,2026-08-25,ŞİŞECAM (SISE) 26 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-08-25 07:00:00,2026-08-25,TR ANADOLU METAL MADENCILIK (TRMET) 26 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CCOLA.IS,2026-08-25 07:00:00,2026-08-25,COCA COLA ICECEK (CCOLA) 26 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+GUBRF.IS,2026-08-24 07:00:00,2026-08-24,GUBRE FABRIK (GUBRF) 25 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EKGYO.IS,2026-08-24 07:00:00,2026-08-24,Borsada 4 hisse için hedef fiyat: ASELS ve EKGYO listeye girdi - Paratic Haber,0.15,0
+CCOLA.IS,2026-08-24 07:00:00,2026-08-24,COCA COLA ICECEK (CCOLA) 25 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-08-24 07:00:00,2026-08-24,ŞİŞECAM (SISE) 25 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+OYAKC.IS,2026-08-24 07:00:00,2026-08-24,OYAK CIMENTO (OYAKC) 25 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-08-24 07:00:00,2026-08-24,ALARKO HOLDING (ALARK) 25 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-08-24 07:00:00,2026-08-24,PEGASUS (PGSUS) 25 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRALT.IS,2026-08-24 07:00:00,2026-08-24,TURK ALTIN ISLETMELERI (TRALT) 25 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ASELS.IS,2026-08-24 07:00:00,2026-08-24,Borsada 4 hisse için hedef fiyat: ASELS ve EKGYO listeye girdi - Paratic Haber,0.15,0
+AHGAZ.IS,2026-08-24 07:00:00,2026-08-24,"AHGAZ, hisse başına 0,0576923 TL brüt temettü açıkladı - Investing.com Türkiye",0.7,1
+BRSAN.IS,2026-08-24 07:00:00,2026-08-24,BORUSAN BORU SANAYI (BRSAN) 25 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CCOLA.IS,2026-08-23 07:00:00,2026-08-23,COCA COLA ICECEK (CCOLA) 24 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TTKOM.IS,2026-08-23 07:00:00,2026-08-23,TURK TELEKOM (TTKOM) 24 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-08-23 07:00:00,2026-08-23,TR ANADOLU METAL MADENCILIK (TRMET) 24 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENERY.IS,2026-08-21 07:00:00,2026-08-21,Borsa İstanbul'da yeni haftada 4 şirket temettü dağıtacak haberi - Borsa eşittir gündem,0.7,1
+BRSAN.IS,2026-08-21 07:00:00,2026-08-21,Borusan (BRSAN) ABD’de 555 milyon dolarlık sipariş aldı - Paratic Haber,0.6,0
+TCELL.IS,2026-08-20 07:00:00,2026-08-20,TURKCELL (TCELL) 21 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MGROS.IS,2026-08-20 07:00:00,2026-08-20,MIGROS TICARET (MGROS) 21 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ULKER.IS,2026-08-20 07:32:55,2026-08-20,"Borsanın dev şirketleri için beklenen fiyatlar açıklandı. GLRMK, ULKER, TRGYO, BIOEN... - Ekonomim",0.0,0
+MIATK.IS,2026-08-20 07:00:00,2026-08-20,MIA TEKNOLOJI (MIATK) 21 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 AKBNK.IS,2026-08-20 07:00:00,2026-08-20,ANALİZ- Teknik Analiz/Hisse Senedi Önerisi: AKBNK `AL` (Yapı Kredi Yatırım) [FNC-NEWS] - Uzmanpara,0.4,0
+TRGYO.IS,2026-08-20 07:32:55,2026-08-20,"Borsanın dev şirketleri için beklenen fiyatlar açıklandı. GLRMK, ULKER, TRGYO, BIOEN... - Ekonomim",0.0,0
+AKBNK.IS,2026-08-20 07:00:00,2026-08-20,AKBANK (AKBNK) 21 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-08-20 07:00:00,2026-08-20,ALARKO HOLDING (ALARK) 21 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-08-20 07:00:00,2026-08-20,KARDEMIR (KRDMD) 21 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+DOAS.IS,2026-08-19 07:00:00,2026-08-19,Doğuş Otomotiv bilançosunu açıkladı: Kârda dikkat çeken gerileme - CNBC-e,0.0,0
+ODAS.IS,2026-08-19 07:00:00,2026-08-19,Odaş Elektrik (ODAS) 2026 yılı 2. çeyrek bilançosunu açıkladı! İşte detaylar - Rota Borsa,0.0,0
+AEFES.IS,2026-08-19 07:00:00,2026-08-19,ANADOLU EFES (AEFES) 20 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 AKBNK.IS,2026-08-19 07:00:00,2026-08-19,AKBANK (AKBNK) 20 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
-KCHOL.IS,2026-08-18 07:00:00,2026-08-18,BIST:KCHOL için BrkBarbarosoglu tarafından kchol - TradingView,0.0,0
+ODAS.IS,2026-08-19 07:00:00,2026-08-19,Odaş Elektrik (ODAS) bilanço zararının sebebini açıkladı - Rota Borsa,0.0,0
+KRDMD.IS,2026-08-19 07:00:00,2026-08-19,KARDEMIR (KRDMD) 20 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+DOAS.IS,2026-08-19 07:00:00,2026-08-19,"Doğuş Otomotiv (DOAS) 2Ç26’da 1,7 milyar TL kar elde etti - Paratic Haber",0.4,0
+EKGYO.IS,2026-08-19 07:00:00,2026-08-19,EMLAK KONUT GMYO (EKGYO) 20 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-08-19 07:00:00,2026-08-19,PEGASUS (PGSUS) 20 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EREGL.IS,2026-08-19 07:00:00,2026-08-19,EREĞLİ DEMİR ÇELİK (EREGL) 20 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 AKBNK.IS,2026-08-18 07:00:00,2026-08-18,AKBANK (AKBNK) 19 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-08-18 07:00:00,2026-08-18,ALARKO HOLDING (ALARK) 19 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 THYAO.IS,2026-08-18 07:00:00,2026-08-18,TÜRK HAVA YOLLARI (THYAO) 19 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MIATK.IS,2026-08-18 07:00:00,2026-08-18,MIA TEKNOLOJI (MIATK) 19 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRALT.IS,2026-08-18 07:00:00,2026-08-18,TURK ALTIN ISLETMELERI (TRALT) 19 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PETKM.IS,2026-08-18 07:00:00,2026-08-18,PETKİM PETROKİMYA (PETKM) 19 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ULKER.IS,2026-08-18 07:00:00,2026-08-18,Ülker Bisküvi (ULKER) 2026 ikinci çeyrek bilançosunu açıkladı - CNBC-e,0.0,0
+VESTL.IS,2026-08-18 07:00:00,2026-08-18,Vestel Elektronik (VESTL) için bilanço sonrası 2 hedef fiyat açıklandı - Rota Borsa,0.3,0
+TRGYO.IS,2026-08-18 07:00:00,2026-08-18,TRGYO Beklentiyi Aştı: Torunlar GYO'dan Güçlü Bilanço - Finans Hattı,0.0,0
+TRGYO.IS,2026-08-18 07:00:00,2026-08-18,Torunlar GYO (TRGYO) 2026 2. çeyrek bilançosu beklentiyi karşıladı mı? - Rota Borsa,0.0,0
+VESTL.IS,2026-08-18 07:00:00,2026-08-18,ANALİZ- VESTL 2.Çeyrek Bilanço Değerlendirmesi (Gedik Yatırım) [FNC-NEWS] - Uzmanpara,0.4,0
+SAHOL.IS,2026-08-18 07:00:00,2026-08-18,SABANCI HOLDİNG (SAHOL) 19 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-08-18 07:00:00,2026-08-18,KARDEMIR (KRDMD) 19 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AKSA.IS,2026-08-18 07:00:00,2026-08-18,AKSA hissesi için yüzde 48 potansiyel: Hedef fiyat belirlendi - Paratic Haber,0.3,0
+TRGYO.IS,2026-08-18 07:00:00,2026-08-18,KAP *** TORUNLAR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. *** TRGYO *** Faaliyet Raporu (Konsolide) - GZT,0.0,1
+KCHOL.IS,2026-08-18 07:00:00,2026-08-18,BIST:KCHOL için BrkBarbarosoglu tarafından kchol - TradingView,0.0,0
+BIMAS.IS,2026-08-18 07:00:00,2026-08-18,BİM BİRLEŞİK MAĞAZALAR (BIMAS) 19 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-08-18 07:00:00,2026-08-18,ŞİŞECAM (SISE) 19 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENKAI.IS,2026-08-18 07:00:00,2026-08-18,ENKA INSAAT (ENKAI) 19 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+BIMAS.IS,2026-08-18 07:00:00,2026-08-18,"HİSSE DEĞERLENDİRMESİ-GCM Yatırım, BIMAS için hedef fiyatını 523 TL olarak belirledi [FNC-NEWS] - Uzmanpara",0.4,0
+CIMSA.IS,2026-08-18 07:00:00,2026-08-18,CIMSA (CIMSA) 19 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+HEKTS.IS,2026-08-17 07:00:00,2026-08-17,ANALİZ- HEKTS 2026 2.çeyrek değerlendirmesi (Pusula Yatırım) [FNC-NEWS] - Uzmanpara,0.4,0
+VESTL.IS,2026-08-17 07:00:00,2026-08-17,KAP *** VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş. *** VESTL *** Katılım Finansı İlkeleri Bilgi Formu - Yeni Şafak,0.0,1
+MGROS.IS,2026-08-17 07:00:00,2026-08-17,MIGROS TICARET (MGROS) 18 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENKAI.IS,2026-08-17 07:00:00,2026-08-17,"HİSSE DEĞERLENDİRMESİ- Pusula Yatırım, ENKAI için hedef fiyatını 175 TL ve tavsiyesini - Uzmanpara",0.4,0
+PETKM.IS,2026-08-17 07:00:00,2026-08-17,PETKİM PETROKİMYA (PETKM) 18 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENKAI.IS,2026-08-17 07:00:00,2026-08-17,ENKA INSAAT (ENKAI) 18 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-08-17 07:00:00,2026-08-17,ŞİŞECAM (SISE) 18 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENKAI.IS,2026-08-17 07:00:00,2026-08-17,ANALİZ- ENKAI 2.Çeyrek Bilanço Değerlendirmesi (Gedik Yatırım) [FNC-NEWS] - Uzmanpara,0.4,0
+BIMAS.IS,2026-08-17 07:00:00,2026-08-17,BİM BİRLEŞİK MAĞAZALAR (BIMAS) 18 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-08-17 07:00:00,2026-08-17,KARDEMIR (KRDMD) 18 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-08-17 07:00:00,2026-08-17,"HİSSE DEĞERLENDİRMESİ- Pusula Yatırım, KRDMD için hedef fiyatını 52,30 TL'den 55 TL'ye revize etti, tavsiyesini - Uzmanpara",0.4,0
+PGSUS.IS,2026-08-17 07:00:00,2026-08-17,PEGASUS (PGSUS) 18 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TCELL.IS,2026-08-17 07:00:00,2026-08-17,TURKCELL (TCELL) 18 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SOKM.IS,2026-08-17 07:00:00,2026-08-17,"Şok Marketler'in 6 aylık bilançosu belli oldu, Şok Marketler'de zarar büyüdü: 6 ayda 1,35 milyar TL - CNBC-e",-0.7,0
+ECILC.IS,2026-08-17 07:00:00,2026-08-17,"InvestingPro, ECILC’nin aşırı değerlenmesini %43’lük düşüşten önce tespit etti - Investing.com Türkiye",0.0,0
+CCOLA.IS,2026-08-17 07:00:00,2026-08-17,COCA COLA ICECEK (CCOLA) 18 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRALT.IS,2026-08-17 07:00:00,2026-08-17,TURK ALTIN ISLETMELERI (TRALT) 18 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SOKM.IS,2026-08-17 07:00:00,2026-08-17,ŞOK Marketler (SOKM) 2026 yılı 2. çeyrek bilançosunu açıkladı! İşte detaylar - Rota Borsa,0.0,0
+CIMSA.IS,2026-08-16 07:00:00,2026-08-16,CIMSA (CIMSA) 17 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-08-16 15:07:11,2026-08-16,TRMET Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
 KCHOL.IS,2026-08-16 07:00:00,2026-08-16,KOÇ HOLDİNG (KCHOL) 17 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ULKER.IS,2026-08-16 07:00:00,2026-08-16,ULKER BISKUVI (ULKER) 17 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENKAI.IS,2026-08-15 07:00:00,2026-08-15,"RGYAS, PLTUR, ENKAI... Borsadaki 10 şirketten temettü kararı - CNBC-e",0.7,1
+DOAS.IS,2026-08-15 07:00:00,2026-08-15,Ağustos 2026 temettü takvimi: 8 şirket yatırımcısına kâr payı ödeyecek - CNBC-e,1.0,1
+MGROS.IS,2026-08-14 07:00:00,2026-08-14,Migros (MGROS) Hisse Neden Düşüyor? (Son Dakika Bugün 14 Ağustos 2026 Cuma) - Doğubayazıt Gazetesi,0.0,0
+AKSEN.IS,2026-08-14 07:00:00,2026-08-14,"AKSEN bilançosu sonrası hedef açıklayan 5 kurumdan, 2'si beklentisini yükseltti - borsagundem.com.tr",0.0,0
+BIMAS.IS,2026-08-13 07:00:00,2026-08-13,BİM BİRLEŞİK MAĞAZALAR (BIMAS) 14 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-08-13 07:00:00,2026-08-13,KARDEMIR (KRDMD) 14 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PETKM.IS,2026-08-13 07:00:00,2026-08-13,PETKİM PETROKİMYA (PETKM) 14 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SASA.IS,2026-08-13 07:00:00,2026-08-13,SASA POLYESTER (SASA) 14 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CIMSA.IS,2026-08-13 07:00:00,2026-08-13,CIMSA (CIMSA) 14 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SAHOL.IS,2026-08-13 07:00:00,2026-08-13,SABANCI HOLDİNG (SAHOL) 14 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SAHOL.IS,2026-08-13 07:00:00,2026-08-13,"HİSSE DEĞERLENDİRMESİ- GCM Yatırım, SAHOL için hedef fiyatını 155 TL olarak belirledi - Foreks.com",0.4,0
+TRALT.IS,2026-08-13 07:00:00,2026-08-13,TURK ALTIN ISLETMELERI (TRALT) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 THYAO.IS,2026-08-13 07:00:00,2026-08-13,TÜRK HAVA YOLLARI (THYAO) 14 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+DOAS.IS,2026-08-13 07:00:00,2026-08-13,DOAS: Doğuş Otomotiv'de Temettü Sonrası Fiyat Düzeltmesi Yapıldı - Finans Hattı,0.7,1
+PGSUS.IS,2026-08-13 07:00:00,2026-08-13,"HİSSE DEĞERLENDİRMESİ- İnfo Yatırım, PGSUS için hedef fiyatını 218,50 TL'den 195 TL'ye revize etti, tavsiyesini - Uzmanpara",0.4,0
+AKSEN.IS,2026-08-13 07:00:00,2026-08-13,Aksa (AKSEN) 2026 ilk yarıyıl finansal sunum yayımlandı - Borsatek,0.0,0
+SAHOL.IS,2026-08-13 07:00:00,2026-08-13,"HİSSE DEĞERLENDİRMESİ- Tacirler Yatırım, SAHOL için hedef fiyatını 183,00 TL ve tavsiyesini - Uzmanpara",0.4,0
+MGROS.IS,2026-08-13 07:00:00,2026-08-13,MIGROS TICARET (MGROS) 14 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EUPWR.IS,2026-08-13 07:00:00,2026-08-13,"EUPWR ve GESAN'ın bağlı ortaklığı Peak PV, 584 Milyon TL’lik ihaleyi kazandı - CNBC-e",0.0,1
+ULKER.IS,2026-08-13 07:00:00,2026-08-13,ULKER BISKUVI (ULKER) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CCOLA.IS,2026-08-13 07:00:00,2026-08-13,COCA COLA ICECEK (CCOLA) 14 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EREGL.IS,2026-08-13 07:00:00,2026-08-13,EREĞLİ DEMİR ÇELİK (EREGL) 14 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+GESAN.IS,2026-08-13 07:00:00,2026-08-13,"EUPWR ve GESAN'ın bağlı ortaklığı Peak PV, 584 Milyon TL’lik ihaleyi kazandı - CNBC-e",0.0,1
+AEFES.IS,2026-08-13 07:00:00,2026-08-13,ANADOLU EFES (AEFES) 14 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MGROS.IS,2026-08-13 07:00:00,2026-08-13,MIGROS TICARET (MGROS) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CIMSA.IS,2026-08-12 07:00:00,2026-08-12,CIMSA (CIMSA) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+OYAKC.IS,2026-08-12 07:00:00,2026-08-12,OYAK CIMENTO (OYAKC) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SAHOL.IS,2026-08-12 07:00:00,2026-08-12,SABANCI HOLDİNG (SAHOL) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-08-12 07:00:00,2026-08-12,Pegasus ikinci çeyrek finansal sonuçlarını açıkladı - CNBC-e,0.0,0
+DOAS.IS,2026-08-12 07:00:00,2026-08-12,"Doğuş Otomotiv, hisse başına 15 TL brüt temettü dağıtıyor - Investing.com Türkiye",0.7,1
+TTKOM.IS,2026-08-12 07:00:00,2026-08-12,TURK TELEKOM (TTKOM) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TCELL.IS,2026-08-12 07:00:00,2026-08-12,TURKCELL (TCELL) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+DOAS.IS,2026-08-12 07:00:00,2026-08-12,DOAS: Yarınki Temettü Ödemesi Ve Hisse Fiyatı Düzeltmesi - Finans Hattı,0.7,1
+EREGL.IS,2026-08-12 07:00:00,2026-08-12,EREĞLİ DEMİR ÇELİK (EREGL) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AEFES.IS,2026-08-12 07:00:00,2026-08-12,ANADOLU EFES (AEFES) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-08-12 07:00:00,2026-08-12,KARDEMIR (KRDMD) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AEFES.IS,2026-08-12 07:00:00,2026-08-12,"HİSSE DEĞERLENDİRMESİ- Yapı Kredi Yatırım, AEFES için hedef fiyatını 30 TL ve tavsiyesini - Uzmanpara",0.4,0
+SASA.IS,2026-08-12 07:00:00,2026-08-12,"Erdemoğlu Holding'den SASA'da dev alım: Payı yüzde 54,77'ye çıktı - CNBC-e",0.0,0
 AKBNK.IS,2026-08-12 07:00:00,2026-08-12,AKBANK (AKBNK) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
-THYAO.IS,2026-08-12 07:00:00,2026-08-12,TÜRK HAVA YOLLARI (THYAO) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-08-12 07:00:00,2026-08-12,TR ANADOLU METAL MADENCILIK (TRMET) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 KCHOL.IS,2026-08-12 07:00:00,2026-08-12,KOÇ HOLDİNG (KCHOL) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
-THYAO.IS,2026-08-11 07:00:00,2026-08-11,TÜRK HAVA YOLLARI (THYAO) 12 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+THYAO.IS,2026-08-12 07:00:00,2026-08-12,TÜRK HAVA YOLLARI (THYAO) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PETKM.IS,2026-08-12 07:00:00,2026-08-12,PETKİM PETROKİMYA (PETKM) 13 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+DOHOL.IS,2026-08-12 07:00:00,2026-08-12,Doğan Holding 2026’nın ilk yarısında yeniden kâra geçti - Borsa Gundem,0.0,0
+CWENE.IS,2026-08-12 07:00:00,2026-08-12,KAP *** CW ENERJİ MÜHENDİSLİK TİCARET VE SANAYİ A.Ş. *** CWENE *** Yeni İş İlişkisi - Yeni Şafak,0.0,1
 KCHOL.IS,2026-08-11 07:00:00,2026-08-11,KOÇ HOLDİNG (KCHOL) 12 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+BRSAN.IS,2026-08-11 07:00:00,2026-08-11,BORUSAN BORU SANAYI (BRSAN) 12 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CCOLA.IS,2026-08-11 07:00:00,2026-08-11,COCA COLA ICECEK (CCOLA) 12 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EREGL.IS,2026-08-11 07:00:00,2026-08-11,EREĞLİ DEMİR ÇELİK (EREGL) 12 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MIATK.IS,2026-08-11 07:00:00,2026-08-11,MIA TEKNOLOJI (MIATK) 12 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ULKER.IS,2026-08-11 07:00:00,2026-08-11,ULKER BISKUVI (ULKER) 12 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MGROS.IS,2026-08-11 07:00:00,2026-08-11,KAP *** MİGROS TİCARET A.Ş. *** MGROS *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+THYAO.IS,2026-08-11 07:00:00,2026-08-11,TÜRK HAVA YOLLARI (THYAO) 12 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+DOHOL.IS,2026-08-11 07:00:00,2026-08-11,Doğan Holding’in 2026 ikinci çeyrek finansal sonuçları açıklandı - Borsatek,0.0,0
+ALARK.IS,2026-08-11 07:00:00,2026-08-11,ALARKO HOLDING (ALARK) 12 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+DOHOL.IS,2026-08-11 07:00:00,2026-08-11,Doğan Holding yatırım gelirleriyle kârlılığını artırdı - Paratic Haber,0.4,0
+TTKOM.IS,2026-08-11 07:00:00,2026-08-11,TURK TELEKOM (TTKOM) 12 Ağustos Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AHGAZ.IS,2026-08-11 07:00:00,2026-08-11,"AKSUE, CATES, AHGAZ, FMIZP: Hisse Analizi! | Serdar Pazı | Piyasanın Pusulası | 11 Ağustos - Ekonomim",0.0,0
+CCOLA.IS,2026-08-11 07:00:00,2026-08-11,"HİSSE DEĞERLENDİRMESİ- İş Yatırım, CCOLA için hedef fiyatını 120 TL'ye revize etti, tavsiyesini - Uzmanpara",0.4,0
 THYAO.IS,2026-08-10 07:00:00,2026-08-10,"PASEU, SASA, AKSEN, THYAO: Hisse Senedi Analizi! | Volkan Dükkancık | Piyasanın Pusulası| 10 Ağustos - Ekonomim",0.0,0
+MIATK.IS,2026-08-10 07:00:00,2026-08-10,MIA TEKNOLOJI (MIATK) 11 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SAHOL.IS,2026-08-10 07:00:00,2026-08-10,SABANCI HOLDİNG (SAHOL) 11 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TKFEN.IS,2026-08-10 07:00:00,2026-08-10,KAP *** TEKFEN HOLDİNG A.Ş. *** TKFEN *** Özel Durum Açıklaması (Genel) - Yeni Şafak,0.0,1
+AKSEN.IS,2026-08-10 07:00:00,2026-08-10,"PASEU, SASA, AKSEN, THYAO: Hisse Senedi Analizi! | Volkan Dükkancık | Piyasanın Pusulası| 10 Ağustos - Ekonomim",0.0,0
+TKFEN.IS,2026-08-10 07:00:00,2026-08-10,"Tekfen Holding’e 54,4 milyar TL’lik raylı sistem ihalesi - Paratic Haber",0.0,1
+OYAKC.IS,2026-08-10 07:00:00,2026-08-10,OYAK CIMENTO (OYAKC) 11 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+EREGL.IS,2026-08-10 07:00:00,2026-08-10,EREĞLİ DEMİR ÇELİK (EREGL) 11 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ENJSA.IS,2026-08-10 07:00:00,2026-08-10,Enerjisa (ENJSA) 2026 yılı 2. çeyrek bilançosunu açıkladı - CNBC-e,0.0,0
+TKFEN.IS,2026-08-10 07:00:00,2026-08-10,"TEKF (TKFEN) bağlı ortaklığı 54,4 milyar TL'lik ihaleyi aldı - Borsatek",0.0,1
+TTKOM.IS,2026-08-10 07:00:00,2026-08-10,TURK TELEKOM (TTKOM) 11 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TKFEN.IS,2026-08-10 07:00:00,2026-08-10,Tekfen Holding (TKFEN) bağlı ortaklığı dev ihaleyi kazandı - Rota Borsa,0.0,1
+BRSAN.IS,2026-08-10 07:00:00,2026-08-10,ANALİZ- BRSAN 2. Çeyrek Finansal Değerlendirme RaporU (Anadolu Yatırım) [FNC-NEWS] - Uzmanpara,0.4,0
+EREGL.IS,2026-08-09 07:00:00,2026-08-09,EREĞLİ DEMİR ÇELİK (EREGL) 10 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ALARK.IS,2026-08-09 07:00:00,2026-08-09,ALARKO HOLDING (ALARK) 10 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-08-09 07:00:00,2026-08-09,TR ANADOLU METAL MADENCILIK (TRMET) 10 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+OYAKC.IS,2026-08-09 07:00:00,2026-08-09,OYAK CIMENTO (OYAKC) 10 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+DOAS.IS,2026-08-08 07:00:00,2026-08-08,Gelecek hafta 3 şirket temettü dağıtacak - Ekonomim,0.7,1
+CWENE.IS,2026-08-08 07:00:00,2026-08-08,Borsa İstanbul'da 3 hisseye yeni tedbir kararı: 1 ay boyunca uygulanacak - CNBC-e,0.0,0
+DOAS.IS,2026-08-08 07:00:00,2026-08-08,Doğuş Otomotiv (DOAS) Yüzde 1500 Oranında Temettü Dağıtacak - Finans Hattı,0.7,1
+CWENE.IS,2026-08-08 07:00:00,2026-08-08,"Borsa İstanbul IEYHO, CWENE ve HEDEF için tedbir açıkladı - İstanbul Ticaret Gazetesi",0.0,0
+SASA.IS,2026-08-07 07:00:00,2026-08-07,"InvestingPro, SASA Polyester’de %45’lik düşüşü önceden işaret etti - Investing.com Türkiye",0.0,0
+ASTOR.IS,2026-08-07 07:00:00,2026-08-07,"Astor Enerji onayladı: 1,8 TL temettü ödemesi yapılacak - Paratic Haber",0.7,1
+CWENE.IS,2026-08-07 07:00:00,2026-08-07,Yüzde 3027 yükselen hisse için yeni karar alındı - Paratic Haber,0.0,0
+EREGL.IS,2026-08-07 07:00:00,2026-08-07,"BofA’nın 1,6 milyar TL’lik satışı Ereğli’yi (EREGL) düşürdü - Paratic Haber",0.0,0
+BRSAN.IS,2026-08-07 07:00:00,2026-08-07,Borusan (BRSAN) 2026 Yılı 2. çeyrek Bilançosunu Açıkladı! İşte Detaylar - Finans Hattı,0.0,0
+MPARK.IS,2026-08-07 07:00:00,2026-08-07,"HİSSE DEĞERLENDİRMESİ- Trive Yatırım, MPARK için hedef fiyatını 720 TL belirledi [FNC-NEWS] - Uzmanpara",0.4,0
+TTKOM.IS,2026-08-06 07:00:00,2026-08-06,"HİSSE DEĞERLENDİRMESİ- Deniz Yatırım, TTKOM için hedef fiyatını 83 TL'den 71 TL'ye revize etti, tavsiyesini - Uzmanpara",0.4,0
+GESAN.IS,2026-08-06 07:00:00,2026-08-06,Girişim Elektrik 402 milyon TL’lik GES ihalesini kazandı - Paratic Haber,0.0,1
+DOAS.IS,2026-08-06 07:00:00,2026-08-06,Temettü takvimi belli oldu: Ağustos'ta 8 hisse yatırımcısına ödeme yapacak - CNBC-e,0.7,1
 AKBNK.IS,2026-08-06 07:00:00,2026-08-06,AKBANK (AKBNK) 07 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+OYAKC.IS,2026-08-06 07:00:00,2026-08-06,OYAK Çimento (OYAKC) 2026 yılı 2. çeyrek bilançosunu açıkladı: 2. çeyrekte satışlar arttı - CNBC-e,0.0,0
+TRALT.IS,2026-08-06 07:00:00,2026-08-06,TURK ALTIN ISLETMELERI (TRALT) 07 Ağustos Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+MPARK.IS,2026-08-06 07:00:00,2026-08-06,"HİSSE DEĞERLENDİRMESİ- İnfo Yatırım, MPARK için hedef fiyatını 676 TL ve tavsiyesini - Uzmanpara",0.4,0
 KCHOL.IS,2026-08-06 07:00:00,2026-08-06,"HİSSE DEĞERLENDİRMESİ- Tacirler Yatırım, KCHOL için hedef fiyatını 337 TL ve tavsiyesini - Uzmanpara",0.4,0
+AHGAZ.IS,2026-08-06 07:00:00,2026-08-06,Temettü takvimi belli oldu: Ağustos'ta 8 hisse yatırımcısına ödeme yapacak - CNBC-e,0.7,1
+TKFEN.IS,2026-08-05 07:00:00,2026-08-05,Tekfen Holding (TKFEN) 2026 yılı temettü kararını açıkladı - Rota Borsa,0.7,1
 KCHOL.IS,2026-08-05 07:00:00,2026-08-05,"Günün öne çıkan gelişmeleri: TUPRS, ASELS, FROTO, KCHOL - Midas",0.0,0
+TKFEN.IS,2026-08-05 07:00:00,2026-08-05,Hissesi tavan olan Tekfen Holding’den temettü duyurusu - Paratic Haber,0.7,1
+MIATK.IS,2026-08-05 07:00:00,2026-08-05,MIA TEKNOLOJI (MIATK) 06 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TTKOM.IS,2026-08-05 07:00:00,2026-08-05,TURK TELEKOM (TTKOM) 06 Ağustos Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CIMSA.IS,2026-08-04 07:00:00,2026-08-04,CIMSA için 13 aracı kurumdan hedef fiyat açıklaması; Yüzde 81 prim potansiyeli var. - Ekonomim,0.3,0
+SAHOL.IS,2026-08-03 07:00:00,2026-08-03,SABANCI HOLDİNG (SAHOL) 04 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CCOLA.IS,2026-08-03 07:00:00,2026-08-03,COCA COLA ICECEK (CCOLA) 04 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CIMSA.IS,2026-08-03 07:00:00,2026-08-03,Çimsa Çimento (CIMSA) 2026 yılı 2. çeyrek bilançosunu açıkladı - CNBC-e,0.0,0
 KCHOL.IS,2026-08-03 07:00:00,2026-08-03,KOÇ HOLDİNG (KCHOL) 04 Ağustos Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-08-02 07:00:00,2026-08-02,TR ANADOLU METAL MADENCILIK (TRMET) 03 Ağustos Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CWENE.IS,2026-08-01 07:00:00,2026-08-01,Borsada temettü ve bedelsiz hareketliliği: 6 şirketten KAP'a bildirim - CNBC-e,1.0,1
+BIMAS.IS,2026-07-31 07:00:00,2026-07-31,"BİM (BIMAS) pay geri alım programını tamamladı: 2,5 milyon adet hisse geri alındı - CNBC-e",0.5,1
+GESAN.IS,2026-07-30 07:00:00,2026-07-30,"GESAN, TEİAŞ’tan 294,3 milyon TL’lik ihale aldı - Paratic Haber",0.6,1
+TRMET.IS,2026-07-30 07:00:00,2026-07-30,TR Anadolu Madencilik (TRMET) Temettü Kararını Açıkladı - Finans Hattı,0.7,1
+PGSUS.IS,2026-07-30 07:00:00,2026-07-30,PEGASUS (PGSUS) 31 Temmuz Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 THYAO.IS,2026-07-30 07:00:00,2026-07-30,TÜRK HAVA YOLLARI (THYAO) 31 Temmuz Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRALT.IS,2026-07-30 07:00:00,2026-07-30,"Türk Altın (TRALT) 0,42 TL temettü için tarihi açıkladı - Paratic Haber",0.7,1
+CWENE.IS,2026-07-30 07:00:00,2026-07-30,ANALİZ- CWENE 2Ç26 Sonuçları (Pozitif) (PhillipCapital) [FNC-NEWS] - Uzmanpara,0.0,0
+SAHOL.IS,2026-07-30 07:00:00,2026-07-30,SABANCI HOLDİNG (SAHOL) 31 Temmuz Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SASA.IS,2026-07-30 07:00:00,2026-07-30,SASA POLYESTER (SASA) 31 Temmuz Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-07-30 07:00:00,2026-07-30,TAV HAVALIMANLARI (TAVHL) 31 Temmuz Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TKFEN.IS,2026-07-29 07:00:00,2026-07-29,TKFEN'de yeni yönetim belli oldu: İşte atanan isimler - YatırımX,0.0,0
+TRMET.IS,2026-07-29 07:00:00,2026-07-29,TR ANADOLU METAL MADENCILIK (TRMET) 30 Temmuz Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CWENE.IS,2026-07-29 07:00:00,2026-07-29,"CW Enerji’den 571,7 milyon TL’lik bedelsiz kâr payı - Paratic Haber",1.0,1
+TOASO.IS,2026-07-29 07:00:00,2026-07-29,Tofaş Otomobil ikinci çeyrek finansal sonuçlarını açıkladı - CNBC-e,0.0,0
 AKBNK.IS,2026-07-29 07:00:00,2026-07-29,"HİSSE DEĞERLENDİRMESİ- Vakıf Yatırım, AKBNK için hedef fiyatını 107,9 TL'den 97,0 TL'ye güncelledi, kısa vadeli - Uzmanpara",0.4,0
+PGSUS.IS,2026-07-29 07:00:00,2026-07-29,PEGASUS (PGSUS) 30 Temmuz Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-07-28 07:00:00,2026-07-28,PEGASUS (PGSUS) 29 Temmuz Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SISE.IS,2026-07-28 07:00:00,2026-07-28,Şişecam (SISE) 2026 ikinci çeyrek bilanço tarihi belli oldu - Paratic Haber,0.0,0
+TTKOM.IS,2026-07-28 07:00:00,2026-07-28,TURK TELEKOM (TTKOM) 29 Temmuz Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+CWENE.IS,2026-07-28 07:00:00,2026-07-28,Borsadaki enerji şirketinden bedelsiz sermaye artırımı kararı - CNBC-e,0.6,1
+TTKOM.IS,2026-07-27 07:00:00,2026-07-27,TURK TELEKOM (TTKOM) 28 Temmuz Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PETKM.IS,2026-07-27 07:00:00,2026-07-27,PETKİM PETROKİMYA (PETKM) 28 Temmuz Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-07-27 07:00:00,2026-07-27,PEGASUS'TA DESTEK NOKTASINA DOĞRU GİDİYORUZ !! TEPKİ GELİYOR ! - TradingView,0.0,0
+TRMET.IS,2026-07-26 07:00:00,2026-07-26,TR ANADOLU METAL MADENCILIK (TRMET) 27 Temmuz Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+DOAS.IS,2026-07-25 07:00:00,2026-07-25,Temettüde 6 aylık şampiyonlar belli oldu! İşte borsanın en çok kar payı dağıtan 10 hissesi - CNBC-e,0.4,1
+TRALT.IS,2026-07-24 07:00:00,2026-07-24,"OTKAR, LOGO, TAVHL, TRALT: Hisse Senedi Analizleri! | Tanbey Aslan | Piyasanın Pusulası | 24 Temmuz - Ekonomim",0.0,0
+KCHOL.IS,2026-07-23 07:00:00,2026-07-23,KOÇ HOLDİNG (KCHOL) 24 Temmuz Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-07-23 07:00:00,2026-07-23,PEGASUS (PGSUS) 24 Temmuz Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRMET.IS,2026-07-23 07:00:00,2026-07-23,TR ANADOLU METAL MADENCILIK (TRMET) 24 Temmuz Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SAHOL.IS,2026-07-23 07:00:00,2026-07-23,SABANCI HOLDİNG (SAHOL) 24 Temmuz Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 KCHOL.IS,2026-07-22 07:00:00,2026-07-22,KOÇ HOLDİNG (KCHOL) 23 Temmuz Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TRALT.IS,2026-07-22 07:00:00,2026-07-22,TURK ALTIN ISLETMELERI (TRALT) 23 Temmuz Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+BRSAN.IS,2026-07-22 07:00:00,2026-07-22,BORUSAN BORU SANAYI (BRSAN) 23 Temmuz Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TKFEN.IS,2026-07-22 07:00:00,2026-07-22,Tekfen'de hisse satışına izin - CNBC-e,0.0,0
+TRMET.IS,2026-07-22 07:00:00,2026-07-22,TR ANADOLU METAL MADENCILIK (TRMET) 23 Temmuz Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-07-22 07:00:00,2026-07-22,PEGASUS (PGSUS) 23 Temmuz Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TCELL.IS,2026-07-22 07:00:00,2026-07-22,TURKCELL (TCELL) 23 Temmuz Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-07-22 07:00:00,2026-07-22,KARDEMIR (KRDMD) 23 Temmuz Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PETKM.IS,2026-07-21 07:00:00,2026-07-21,PETKİM PETROKİMYA (PETKM) 22 Temmuz Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+KRDMD.IS,2026-07-21 07:00:00,2026-07-21,KARDEMIR (KRDMD) 22 Temmuz Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SAHOL.IS,2026-07-21 07:00:00,2026-07-21,SABANCI HOLDİNG (SAHOL) 22 Temmuz Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+ULKER.IS,2026-07-20 07:00:00,2026-07-20,ULKER BISKUVI (ULKER) 21 Temmuz Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-07-20 07:00:00,2026-07-20,"Borsa İstanbul, KTLEV, TAVHL ve VAKFN hak kullanım işlemleri - Investing.com Türkiye",0.0,0
+PGSUS.IS,2026-07-20 07:00:00,2026-07-20,PEGASUS (PGSUS) 21 Temmuz Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TAVHL.IS,2026-07-19 07:00:00,2026-07-19,Temmuz ve ağustosta temettü ödemesi yapacak 15 şirket - CNBC-e,0.7,1
+AEFES.IS,2026-07-17 07:00:00,2026-07-17,AKFIS ve AEFES dikkat çekti! Dört kriterde öne çıkan hisseler haberi - Borsa eşittir gündem,0.0,0
+TAVHL.IS,2026-07-17 07:00:00,2026-07-17,"TAV Havalimanları pay başına net 3,07 TL temettü ödeyecek - Midas",0.7,1
+TAVHL.IS,2026-07-16 07:00:00,2026-07-16,"TUPRS, THYAO, TAVHL, PGSUS… Tam 19 hisse için yeni fiyat tahminleri belli oldu. - Ekonomim",0.0,0
 AKBNK.IS,2026-07-16 07:00:00,2026-07-16,"TÜPRAŞ, SASA, AKBNK, KOTON: Hisse Senedi Analizi! | Volkan Dükkancık | Piyasanın Pusulası |16 Temmuz - Ekonomim",0.0,0
+AKSA.IS,2026-07-16 07:00:00,2026-07-16,Aksa Akrilik’ten kurumsal yönetimde yüksek performans - Paratic Haber,0.0,0
+ECILC.IS,2026-07-16 07:00:00,2026-07-16,"InvestingPro, ECILC’nin aşırı değerlenmesini %40 düşüşten önce tespit etti - Investing.com Türkiye",0.0,0
+ALARK.IS,2026-07-16 07:00:00,2026-07-16,ALARKO HOLDING (ALARK) 17 Temmuz Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-07-16 07:00:00,2026-07-16,"TUPRS, THYAO, TAVHL, PGSUS… Tam 19 hisse için yeni fiyat tahminleri belli oldu. - Ekonomim",0.0,0
+CIMSA.IS,2026-07-15 07:00:00,2026-07-15,Çimsa (CIMSA) kapasite artırımı yatırımını devreye aldı - CNBC-e,0.0,1
+PETKM.IS,2026-07-14 07:00:00,2026-07-14,Günün hisse önerileri KRDMD ve PETKM oldu - Paratic Haber,0.0,0
+KRDMD.IS,2026-07-14 07:00:00,2026-07-14,Günün hisse önerileri KRDMD ve PETKM oldu - Paratic Haber,0.0,0
+TCELL.IS,2026-07-14 07:00:00,2026-07-14,"DOCO, MAVI, LKMNH, TCELL: Hisse Senedi Analizi! | Serdar Pazı | Piyasanın Pusulası | 14 Temmuz - Ekonomim",0.0,0
+OYAKC.IS,2026-07-13 07:00:00,2026-07-13,OYAK CIMENTO (OYAKC) 14 Temmuz Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+TTKOM.IS,2026-07-13 07:00:00,2026-07-13,"Günün öne çıkan gelişmeleri: YEOTK, TTKOM, MIATK, SMRVA, BRKVY (13 Temmuz) - Midas",0.0,0
+EUPWR.IS,2026-07-13 07:00:00,2026-07-13,"4,7 milyon dolarlık teklif: Borsa İstanbul'daki enerji şirketinden ihale duyurusu - CNBC-e",0.6,1
+ALARK.IS,2026-07-13 07:00:00,2026-07-13,ALARKO HOLDING (ALARK) 14 Temmuz Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+PGSUS.IS,2026-07-13 07:00:00,2026-07-13,PEGASUS (PGSUS) 14 Temmuz Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 THYAO.IS,2026-07-12 07:00:00,2026-07-12,TÜRK HAVA YOLLARI (THYAO) 13 Temmuz Pazartesi 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
 TUPRS.IS,2026-07-10 07:00:00,2026-07-10,Borsada 14 hisse için hedef fiyat açıklandı: TUPRS listede - Paratic Haber,0.3,0
+MIATK.IS,2026-07-09 07:00:00,2026-07-09,MIA TEKNOLOJI (MIATK) 10 Temmuz Cuma 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+BIMAS.IS,2026-07-08 07:00:00,2026-07-08,"BİM'den pay geri alım açıklaması, Borsadaki dev market zincirinden pay geri alım açıklaması - CNBC-e",0.5,1
+ASTOR.IS,2026-07-08 07:00:00,2026-07-08,"Astor Enerji, hisse başına 2,19 TL temettü önerisi sundu - Investing.com Türkiye",0.7,1
+MIATK.IS,2026-07-07 07:00:00,2026-07-07,MIA TEKNOLOJI (MIATK) 08 Temmuz Çarşamba 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+AKSEN.IS,2026-07-07 07:00:00,2026-07-07,PhillipCapital 3 hissede alım fırsatı görüyor - Paratic Haber,0.0,0
+ASTOR.IS,2026-07-07 07:00:00,2026-07-07,"Astor Enerji’den temettü müjdesi: 1,86 TL verecek - Paratic Haber",0.7,1
+TRALT.IS,2026-07-06 07:00:00,2026-07-06,Türk Altın İşletmeleri hem kendi paylarında hem iştirak hisselerinde geri alım yaptı - Foreks.com,0.5,1
+CIMSA.IS,2026-07-06 07:00:00,2026-07-06,CIMSA (CIMSA) 07 Temmuz Salı 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+BRSAN.IS,2026-07-06 07:00:00,2026-07-06,Borusan (BRSAN) için hedef fiyat: Hisse 791 TL’yi aşabilir - Paratic Haber,0.3,0
+CWENE.IS,2026-07-01 07:00:00,2026-07-01,CW Enerji’den hissedarlara bedelsiz pay dağıtımı önerisi - Paratic Haber,0.6,1
+TRALT.IS,2026-07-01 07:00:00,2026-07-01,"Türk Altın’dan (TRALT) temettü duyurusu: 0,42 TL verecek - Paratic Haber",0.7,1
+CIMSA.IS,2026-07-01 07:00:00,2026-07-01,CIMSA (CIMSA) 02 Temmuz Perşembe 2026 Günlük Teknik Analiz - Mynet Finans,0.0,0
+SOKM.IS,2026-06-30 07:00:00,2026-06-30,ŞOK Marketler (SOKM) 2026 yılı temettü kararını açıkladı - Rota Borsa,0.7,1
+SOKM.IS,2026-06-30 07:00:00,2026-06-30,Şok Marketler 2025 zararına işaret etti: Temettü verecek mi? - Paratic Haber,0.7,1
+AKSA.IS,2026-06-30 07:00:00,2026-06-30,Emniyet Ticaret’ten Aksa Akrilik’te (AKSA) Hisse Alış Açıklaması - Finans Hattı,0.0,0
+HEKTS.IS,2026-06-29 07:00:00,2026-06-29,OYAK'ın Hektaş (HEKTS) hisse satışı tamamlandı - CNBC-e,0.0,0
+VESTL.IS,2026-06-29 07:00:00,2026-06-29,VESTL ve VESBE yapılandırma hamlesiyle tavan oldu haberi - Borsa eşittir gündem,0.0,0
+TRGYO.IS,2026-06-27 05:08:28,2026-06-27,TRGYO Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+MGROS.IS,2026-06-26 01:54:42,2026-06-26,MGROS Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+AHGAZ.IS,2026-06-26 07:00:00,2026-06-26,3 şirketten hisse geri alımı! haberi - Borsa eşittir gündem,0.0,1
+GESAN.IS,2026-06-26 14:54:06,2026-06-26,GESAN Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+DOAS.IS,2026-06-25 12:46:29,2026-06-25,DOAS Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+PETKM.IS,2026-06-25 11:56:02,2026-06-25,PETKM Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+ALARK.IS,2026-06-25 12:04:09,2026-06-25,ALARK Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+EUPWR.IS,2026-06-25 13:26:36,2026-06-25,EUPWR Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+BIMAS.IS,2026-06-25 11:50:33,2026-06-25,BIMAS Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+CCOLA.IS,2026-06-25 19:00:06,2026-06-25,CCOLA Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+FROTO.IS,2026-06-25 12:44:29,2026-06-25,FROTO Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+TCELL.IS,2026-06-25 12:02:11,2026-06-25,TCELL Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
 KCHOL.IS,2026-06-25 17:38:19,2026-06-25,KCHOL Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+CIMSA.IS,2026-06-25 12:00:43,2026-06-25,CIMSA Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+ENJSA.IS,2026-06-25 17:00:00,2026-06-25,ENJSA Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+ULKER.IS,2026-06-25 15:46:29,2026-06-25,ULKER Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
 THYAO.IS,2026-06-25 16:30:45,2026-06-25,THYAO Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+TOASO.IS,2026-06-25 13:28:56,2026-06-25,TOASO Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+SISE.IS,2026-06-25 14:42:51,2026-06-25,SISE Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+TRALT.IS,2026-06-25 16:06:22,2026-06-25,TRALT Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+TTKOM.IS,2026-06-25 14:56:56,2026-06-25,TTKOM Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
 AKBNK.IS,2026-06-25 15:31:15,2026-06-25,AKBNK Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+AKSEN.IS,2026-06-25 13:00:44,2026-06-25,AKSEN Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+PGSUS.IS,2026-06-25 11:28:01,2026-06-25,PGSUS Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+AKSA.IS,2026-06-25 12:20:27,2026-06-25,AKSA Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+SAHOL.IS,2026-06-25 11:34:21,2026-06-25,SAHOL Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+DOHOL.IS,2026-06-25 15:33:02,2026-06-25,DOHOL Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+MPARK.IS,2026-06-25 11:28:08,2026-06-25,MPARK Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+TAVHL.IS,2026-06-25 14:55:55,2026-06-25,TAVHL Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+SOKM.IS,2026-06-25 13:42:47,2026-06-25,SOKM Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+ENKAI.IS,2026-06-25 16:20:27,2026-06-25,ENKAI Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+EKGYO.IS,2026-06-25 12:56:08,2026-06-25,EKGYO Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+AEFES.IS,2026-06-25 12:58:46,2026-06-25,AEFES Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+OYAKC.IS,2026-06-25 12:52:31,2026-06-25,OYAKC Tahmini — 2027 için Fiyat Hedefi - TradingView,0.0,0
+MGROS.IS,2026-06-25 07:00:00,2026-06-25,Migros (MGROS) için güçlü görünüm: Hisse 900 TL’yi aşabilir - Paratic Haber,0.0,0
+GESAN.IS,2026-06-23 07:00:00,2026-06-23,Girişim Elektrik (GESAN) Ortaklarının Hisse Satışı Tamamlandı - Finans Hattı,0.0,0
+SISE.IS,2026-06-23 07:00:00,2026-06-23,Şişecam (SISE) için hedef fiyat 58 TL’ye güncellendi - Paratic Haber,0.3,0
+HEKTS.IS,2026-06-23 07:00:00,2026-06-23,Hektaş’ta kurumsal yatırımcıya hisse satışı süreci başladı - Paratic Haber,0.0,0
+EUPWR.IS,2026-06-23 07:00:00,2026-06-23,Europower Enerji (EUPWR) Hissedar Satışı Tamamlandı - Finans Hattı,0.0,0
+CWENE.IS,2026-06-23 07:00:00,2026-06-23,"Günün öne çıkan gelişmeleri: TCKRC, ARCLK, HKTM, CWENE, MNDRS (23 Haziran) - Midas",0.0,0
+HEKTS.IS,2026-06-20 07:00:00,2026-06-20,HEKTS: Hektaş'ın 12 Temettü Ödemesi Ve Kâr Dağıtım Geçmişi - Finans Hattı,1.0,1
+AEFES.IS,2026-06-19 07:00:00,2026-06-19,4 kriterde pozitif ayrışan hisseler haberi - Borsa eşittir gündem,0.0,0
+ULKER.IS,2026-06-19 07:00:00,2026-06-19,"Ülker, 5,73 TL temettü ile 111,267 TL teorik fiyatla işlem görecek - Investing.com Türkiye",0.7,1
+BRSAN.IS,2026-06-19 21:09:01,2026-06-19,BORUSAN - KAP Haberleri - 2026-06-19 tarihli - Bloomberght,0.0,1
+EUPWR.IS,2026-06-19 07:00:00,2026-06-19,"BofA’dan 2,3 milyar TL’lik satış: EUPWR ve ASELS ilk sırada - Paratic Haber",0.0,0
+EUPWR.IS,2026-06-18 07:00:00,2026-06-18,"Europower Enerji (EUPWR) Temettü Dağıtmayacak, Öz Kaynak Güçlendirilecek - Finans Hattı",0.7,1
+EUPWR.IS,2026-06-18 07:00:00,2026-06-18,Europower Enerji (EUPWR) Hisseleri İçin Tedbir Kararı - Finans Hattı,0.0,0
+SISE.IS,2026-06-18 07:00:00,2026-06-18,"Günün öne çıkan gelişmeleri: SISE, EUPWR, AKGRT, DURDO, BANVT (18 Haziran) - Midas",0.0,0
+ULKER.IS,2026-06-18 07:00:00,2026-06-18,"Ülker Bisküvi, hisse başına 5,73 TL temettü dağıtacak - Investing.com Türkiye",0.7,1
+EUPWR.IS,2026-06-18 07:00:00,2026-06-18,Europower Enerji ortaklarından hisse satış kararı: Tera Yatırım alıcılar arasında - CNBC-e,0.4,0
+EUPWR.IS,2026-06-18 07:00:00,2026-06-18,"Günün öne çıkan gelişmeleri: SISE, EUPWR, AKGRT, DURDO, BANVT (18 Haziran) - Midas",0.0,0
+BIMAS.IS,2026-06-17 07:00:00,2026-06-17,"AAGYO ve BIMAS, 17 Haziran’dan itibaren temettüsüz işlem görecek - Investing.com Türkiye",0.0,1
+CWENE.IS,2026-06-17 07:00:00,2026-06-17,CW Enerji İSO 500 listesinde 82 basamak yükseldi - Paratic Haber,0.0,0
+GESAN.IS,2026-06-17 07:00:00,2026-06-17,Girişim Elektrik (GESAN) ortaklarından hisse satış kararı - CNBC-e,0.0,0
+AKSA.IS,2026-06-15 07:00:00,2026-06-15,İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni - Yatırımlar Dergisi,0.0,0
+EUPWR.IS,2026-06-15 07:00:00,2026-06-15,Gün içi eksiye düşen şirket milyon dolarlık anlaşmayı duyurdu: Hisseleri toparlandı - CNBC-e,0.0,0
+ODAS.IS,2026-06-12 07:00:00,2026-06-12,InvestingPro Türk enerji şirketi ODAS’ta %47 yükseliş nasıl tespit etti - Investing.com Türkiye,0.0,0
+ULKER.IS,2026-06-11 07:00:00,2026-06-11,Ülker paylarında dikkat çeken işlem: Murat Ülker hisse sattı - Paratic Haber,0.0,0
+ULKER.IS,2026-06-11 07:00:00,2026-06-11,Murat Ülker’den Ülker Bisküvi’de (ULKER) Hisse Devri Açıklaması - Finans Hattı,0.0,0
+HEKTS.IS,2026-06-11 07:00:00,2026-06-11,BIST:HEKTS için BrkBarbarosoglu tarafından hekts - TradingView,0.0,0
+GESAN.IS,2026-06-10 07:00:00,2026-06-10,GESAN ve EUPWR araştırma kapsamına eklendi - Paratic Haber,0.0,1
+AKSA.IS,2026-06-10 07:00:00,2026-06-10,AKSA - KAP Haberleri - 2026-06-10 tarihli - Bloomberght,0.0,1
+EUPWR.IS,2026-06-10 07:00:00,2026-06-10,GESAN ve EUPWR araştırma kapsamına eklendi - Paratic Haber,0.0,1
+DOAS.IS,2026-06-10 07:00:00,2026-06-10,Doğuş Oto'dan KAP açıklaması: YTM başvurularında son tarih 6 Eylül 2026 - CNBC-e,0.0,1
+AKSEN.IS,2026-06-09 07:00:00,2026-06-09,AKSEN’de temettü yerine yedek akçe kararı - Paratic Haber,0.7,1
+AKSA.IS,2026-06-09 07:00:00,2026-06-09,"Aksa Enerji, 2025 yılı için temettü dağıtmayacak - Investing.com Türkiye",0.7,1
+ULKER.IS,2026-06-08 07:00:00,2026-06-08,"Ülker genel kurulda onayladı: 4,8 TL temettü verecek - Paratic Haber",0.7,1
+GESAN.IS,2026-06-08 07:00:00,2026-06-08,"Günün öne çıkan gelişmeleri: FORTE, GESAN, HTTBT, RUBNS, RAYSG (8 Haziran) - Midas",0.0,0
+AKSEN.IS,2026-06-04 07:00:00,2026-06-04,"Günün öne çıkan gelişmeleri: ASELS, RGYAS, OTKAR, EBEBK, AKSEN (4 Haziran) - Midas",0.0,0
+PETKM.IS,2026-06-03 07:00:00,2026-06-03,"Petkim'den (PETKM) SOCAR açıklaması, Petkim'de yüzde 51'lik payın sahibi değişti - CNBC-e",0.0,0
+GESAN.IS,2026-06-02 07:00:00,2026-06-02,GESAN’da Neler Oluyor? - Investing.com Türkiye,0.0,0
+TCELL.IS,2026-06-02 07:00:00,2026-06-02,"Turkcell'den SEC'e ihtilaflı madenler açıklaması, Turkcell hisse, TCELL hisse, TCELL KAP - CNBC-e",0.0,1
+EREGL.IS,2026-06-02 07:00:00,2026-06-02,Günün hisse önerileri açıklandı: EREGL ve CCOLA’da fırsat - Paratic Haber,0.0,0
+EUPWR.IS,2026-06-02 07:00:00,2026-06-02,"KAP'a bildirdi, hisseler ani yükseldi: BIST 100'deki enerji şirketi TEİAŞ ihalesiyle primlendi - CNBC-e",0.0,1
+EREGL.IS,2026-06-02 07:00:00,2026-06-02,"Borsa İstanbul, EREGL ve ISDMR temettü, HEDEF bedelsiz artırım duyurdu - Investing.com Türkiye",1.0,1
+MIATK.IS,2026-06-01 07:00:00,2026-06-01,Mia Teknoloji'den (MIATK) hisse satış açıklaması - CNBC-e,0.0,0
+GESAN.IS,2026-05-26 07:00:00,2026-05-26,Borsa İstanbul'dan 3 hisse hakkında tedbir kararı haberi - Borsa eşittir gündem,0.0,0
+CIMSA.IS,2026-05-25 07:00:00,2026-05-25,BIST 100'ün dev çimento şirketi yeni satın almayı KAP'a açıkladı: Şirketin tam kontrolünü sağladı - CNBC-e,0.0,1
+EUPWR.IS,2026-05-25 07:00:00,2026-05-25,Europower tavan oldu! Hissede aylık artış yüzde 108’e çıktı - Paratic Haber,0.3,0
+ENERY.IS,2026-05-21 07:00:00,2026-05-21,Enerya Enerji (ENERY) 25 Ağustos’ta temettü vermeyi planlıyor - Paratic Haber,0.7,1
+AHGAZ.IS,2026-05-21 07:00:00,2026-05-21,Ahlatcı Doğal Gaz (AHGAZ) 150 milyon TL temettü dağıtacak - Paratic Haber,0.7,1
+EKGYO.IS,2026-05-21 21:28:37,2026-05-21,EMLAK KONUT GMYO Hisse Senedi: EKGYO (EMLAK KONUT GMYO) Şirket Bilgileri - Bigpara,0.0,0
+MPARK.IS,2026-05-19 07:00:00,2026-05-19,Medical Park'tan (MPARK) yeni hastane hamlesi - CNBC-e,0.0,0
+MPARK.IS,2026-05-19 07:00:00,2026-05-19,Medical Park'tan Ankara'ya yeni hastane yatırımı - Herbir Emlak,0.0,0
+EUPWR.IS,2026-05-19 07:00:00,2026-05-19,Europower Enerji (EUPWR) 2026 yılı 1. çeyrek bilançosunu açıkladı - CNBC-e,0.0,0
+TAVHL.IS,2026-05-18 07:00:00,2026-05-18,Borsanın havacılık şirketinden yeni hamle: Almatı Havalimanı için yeni yatırım dönemi - CNBC-e,0.4,0
+GESAN.IS,2026-05-18 07:00:00,2026-05-18,Girişim Elektrik’in 2026 ilk çeyrekte net karı yüzde 66 azaldı - Paratic Haber,0.0,0
+EUPWR.IS,2026-05-18 07:00:00,2026-05-18,Europower Enerji (EUPWR) bilanço: Net kar yüzde 81 yükseldi - Paratic Haber,0.4,0
+DOHOL.IS,2026-05-15 07:00:00,2026-05-15,"PATEK, BRSAN, ENKAI, DOHOL: Grafik Analizi! Piyasanın Pusulası | Tanbey Aslan | 15 Mayıs - Ekonomim",0.0,0
+VESTL.IS,2026-05-15 07:00:00,2026-05-15,BIST 100'ün dev sanayi şirketi temettü kararını duyurdu - CNBC-e,0.7,1
+TRGYO.IS,2026-05-15 07:00:00,2026-05-15,Torunlar GYO’nun 5 milyar TL’lik temettü tarihi kesinleşti - Borsa Gundem,0.7,1
+BRSAN.IS,2026-05-15 07:00:00,2026-05-15,"PATEK, BRSAN, ENKAI, DOHOL: Grafik Analizi! Piyasanın Pusulası | Tanbey Aslan | 15 Mayıs - Ekonomim",0.0,0
+BIMAS.IS,2026-05-14 07:00:00,2026-05-14,Bim (BIMAS) %100 bedelsiz sermaye artırımı nasıl gerçekleşecek? - Midas,0.6,1
+BIMAS.IS,2026-05-14 07:00:00,2026-05-14,"BIMAS hisse bölündü mü, fiyatı ne kadar oldu? Bim (BIMAS) %100 bedelsiz sermaye artırımı 2026 - Bigpara",0.6,1
+SOKM.IS,2026-05-14 07:00:00,2026-05-14,SOKM Hisse Analiz Yorum for BIST:SOKM by SinerjiPortfoy - TradingView,0.0,0
+KRDMD.IS,2026-05-14 07:00:00,2026-05-14,Borsada altı hisse için hedef fiyat: KRDMD ve TCELL listede - Paratic Haber,0.15,0
+AKSA.IS,2026-05-13 07:00:00,2026-05-13,"Aksa Enerji 3,5 milyar TL kar etti: Temettü dağıtacak mı? - Paratic Haber",1.0,1
+CCOLA.IS,2026-05-13 07:00:00,2026-05-13,Temettü yağmuru: Bugün 6 şirket nakit kâr payı dağıtıyor - Paratic Haber,1.0,1
+AKSEN.IS,2026-05-13 07:00:00,2026-05-13,"Aksa Enerji 3,5 milyar TL kar etti: Temettü dağıtacak mı? - Paratic Haber",1.0,1
+ODAS.IS,2026-05-13 07:00:00,2026-05-13,"ODAS, TRCAS, DOAS, KARSN: Grafik Analizi! | Piyasanın Pusulası | Serdar Pazı | 13 Mayıs - Ekonomim",0.0,0
+AEFES.IS,2026-05-13 07:00:00,2026-05-13,Bugün temettü verecek 6 hissede yeni fiyatlar belli oldu - Paratic Haber,0.7,1
+ULKER.IS,2026-05-12 07:00:00,2026-05-12,"Ülker, hisse başına 5,73 TL brüt temettü dağıtacak - Investing.com Türkiye",0.7,1
+FROTO.IS,2026-05-12 07:00:00,2026-05-12,"BDDK, Ford Otomotiv'in (FROTO) başvurusuna onay verdi - CNBC-e",0.4,0
+BRSAN.IS,2026-05-12 07:00:00,2026-05-12,"Borusan Boru (BRSAN) hisselerinde 4,6 milyar TL’lik dev satış - Paratic Haber",0.0,0
+DOAS.IS,2026-05-12 07:00:00,2026-05-12,"Günün öne çıkan gelişmeleri: YEOTK, BIMAS, ASTOR, PGSUS, DOAS (12 Mayıs) - Midas",0.0,0
+BRSAN.IS,2026-05-12 07:00:00,2026-05-12,Borusan Holding'den Borusan'da (BRSAN) hisse satış kararı - CNBC-e,0.0,0
+EKGYO.IS,2026-05-11 07:00:00,2026-05-11,Emlak Konut GYO (EKGYO) 2026 yılı 1. çeyrek bilançosunu açıkladı - CNBC-e,0.0,0
+DOAS.IS,2026-05-11 07:00:00,2026-05-11,Doğuş Otomotiv 573 milyon TL kardan temettü dağıtacak mı? - Paratic Haber,0.7,1
+ENERY.IS,2026-05-11 07:00:00,2026-05-11,Geçtiğimiz hafta en çok geri alım yapan hisseler hangileri? - Midas,0.5,1
+GESAN.IS,2026-05-09 07:00:00,2026-05-09,InvestingPro’nun Gerçeğe Uygun Değeri GESAN’ın %53’lük Kazancını Önceden Tespit Etti - Investing.com Türkiye,0.0,0
+BRSAN.IS,2026-05-08 07:00:00,2026-05-08,"Günün öne çıkan gelişmeleri: BRSAN, SOKM, TABGD, VBTYZ, TCKRC (8 Mayıs) - Midas",0.0,0
+SOKM.IS,2026-05-08 07:00:00,2026-05-08,"Günün öne çıkan gelişmeleri: BRSAN, SOKM, TABGD, VBTYZ, TCKRC (8 Mayıs) - Midas",0.0,0
+MIATK.IS,2026-05-07 07:00:00,2026-05-07,"BIST 100'ün teknoloji şirketinden dev hisse satışı: 20 milyon hisse el değiştirdi, Mia Teknoloji hisse, MIATK hisse - CNBC-e",0.0,0
+SAHOL.IS,2026-05-07 07:00:00,2026-05-07,"HİSSE DEĞERLENDİRMESİ- GCM Yatırım, SAHOL için hedef fiyatını 142,85 TL'den 164TL'ye güncelledi - Foreks.com",0.4,0
+DOAS.IS,2026-05-07 07:00:00,2026-05-07,Doğuş Otomotiv'den (DOAS) dava süreci açıklaması - CNBC-e,-0.5,0
+ECILC.IS,2026-05-06 07:00:00,2026-05-06,"Günün öne çıkan gelişmeleri: ARDYZ, FORMT, MEGMT, DCTTR, GSDHO (6 Mayıs) - Midas",0.0,0
+ODAS.IS,2026-05-05 07:00:00,2026-05-05,Odaş Elektrik (ODAS) yeni iş birliğini duyurdu - Rota Borsa,0.0,0
+SASA.IS,2026-05-05 07:00:00,2026-05-05,KAP'a duyuruldu: SASA’nın ihracatında ilk 4 ayda güçlü artış - CNBC-e,0.3,1
+ODAS.IS,2026-05-05 07:00:00,2026-05-05,Hisse tavan oldu: BIST 30'daki enerji şirketinden Özbekistan’la stratejik maden işbirliği - CNBC-e,0.0,0
+TRGYO.IS,2026-05-04 07:00:00,2026-05-04,"Torunlar GYO (TRGYO) Başakşehir arsasını 1,2 milyar TL'ye devretti! - YatırımX",0.0,0
+ECILC.IS,2026-05-01 07:00:00,2026-05-01,"EİS Eczacıbaşı, hisse başına 1,4885 TL temettü dağıtacak - Investing.com Türkiye",0.7,1
+EKGYO.IS,2026-04-30 07:05:11,2026-04-30,Emlak Konut (EKGYO) 2026 temettü tarihi ve miktarı kesinleşti - Platin Dergisi,0.7,1
+CWENE.IS,2026-04-30 07:00:00,2026-04-30,BIST:CWENE için Mslmcngl tarafından CWENE DOLAR BAZLI GÖRÜNÜM - TradingView,0.0,0
+EKGYO.IS,2026-04-29 07:00:00,2026-04-29,"Emlak Konut GYO (EKGYO) 0,60 TL temettü vermeyi planlıyor - Paratic Haber",0.7,1
+GESAN.IS,2026-04-28 07:00:00,2026-04-28,KAP açıklamasının ardından tavan oldu: BIST 100'ün enerji devi ihaleyi duyurdu - CNBC-e,0.0,1
+EUPWR.IS,2026-04-28 07:00:00,2026-04-28,"Günün öne çıkan gelişmeleri: ASTOR, EUPWR, ODINE, HRKET, NIBAS (28 Nisan) - Midas",0.0,0
+MPARK.IS,2026-04-28 07:00:00,2026-04-28,"MLP Sağlık (MPARK) ""Kar var ama temettü yok"" dedi - Hisse.net",1.0,1
+DOAS.IS,2026-04-27 07:00:00,2026-04-27,BIST:DOAS için ahmetguventp tarafından DOAS Teknik Ve Takas Analizi SON VIRAJ - TradingView,0.0,0
+BRSAN.IS,2026-04-25 07:00:00,2026-04-25,"Borusan Berg Pipe, ABD'den yeni sipariş aldı - CNBC-e",0.6,0
+AHGAZ.IS,2026-04-22 07:00:00,2026-04-22,Ahlatcı Doğal Gaz geri alım detaylarını açıkladı - Investing.com Türkiye,0.5,1
+DOHOL.IS,2026-04-21 07:00:00,2026-04-21,"GLRMK’nin hisse satışı, TUKAS’ın GES yatırımı, DOHOL’un Bolkar maden raporu: BIST şirketlerinden güncel haberler - Investing.com Türkiye",0.0,0
+GESAN.IS,2026-04-20 07:00:00,2026-04-20,"GESAN, TEİAŞ’tan 987,37 milyon TL’lik ihale aldı - Midas",0.6,1
+ODAS.IS,2026-04-19 07:00:00,2026-04-19,"ZOREN, ODAS, AKFYE: Enerji Hisseleri Neden Zirveden Uzak? - Hisse.net",0.0,0
+AHGAZ.IS,2026-04-18 07:00:00,2026-04-18,Ahlatcı Doğal Gaz hisse geri alım programını güncelledi - Investing.com Türkiye,0.5,1
+ECILC.IS,2026-04-17 07:00:00,2026-04-17,ECILC neden düştü? - Midas,0.0,0
+TTKOM.IS,2026-04-16 07:00:00,2026-04-16,Türk Telekom (TTKOM) 1Ç26 bilanço tarihi açıklandı - Paratic Haber,0.0,0
+GESAN.IS,2026-04-14 07:00:00,2026-04-14,Girişim Elektrik'ten (GESAN) önemli GES anlaşması: 205 milyon dolar yatırım yapılacak - CNBC-e,0.4,0
+ECILC.IS,2026-04-14 07:00:00,2026-04-14,Eczacıbaşı Holding’in Eczacıbaşı İlaç (ECILC) hisse satış detayları açıklandı - Rota Borsa,0.0,0
+AKSA.IS,2026-04-14 07:00:00,2026-04-14,"Aksa Enerji, AFC ile 300 milyon dolarlık kredi sözleşmesi imzaladı - Bloomberght",0.0,1
+ECILC.IS,2026-04-14 07:00:00,2026-04-14,Eczacıbaşı Holding’den Eczacıbaşı İlaç’ta hisse satışı kararı - CNBC-e,0.0,0
+ECILC.IS,2026-04-14 07:00:00,2026-04-14,"Eczacıbaşı Holding, yabancılara 2.1 milyarlık ECILC hissesi sattı haberi - Borsa eşittir gündem",0.0,0
+AEFES.IS,2026-04-13 07:00:00,2026-04-13,Anadolu Efes’ten 2 milyar TL’lik temettü kararı - Paratic Haber,0.7,1
+MGROS.IS,2026-04-13 07:00:00,2026-04-13,"Migros Ticaret 3,87 TL net temettü belirleyip 15 Mayıs’ta ödeyecek - Investing.com Türkiye",0.7,1
+DOAS.IS,2026-04-12 07:00:00,2026-04-12,Doğuş Otomotiv (DOAS) yarın yüksek oranlı temettü dağıtacak! - Borsa Gundem,0.7,1
+DOHOL.IS,2026-04-10 07:00:00,2026-04-10,Doğan Holding (DOHOL) temettü kararını açıkladı - Hisse.net,0.7,1
+DOHOL.IS,2026-04-10 07:00:00,2026-04-10,Doğan Holding 2025 kârını dağıtmama kararı aldı - Paratic Haber,0.0,0
+DOAS.IS,2026-04-09 07:00:00,2026-04-09,Borsada 4 şirket temettü kararını duyurdu - Midas,0.7,1
+TTKOM.IS,2026-04-09 07:00:00,2026-04-09,"TTKOM: Temettü yok, kâr olağanüstü yedeklere aktarılıyor - Paratic Haber",1.0,1
+BIMAS.IS,2026-04-08 07:00:00,2026-04-08,"BIMAS, pay başına brüt 14 TL temettü ödeyecek - Midas",0.7,1
+DOAS.IS,2026-04-08 07:00:00,2026-04-08,"Doğuş Otomotiv 25,5 TL temettü için tarihi açıkladı - Paratic Haber",0.7,1
+EREGL.IS,2026-04-08 07:00:00,2026-04-08,BIST:EREGL için tekay0542 tarafından EREĞLİ HİSSE AYLIK - TradingView,0.0,0
+BIMAS.IS,2026-04-08 07:00:00,2026-04-08,BİM'den yeni temettü kararı (BİM Birleşik Mağazalar (BIMAS) 2026 yılı temettü kararını açıkladı) - CNBC-e,0.7,1
+ENJSA.IS,2026-04-04 07:00:00,2026-04-04,Nisan ayında temettü ödemesi yapacak şirketler: İşte temettü tarihleri ve ödeme tutarları - CNBC-e,0.7,1
+ENKAI.IS,2026-04-04 07:00:00,2026-04-04,Nisan ayında temettü ödemesi yapacak şirketler: İşte temettü tarihleri ve ödeme tutarları - CNBC-e,0.7,1
+AEFES.IS,2026-04-03 07:00:00,2026-04-03,Anadolu Efes (AEFES) ve Anadolu Grubu Holding’den (AGHOL) yeni satın alma - CNBC-e,0.0,0
+AKSA.IS,2026-04-03 07:00:00,2026-04-03,Aksa'da temettü sonrası fiyat düzenlemesi belli oldu - CNBC-e,0.7,1
+SAHOL.IS,2026-04-01 07:00:00,2026-04-01,Sabancı Holding'de (SAHOL) temettü tarihi ve miktarı kesinleşti (2026) - www.platinonline.com,0.7,1
+AKSA.IS,2026-03-31 07:00:00,2026-03-31,Aksa Akrilik nakit temettü ödeme planını açıkladı - Investing.com Türkiye,0.7,1
+OYAKC.IS,2026-03-31 07:00:00,2026-03-31,OYAKC Genel Kurulu 2025 için Temettü Dağıtmama Kararını Onayladı - Investing.com Türkiye,0.7,1
 AKBNK.IS,2026-03-30 07:00:00,2026-03-30,"Akbank’tan 1,5 milyar TL’lik takipteki alacak satışı, AKBNK hisse - CNBC-e",0.0,0
+AHGAZ.IS,2026-03-30 07:00:00,2026-03-30,Geçtiğimiz hafta en çok geri alım yapan hisseler hangileri? - Midas,0.5,1
+TKFEN.IS,2026-03-30 07:00:00,2026-03-30,"TOASO ve HALKB’den finansman hamlesi, TKFEN’den ortaklık yapısı değişikliği: BIST şirketlerinden güncel haberler - Investing.com Türkiye",0.0,0
+TOASO.IS,2026-03-29 07:00:00,2026-03-29,"MART AYI TEMETTÜ TAKVİMİ: TUPRS, FROTO, TOASO Temettü Tarihleri Belli Oldu Mu? Hangi Hisse Ne Kadar Temettü verecek? İşte Borsa İstanbul Mart Ayı Temettü Takvimi... - CNN Türk Finans",0.2333333333333333,1
+TKFEN.IS,2026-03-28 07:00:00,2026-03-28,Tekfen Holding'de (TKFEN) hisse devir bildirimi - CNBC-e,0.0,0
+ENKAI.IS,2026-03-28 07:00:00,2026-03-28,ENKA İnşaat Yönetim Kurulu Avans Temettü Dağıtımını Onayladı - Investing.com Türkiye,0.7,1
+SISE.IS,2026-03-27 07:00:00,2026-03-27,Türkiye Şişe ve Cam Fabrikaları nakit temettü dağıtacak - Investing.com Türkiye,0.7,1
+TAVHL.IS,2026-03-27 07:00:00,2026-03-27,TAVHL İki Taksitte 1.311.437.953 TL Nakit Temettü Dağıtacak - Investing.com Türkiye,0.7,1
+EREGL.IS,2026-03-27 07:00:00,2026-03-27,Borsa dev şirketten temettü kararı: Ne kadar kar payı dağıtacak? - CNBC-e,1.0,1
+DOAS.IS,2026-03-27 07:00:00,2026-03-27,Doğuş Otomotiv'den (DOAS) Yönetim Kurulu açıklaması - CNBC-e,0.0,0
+DOAS.IS,2026-03-26 07:00:00,2026-03-26,"Doğuş Otomotiv’den onay geldi: 25,50 TL temettü verecek - Paratic Haber",1.0,1
+ALARK.IS,2026-03-26 07:00:00,2026-03-26,Alarko Gayrimenkul Yatırım Ortaklığı A.Ş. (ALGYO) tarafından 23 Mart 2026 tarihinde Kamuyu Aydınlatma Platformu’na yapılan bildirimde bağlı ortaklık Mosalarko OJSC şirketindeki payların satılması hakkında hakkında açıklama yapıldı. 🔗 https://www.fortunetu - Instagram,0.4,1
+BIMAS.IS,2026-03-26 07:00:00,2026-03-26,BİM Birleşik Mağazalar'da (BIMAS) hisse devir bildirimi - CNBC-e,0.0,0
 AKBNK.IS,2026-03-25 07:00:00,2026-03-25,Akbank (AKBNK) temettü kararını açıkladı - CNBC-e,0.7,1
+ECILC.IS,2026-03-23 07:00:00,2026-03-23,"Eczacıbaşı Holding, Sanipak’ı 600 milyon dolara satıyor - Paratic Haber",0.0,0
+TCELL.IS,2026-03-18 07:00:00,2026-03-18,Turkcell (TCELL) 2026 yılı temettü kararını açıkladı - CNBC-e,0.7,1
 KCHOL.IS,2026-03-18 07:00:00,2026-03-18,Koç Holding (KCHOL) temettü tutarı ve tarihi netleşti - Paratic Haber,0.7,1
+TOASO.IS,2026-03-17 07:00:00,2026-03-17,Tofaş'tan temettü açıklaması - CNBC-e,0.7,1
+ECILC.IS,2026-03-16 07:00:00,2026-03-16,Borsa İstanbul: ECILC.E hisseleri için devre kesici devreye girdi - Investing.com Türkiye,0.0,0
+KRDMD.IS,2026-03-13 07:00:00,2026-03-13,Kardemir (KRDMD) 2025 yılına ilişkin temettü kararını açıkladı - Paratic Haber,0.7,1
+TRGYO.IS,2026-03-12 07:00:00,2026-03-12,"Torunlar GYO’nun karı 7,7 milyar TL’ye geriledi: Net karda yüzde 31'lik düşüş - CNBC-e",-0.4,0
+FROTO.IS,2026-03-12 07:00:00,2026-03-12,Ford (FROTO) genel kurulda onayladı: Ne kadar temettü verecek? - Paratic Haber,0.7,1
+SOKM.IS,2026-03-10 07:00:00,2026-03-10,Şok Marketler (SOKM) 2025 yılı 4. çeyrek bilançosunu açıkladı - CNBC-e,0.0,0
+FROTO.IS,2026-03-09 07:00:00,2026-03-09,2026’da hangi şirketler temettü ödeyecek? - Midas,0.7,1
+OYAKC.IS,2026-03-06 08:00:00,2026-03-06,Oyak Çimento (OYAKC) 2025 yılı temettü kararını açıkladı - Paratic Haber,0.7,1
+MPARK.IS,2026-03-06 08:00:00,2026-03-06,Medical Park (MPARK) 2025 4. çeyrek bilançosunu açıkladı - CNBC-e,0.0,0
+AKSA.IS,2026-03-06 08:00:00,2026-03-06,Aksa Akrilik (AKSA) Genel Kurulu Mart sonunda temettüye karar verecek - Paratic Haber,0.0,1
+AEFES.IS,2026-03-06 08:00:00,2026-03-06,Anadolu Efes’ten 2 milyar TL’lik temettü teklifi - Paratic Haber,0.7,1
+HEKTS.IS,2026-03-05 22:08:47,2026-03-05,HEKTAS - KAP Haberleri - 2026-03-05 tarihli - Bloomberght,0.0,1
+ENKAI.IS,2026-03-05 08:00:00,2026-03-05,"Enka İnşaat, temettü kararını duyurdu - Midas",0.7,1
+ENJSA.IS,2026-03-04 08:00:00,2026-03-04,Enerjisa Enerji (ENJSA) Hissesinde Hedef Fiyat ve Tavsiyeler - borsagundem.com.tr,0.3,0
+SAHOL.IS,2026-03-04 08:00:00,2026-03-04,SAHOL temettü müjdesini paylaştı! Mart’ta ödeyecek - Paratic Haber,0.7,1
+DOHOL.IS,2026-03-04 08:00:00,2026-03-04,"Günün öne çıkan gelişmeleri: ODINE, ARDYZ, CCOLA, DOHOL, HTTBT (4 Mart) - Midas",0.0,0
+ENJSA.IS,2026-03-03 08:00:00,2026-03-03,"Enerjisa Enerji A.Ş. (ENJSA), 2025 yılı 4. çeyrek bilançosunu açıkladı. - CNBC-e",0.0,0
+CCOLA.IS,2026-03-03 08:00:00,2026-03-03,Coca Cola (CCOLA) 2026 için temettü müjdesini verdi - Paratic Haber,0.7,1
+ENJSA.IS,2026-03-02 08:00:00,2026-03-02,Enerjisa (ENJSA) ne zaman ve ne kadar temettü dağıtacak? (2026) - platinonline.com,0.7,1
+ENJSA.IS,2026-03-02 08:00:00,2026-03-02,Enerjisa (ENJSA) Nisan’da temettü verecek - Paratic Haber,0.7,1
+DOAS.IS,2026-02-27 08:00:00,2026-02-27,"DOAS, temettü kararını duyurdu - Midas",0.7,1
+ALARK.IS,2026-02-25 08:00:00,2026-02-25,EPDK'dan Alarko Holding'e (ALARK) olumsuz yanıt - CNBC-e,0.0,0
 AKBNK.IS,2026-02-25 08:00:00,2026-02-25,"Akbank, temettü kararını duyurdu - Midas",0.7,1
+AKSA.IS,2026-02-21 08:00:00,2026-02-21,Borsada temettü rüzgarı: İki şirket daha kar payı dağıtma kararı aldı - CNBC-e,1.0,1
+AKSA.IS,2026-02-20 08:00:00,2026-02-20,Aksa Akrilik ne zaman ve ne kadar temettü dağıtacak? (2026) - platinonline.com,0.7,1
+AKSA.IS,2026-02-20 08:00:00,2026-02-20,Aksa Akrilik 2025’te net dönem karını yüzde 170 artırdı - Paratic Haber,0.0,0
+TOASO.IS,2026-02-18 08:00:00,2026-02-18,"Tofaş Otomobil temettü kararını açıkladı, Tofaş temettü 2026 ne kadar ve ne zaman dağıtılacak? - CNBC-e",0.7,1
+EUPWR.IS,2026-02-18 08:00:00,2026-02-18,Europower Enerji’nin 2025 net kârında yüzde 106 artış - Paratic Haber,0.3,0
+TAVHL.IS,2026-02-18 08:00:00,2026-02-18,"TAV Havalimanları (TAVHL) 2026 yılı temettü kararını açıkladı, TAVHL temettü 2026 ne kadar ve ne zaman dağıtılacak? - CNBC-e",0.7,1
+TOASO.IS,2026-02-17 08:00:00,2026-02-17,"Tofaş, temettü kararını duyurdu - Midas",0.7,1
+ECILC.IS,2026-02-13 08:00:00,2026-02-13,Eczacıbaşı İlaç’tan Sanofi hamlesi: 7 ruhsat için 3 milyon euro + 200 milyon TL’lik anlaşma - CNBC-e,0.5,0
+AHGAZ.IS,2026-02-12 08:00:00,2026-02-12,Bir İddia Borsayı Salladı: 90 Dakikada Servet El Değiştirdi - ParaMedya,0.0,0
+ENERY.IS,2026-02-09 08:00:00,2026-02-09,Geçtiğimiz hafta en çok geri alım yapan hisseler hangileri? - Midas,0.5,1
+TRGYO.IS,2026-02-02 08:00:00,2026-02-02,Torunlar GYO (TRGYO) Forum Kayseri AVM'yi satın aldı - CNBC-e,0.0,0
+DOHOL.IS,2026-01-22 08:00:00,2026-01-22,Doğan Holding’den (DOHOL) Karel için tahsisli artırım açıklaması - Paratic Haber,0.0,0
+BRSAN.IS,2026-01-13 08:00:00,2026-01-13,"13 Ocak 2026 Borusan Boru Sanayi (BRSAN) hisseleri neden yükseliyor... BRSAN kime air, faaliyet alanı ne - Odatv",0.0,0
+DOHOL.IS,2026-01-04 00:50:00,2026-01-04,"Yatırımcının iştahını kabartan hedef fiyat açıklaması; AYGAZ, TUPRS, DOAS, ASELS, DOHOL… - Ekonomim",0.075,0
+TOASO.IS,2026-01-03 08:00:00,2026-01-03,BIST:TOASO için SinerjiPortfoy tarafından TOASO Hisse Analiz Yorum - TradingView,0.0,0
+ENJSA.IS,2025-12-30 08:47:35,2025-12-30,"İş Yatırım 2026 temettü tahminlerini tek tek açıkladı; FROTO, DOAS, ASELS, BIMAS, ENJSA, ASTOR... - Ekonomim",0.18333333333333335,1
+ENJSA.IS,2025-12-24 18:23:58,2025-12-24,"İş Yatırım 2026 temettü beklentisini açıkladı; FROTO, DOAS, TUPRS, ANSGR, ENJSA, TOASO... - Ekonomim",0.22000000000000003,1
+ODAS.IS,2025-12-05 08:00:00,2025-12-05,Odaş Elektrik (ODAS) 2026 Görünümü: Enerji ve Maden... - Hisse.net,0.0,0
+TRMET.IS,2025-11-24 15:06:55,2025-11-24,"TRMET Hisse Grafiği, Fiyatı, Yorumu — BIST:TRMET - TradingView",0.0,0
+ECILC.IS,2025-11-21 08:00:00,2025-11-21,Borsa İstanbul'da son bir ayın en yüksek seviyelerine çıkan hisseler haberi - Borsa eşittir gündem,0.0,0
+AKSEN.IS,2025-10-31 07:00:00,2025-10-31,Aksa Enerji (AKSEN) hedef fiyatı yükseldi: Yüzde 81 potansiyel - Paratic Haber,0.0,0
+HEKTS.IS,2025-10-23 07:00:00,2025-10-23,Hektaş’tan (HEKTS) ortaklık görüşmesi açıklaması geldi - Paratic Haber,0.0,0
+TKFEN.IS,2025-10-04 07:00:00,2025-10-04,"Tekfen Holding'de hisse devri: Can Kültür'ün payı yüzde 42,8'e çıktı - CNBC-e",0.0,0
+TKFEN.IS,2025-10-03 07:00:00,2025-10-03,Tekfen Holding’de pay devri: Hisse çoğunluğu TMSF’ye geçti - Paratic Haber,0.0,0
+TKFEN.IS,2025-09-11 07:00:00,2025-09-11,Tekfen’den (TKFEN) Can Grubu'na Atanan Kayyumla İlgili Açıklama! - Paranın Yönü,0.0,0
+TKFEN.IS,2025-09-11 07:00:00,2025-09-11,TKFEN neden düşüyor? - Midas,0.0,0
+TRGYO.IS,2025-09-11 05:29:29,2025-09-11,Hisse başına defter değeri 'ın TORUNLAR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. – BIST:TRGYO - TradingView,0.0,0
+TRGYO.IS,2025-09-10 07:00:00,2025-09-10,Torunlar GYO (TRGYO) Yönetim Kurulu Başkanından hisse alış açıklaması - Rota Borsa,0.0,0
+DOHOL.IS,2025-09-01 07:00:00,2025-09-01,Eylül ayında hangi şirketler temettü ödeyecek? - Midas,0.7,1
+HEKTS.IS,2025-08-09 04:30:48,2025-08-09,Hisse başına defter değeri 'ın HEKTAŞ TİCARET T.A.Ş. – BIST:HEKTS - TradingView,0.0,0
+MPARK.IS,2025-08-01 07:00:00,2025-08-01,MLP Sağlık'ta yabancı ortak hisselerini sattı - Bloomberght,0.0,0
+ENJSA.IS,2025-07-31 08:12:58,2025-07-31,Hisse başına defter değeri 'ın ENERJİSA ENERJİ A.Ş. – BIST:ENJSA - TradingView,0.0,0
+ENERY.IS,2025-07-16 09:57:28,2025-07-16,Hisse başına maddi defter değeri 'ın Enerya Enerji A.S. – BIST:ENERY - TradingView,0.0,0
+AEFES.IS,2025-06-26 07:00:00,2025-06-26,"Anadolu Efes (AEFES) bedelsiz sermaye artırımı 2025 || Anadolu Efes hisse bölündü mü, düzetilmiş fiyatı ne kadar oldu? - Bigpara",0.6,1
+TRGYO.IS,2025-06-22 07:00:00,2025-06-22,Torunlar GYO (TRGYO) 2026 temettü tahmini - Rota Borsa,0.7,1
+ODAS.IS,2025-06-04 07:00:00,2025-06-04,ODAS neden yükseliyor? - Midas,0.0,0
+TRGYO.IS,2025-05-06 18:11:59,2025-05-06,Torunlar GYO (TRGYO) temettü teklifini duyurdu - Ekonomist,0.7,1
+ODAS.IS,2025-04-18 07:00:00,2025-04-18,KAP: ODAS [ ] ODAŞ ELEKTRİK ÜRETİM SANAYİ TİCARET A.Ş. Şirket Genel Bilgi Formu - TradingView,0.0,1
+TRGYO.IS,2025-04-11 07:00:00,2025-04-11,Torunlar GYO'dan (TRGYO) Hisse Alım Açıklaması - Paranın Yönü,0.0,0
+VESTL.IS,2025-03-28 05:07:52,2025-03-28,VESTL Hisse Senetleri ve Fiyatları | VESTEL ELEKTRONIK SANAYI VE TICARET A.S. - Bloomberght,0.0,0
+DOHOL.IS,2025-03-27 07:00:00,2025-03-27,2025’te hangi hisseler temettü verecek? - Midas,0.7,1
+AKSEN.IS,2025-03-25 10:14:25,2025-03-25,AKSEN Hisse Senetleri ve Fiyatları | AKSA ENERJI URETIM A.S. - Bloomberght,0.0,0
+AHGAZ.IS,2025-03-25 20:24:41,2025-03-25,AHGAZ Hisse Senetleri ve Fiyatları | AHLATCI DOGAL GAZ DAGITIM ENERJI VE YATIRIM A.S. - Bloomberght,0.0,0
+DOHOL.IS,2025-03-20 07:00:00,2025-03-20,"Doğan Holding’den 1,5 milyar TL’lik dev pay geri alım hamlesi! Genel Kurul’un onayına sunulacak... - Dünya Gazetesi",0.5,1
+ECILC.IS,2025-03-19 17:01:31,2025-03-19,"ECILC Hisse Senetleri ve Fiyatları | EIS ECZACIBASI ILAC, SINAI VE FINANSAL YATIRIMLAR SANAYI VE TICA - Bloomberght",0.0,0
+MPARK.IS,2025-03-19 20:59:42,2025-03-19,MPARK Hisse Senetleri ve Fiyatları | MLP SAGLIK HIZMETLERI A.S. - Bloomberght,0.0,0
+ENERY.IS,2025-03-12 07:00:00,2025-03-12,"Enerya Enerji (ENERY) 6106,89% bedelsiz sermaye artırımı nasıl gerçekleşecek? - Midas",0.6,1
+VESTL.IS,2025-02-14 08:00:00,2025-02-14,"SPK’den sermaye artırım onayı alan şirketler, VSNMD’den yeni alım, VESTL davasında karar: BIST şirketlerinden güncel haberler - Investing.com Türkiye",0.0,0
+TRGYO.IS,2025-02-05 08:00:00,2025-02-05,Torunlar GYO (TRGYO) hisseleri için yeni hedef fiyat ve temettü tahmini açıklandı! - Rota Borsa,1.0,1
+ODAS.IS,2025-01-03 08:00:00,2025-01-03,Odaş Elektrik (ODAS) hisse hedef fiyatı ve teknik analizi - Rota Borsa,0.0,0
+AKSEN.IS,2024-12-29 08:00:00,2024-12-29,BIST:AKSEN için tkolaytk tarafından Uzun vade Model Portföy hissesi AKSEN de %60 Kazanabilir miyiz?? - TradingView,0.0,0
+DOHOL.IS,2024-10-13 08:38:04,2024-10-13,Dogan Sirketler Grubu Holding A.S. Hisse Senedi Forumu (BIST:DOHOL) – TradingView Görüşleri - TradingView,0.0,0
+AKSEN.IS,2024-09-26 07:00:00,2024-09-26,Hisse Hedef Fiyatı 60 TL Olan Şirket 2030 Hedeflerini Paylaştı - Paratic Haber,0.0,0
+HEKTS.IS,2024-09-18 07:00:00,2024-09-18,"Hektaş (HEKTS) 233,20% Bedelli Sermaye Artırımı Nasıl Gerçekleşecek? - Midas",-0.5,1
+HEKTS.IS,2024-09-16 21:07:13,2024-09-16,HEKTAS - KAP Haberleri - 2024-09-16 tarihli - Bloomberght,0.0,1
+ECILC.IS,2024-09-10 07:00:00,2024-09-10,Son 10 Yıldır Düzenli Temettü Veren Hisseler (Şirketler) - Midas,0.7,1
+TKFEN.IS,2024-07-27 11:09:08,2024-07-27,Tekfen Holding Anonim Sirketi Hisse Senedi Forumu (BIST:TKFEN) – TradingView Görüşleri - TradingView,0.0,0
+AHGAZ.IS,2024-06-22 14:25:03,2024-06-22,Ahlatci Dogal Gaz Dagitim Enerji ve Yatirim AS Hisse Senedi Forumu (BIST:AHGAZ) – TradingView Görüşleri - TradingView,0.0,0
+TKFEN.IS,2024-06-13 03:51:09,2024-06-13,TEKFEN HOLDING A.S. - CNBC-e,0.0,0
+AKSEN.IS,2024-06-13 07:13:52,2024-06-13,"AKSEN hisse haberleri, veriler, raporları ve analizleri - CNBC-e",0.0,0
+SOKM.IS,2024-06-13 10:42:53,2024-06-13,Sok Marketler Ticaret AS Hisse Senedi Forumu (BIST:SOKM) – TradingView Görüşleri - TradingView,0.0,0
+MPARK.IS,2024-06-13 07:28:16,2024-06-13,MLP SAGLIK HIZMETLERI A.S. | MPARK - CNBC-e,0.0,0
+ECILC.IS,2024-06-06 07:00:00,2024-06-06,Eczacıbaşı Yatırım Holding ECZYT temettü ödeme tarihleri: Eczacıbaşı ECILC temettü ne zaman hesaplara yatacak? - Sabah,1.0,1
+ENJSA.IS,2024-06-06 10:23:39,2024-06-06,Enerjisa Enerji A.S. Hisse Senedi Forumu (BIST:ENJSA) – TradingView Görüşleri - TradingView,0.0,0
+VESTL.IS,2024-06-04 14:42:43,2024-06-04,VESTEL ELEKTRONİK SANAYİ VE TİCARET A.Ş. - TradingView,0.0,0
+HEKTS.IS,2024-05-29 11:02:32,2024-05-29,Hektas Ticaret T.A.S. Hisse Senedi Forumu (BIST:HEKTS) – TradingView Görüşleri - TradingView,0.0,0
+TRGYO.IS,2024-04-17 07:00:00,2024-04-17,Torunlar GYO (TRGYO) dev satışı açıkladı! - Rota Borsa,0.0,0
+ENJSA.IS,2024-04-16 07:00:00,2024-04-16,Enerjisa (ENJSA) temettü ödemeleri ne zaman yapılacak? - Yeni Şafak,0.7,1
+ENERY.IS,2024-02-10 20:12:38,2024-02-10,Enerya Enerji A.S. İstatistikler – BIST:ENERY - TradingView,0.0,0
+VESTL.IS,2024-02-06 08:00:00,2024-02-06,Vestel (VESTL) Neden Tavan Yaptı? - Midas,0.0,0
+VESTL.IS,2023-09-28 07:00:00,2023-09-28,'Helal şirketler' listesi güncellendi: 52 şirket katılım endeksinden çıkarıldı - Odatv,0.0,0
+ENERY.IS,2023-08-29 07:45:49,2023-08-29,ENERY Hisse Grafik Teknik Analiz - Enerya Enerjı Hissesi Verileri - Uzmanpara,0.0,0
+ENERY.IS,2023-08-23 10:47:58,2023-08-23,"ENERY Hisse Grafiği, Fiyatı, Yorumu — BIST:ENERY - TradingView",0.0,0
+ECILC.IS,2023-04-24 07:00:00,2023-04-24,Eczacıbaşı İlaç’tan Temettü Almak için Son Gün! - Midas,0.7,1
+EUPWR.IS,2023-04-20 13:42:06,2023-04-20,"EUPWR Hisse Grafiği, Fiyatı, Yorumu — BIST:EUPWR - TradingView",0.0,0
+ENJSA.IS,2023-04-11 07:00:00,2023-04-11,"Enerjisa, Hisse Başına 2,07 TL Temettü Ödeyecek - Midas",0.7,1
+DOHOL.IS,2023-04-06 07:00:00,2023-04-06,Doğan Holding ile Adilbey Holding birleşmesinde geri sayım - Ekonomim,0.0,0
+ENJSA.IS,2023-02-24 08:00:00,2023-02-24,Enerjisa Temettü Ödeme Tarihi (2023) ENJSA Temettü Verimi ve Geçmişi - Midas,0.7,1
+AHGAZ.IS,2022-12-22 12:59:35,2022-12-22,"AHGAZ Hisse Grafiği, Fiyatı, Yorumu — BIST:AHGAZ - TradingView",0.0,0
+AHGAZ.IS,2022-12-20 08:00:00,2022-12-20,"Ahlatçı doğalgaz halka arz sonuçları açıklandı mı, ne zaman açıklanacak? AHGAZ Ahlatçı doğalgaz borsada ne zaman işlem görecek? - Sabah",0.0,0
+AHGAZ.IS,2022-12-10 08:00:00,2022-12-10,Ahlatcı Doğalgaz Halka Arzı Hakkında Bilmen Gereken Her Şey! - Midas,0.0,0
+HEKTS.IS,2022-11-19 08:00:00,2022-11-19,Sasa neden düştü? SASA hisse senedinin piyasa değeri ne oldu? - Küçük Saat | Adana Haberleri,0.0,0
+ODAS.IS,2022-11-15 08:00:00,2022-11-15,"HALKB, ZOREN ve ODAS Teknik İncelemesi - Investing.com Türkiye",0.0,0
+HEKTS.IS,2022-09-15 11:36:52,2022-09-15,HEKTAŞ TİCARET T.A.Ş. Temettü – BIST:HEKTS - TradingView,0.7,1
+MPARK.IS,2022-06-09 07:00:00,2022-06-09,Türk Tuborg Temettü Dağıtma Kararı Aldı - Midas,0.7,1
+AKSEN.IS,2021-04-23 07:17:02,2021-04-23,AKSA ENERJİ ÜRETİM A.Ş. Mali Tablolar – BIST:AKSEN - TradingView,0.0,0
+ODAS.IS,2021-04-17 10:24:07,2021-04-17,ODAŞ ELEKTRİK ÜRETİM SANAYİ TİCARET A.Ş. Mali Tablolar – BIST:ODAS - TradingView,0.0,0
+TRGYO.IS,2021-03-29 12:23:15,2021-03-29,TORUNLAR GAYRİMENKUL YATIRIM ORTAKLIĞI A.Ş. Mali Tablolar – BIST:TRGYO - TradingView,0.0,0
+SOKM.IS,2021-03-28 03:59:36,2021-03-28,ŞOK MARKETLER TİCARET A.Ş. Mali Tablolar – BIST:SOKM - TradingView,0.0,0
+MPARK.IS,2021-03-28 14:53:09,2021-03-28,MLP SAĞLIK HİZMETLERİ A.Ş. Mali Tablolar – BIST:MPARK - TradingView,0.0,0
+ECILC.IS,2021-03-24 22:31:49,2021-03-24,EİS ECZACIBAŞI İLAÇ SINAİ VE FİNANSAL YATIRIMLAR SANAYİ VE TİCARET A.Ş. Mali Tablolar – BIST:ECILC - TradingView,0.0,0
+DOHOL.IS,2021-03-02 08:00:00,2021-03-02,"Borsa İstanbul, DOHOL ve KRDMD grafik yorumları: Normalleşme süreci - İndigo Dergisi",0.0,0
+TKFEN.IS,2020-01-31 06:08:33,2020-01-31,TKFEN Hisse Grafik Teknik Analiz - Tekfen Holdıng Hissesi Verileri - Uzmanpara,0.0,0
+AKSEN.IS,2020-01-30 11:50:16,2020-01-30,AKSEN Hisse Grafik Teknik Analiz - Aksa Enerjı Hissesi Verileri - Uzmanpara,0.0,0
+DOHOL.IS,2020-01-30 20:54:00,2020-01-30,DOHOL Hisse Grafik Teknik Analiz - Dogan Holdıng Hissesi Verileri - Uzmanpara,0.0,0
+SOKM.IS,2020-01-29 19:52:03,2020-01-29,SOKM Hisse Grafik Teknik Analiz - Sok Marketler Tıcaret Hissesi Verileri - Uzmanpara,0.0,0
+ECILC.IS,2020-01-29 20:37:46,2020-01-29,ECILC Hisse Grafik Teknik Analiz - Eczacıbası Ilac Hissesi Verileri - Uzmanpara,0.0,0
+TRGYO.IS,2020-01-23 10:26:18,2020-01-23,TRGYO Hisse Grafik Teknik Analiz - Torunlar Gmyo Hissesi Verileri - Uzmanpara,0.0,0
+SOKM.IS,2018-05-19 01:52:27,2018-05-19,"SOKM Hisse Grafiği, Fiyatı, Yorumu — BIST:SOKM - TradingView",0.0,0
+SOKM.IS,2018-05-18 17:45:53,2018-05-18,ŞOK MARKETLER TİCARET A.Ş. (BIST):SOKM Teknik Analizi - TradingView,0.0,0
+MPARK.IS,2018-03-25 16:03:02,2018-03-25,MLP SAĞLIK HİZMETLERİ A.Ş. (BIST):MPARK Teknik Analizi - TradingView,0.0,0
+AKSEN.IS,2018-03-17 10:40:31,2018-03-17,AKSA ENERJİ ÜRETİM A.Ş. (BIST):AKSEN Teknik Analizi - TradingView,0.0,0
+MPARK.IS,2018-02-26 09:49:38,2018-02-26,"MPARK Hisse Grafiği, Fiyatı, Yorumu — BIST:MPARK - TradingView",0.0,0
+DOHOL.IS,2018-02-21 10:12:47,2018-02-21,DOĞAN ŞİRKETLER GRUBU HOLDİNG A.Ş. (BIST):DOHOL Teknik Analizi - TradingView,0.0,0
+TRGYO.IS,2017-08-08 07:33:23,2017-08-08,"TRGYO Hisse Grafiği, Fiyatı, Yorumu — BIST:TRGYO - TradingView",0.0,0
+HEKTS.IS,2017-08-01 09:42:59,2017-08-01,"HEKTS Hisse Grafiği, Fiyatı, Yorumu — BIST:HEKTS - TradingView",0.0,0
+ECILC.IS,2017-07-24 07:37:31,2017-07-24,"ECILC Hisse Grafiği, Fiyatı, Yorumu — BIST:ECILC - TradingView",0.0,0
+ODAS.IS,2017-07-24 16:06:56,2017-07-24,"ODAS Hisse Grafiği, Fiyatı, Yorumu — BIST:ODAS - TradingView",0.0,0
+DOHOL.IS,2017-07-20 02:32:43,2017-07-20,"DOHOL Hisse Grafiği, Fiyatı, Yorumu — BIST:DOHOL - TradingView",0.0,0
+AKSEN.IS,2017-07-20 20:55:42,2017-07-20,"AKSEN Hisse Grafiği, Fiyatı, Yorumu — BIST:AKSEN - TradingView",0.0,0
