@@ -148,7 +148,7 @@ def run_pipeline(
     feat_df = build_price_features(stocks_df, bench_df)
 
     settle_predictions(stocks_df, bench_df)
-    _, yesterday_scorecard = evaluate_yesterday_picks(stocks_df)
+    _, yesterday_scorecard = evaluate_yesterday_picks(stocks_df, bench_df=bench_df)
 
     news_df = fetch_stock_news(tickers=symbols)
     macro_df = fetch_macro_news()
