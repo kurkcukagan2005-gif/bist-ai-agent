@@ -21,6 +21,7 @@ from src.evaluate import (
 )
 from src.features import (
     FEATURE_COLS,
+    attach_historical_news_and_macro,
     attach_latest_news_and_macro,
     build_price_features,
 )
@@ -33,6 +34,8 @@ from src.scorecard import (
     evaluate_yesterday_picks,
     record_evening_picks,
 )
+from src.portfolio import allocate_positions
+from src.notifier import write_daily_report
 
 
 def append_news_history(
@@ -150,14 +153,26 @@ def run_pipeline(
     news_df = fetch_stock_news(tickers=symbols)
     macro_df = fetch_macro_news()
 
-    append_news_history(
+    news_history_df = append_news_history(
         news_df, "data/news_history.csv", dedup_cols=["symbol", "title", "date"]
     )
-    append_news_history(
+    macro_history_df = append_news_history(
         macro_df, "data/macro_history.csv", dedup_cols=["title", "date"]
     )
+    feat_df = attach_historical_news_and_macro(
+        feat_df=feat_df,
+        news_history_df=news_history_df,
+        macro_history_df=macro_history_df,
+        lookback_days=5,
+    )
+    feat_df["_next_rel_ret"] = feat_df.groupby("symbol")["rel_ret_1d"].shift(-1)
 
-    wf_df = run_walk_forward(feat_df, FEATURE_COLS) if run_wf else pd.DataFrame()
+    bounded_top_k = max(1, min(top_k, 10))
+    wf_df = (
+        run_walk_forward(feat_df, FEATURE_COLS, top_k=bounded_top_k)
+        if run_wf
+        else pd.DataFrame()
+    )
     model = train_latest_model(feat_df, FEATURE_COLS, recent_years=3)
     save_model_artifacts(model, FEATURE_COLS, wf_df)
 
@@ -173,7 +188,7 @@ def run_pipeline(
     live_enriched["prob_up_t1"] = model.predict_proba(live_enriched[FEATURE_COLS])[:, 1]
     live_enriched = live_enriched.sort_values("prob_up_t1", ascending=False)
 
-    top_df = live_enriched.head(max(1, min(top_k, 10)))
+    top_df = live_enriched.head(bounded_top_k)
     macro_note = build_macro_context_note(macro_df, latest_date)
 
     signals = []
@@ -199,6 +214,14 @@ def run_pipeline(
     record_evening_picks(signals, as_of_str, top_n=min(5, len(signals)))
     realized_summary = summarize_realized_performance()
 
+    portfolio_plan = allocate_positions(
+        signals=signals,
+        features_df=live_enriched,
+        min_prob=0.40,
+        max_weight=0.25,
+        max_positions=5,
+    )
+
     payload = {
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "as_of_date": as_of_str,
@@ -209,6 +232,7 @@ def run_pipeline(
         "macro_context": macro_note,
         "yesterday_scorecard": yesterday_scorecard,
         "realized_performance": realized_summary,
+        "portfolio_plan": portfolio_plan,
         "walk_forward_summary": {
             "windows_count": int(len(wf_df)),
             "mean_roc_auc": (
@@ -226,18 +250,5 @@ def run_pipeline(
     out_path.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8"
     )
+    write_daily_report(payload)
     return payload
-
-
-if __name__ == "__main__":
-    result = run_pipeline()
-    print(f"Tarih: {result['as_of_date']} | Makro: {result['macro_context']}")
-    print("Dünkü Tahmin Karnesi:")
-    for line in result["yesterday_scorecard"]:
-        print(f"  * {line}")
-    print(f"Yarın (T+1) İçin Öne Çıkan İlk {result['top_k']} Hisse:")
-    for idx, item in enumerate(result["signals"], start=1):
-        print(
-            f"  {idx}. {item['symbol']}: prob_up_t1={item['prob_up_t1']:.2f} | "
-            f"KAP={item['has_kap_event']} | sent={item['news_sentiment']:+.2f} | {item['commentary']}"
-        )

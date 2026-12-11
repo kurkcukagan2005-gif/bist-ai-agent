@@ -30,8 +30,9 @@ POS_KEYWORDS: dict[str, float] = {
     "temettü": 0.7,
     "bedelsiz": 0.6,
     "geri alım": 0.5,
-    "kar": 0.4,
+    "net kâr": 0.5,
     "kâr": 0.4,
+    "kar": 0.4,
     "büyüme": 0.4,
     "rekor": 0.6,
     "yatırım": 0.4,
@@ -39,6 +40,8 @@ POS_KEYWORDS: dict[str, float] = {
     "artış": 0.3,
     "hedef fiyat": 0.3,
     "alımda": 0.4,
+    "ihracat": 0.4,
+    "kapasite artışı": 0.5,
 }
 
 NEG_KEYWORDS: dict[str, float] = {
@@ -46,6 +49,7 @@ NEG_KEYWORDS: dict[str, float] = {
     "ceza": -0.7,
     "soruşturma": -0.7,
     "iptal": -0.6,
+    "geri çekildi": -0.6,
     "düşüş": -0.4,
     "azalış": -0.4,
     "bedelli": -0.5,
@@ -54,6 +58,8 @@ NEG_KEYWORDS: dict[str, float] = {
     "grev": -0.6,
     "durdurma": -0.6,
     "satışta": -0.4,
+    "kâr düşüşü": -0.6,
+    "zarar açıkladı": -0.7,
 }
 
 KAP_KEYWORDS: list[str] = [
@@ -67,6 +73,8 @@ KAP_KEYWORDS: list[str] = [
     "geri alım",
     "finansal rapor",
     "genel kurul",
+    "vbap",
+    "sermaye artırımı",
 ]
 
 MACRO_QUERIES: list[str] = [
@@ -79,10 +87,12 @@ MACRO_POS_TERMS: dict[str, float] = {
     "faiz indirimi": 0.6,
     "gevşeme": 0.4,
     "beklentinin altında": 0.4,
+    "beklenti altı": 0.4,
     "toparlandı": 0.4,
     "yükseldi": 0.3,
     "iyileşme": 0.4,
     "destek": 0.3,
+    "cds geriledi": 0.5,
 }
 
 MACRO_NEG_TERMS: dict[str, float] = {
@@ -93,9 +103,11 @@ MACRO_NEG_TERMS: dict[str, float] = {
     "şahin": -0.5,
     "enflasyon yüksek": -0.4,
     "beklentiyi aş": -0.4,
+    "beklenti üzeri": -0.4,
     "satış baskısı": -0.5,
     "geriledi": -0.3,
     "riskten kaçış": -0.5,
+    "cds yükseldi": -0.5,
 }
 
 
@@ -104,15 +116,42 @@ def _clean_text(text: str) -> str:
 
 
 def _parse_rss_entries(rss_url: str, max_items: int = 25) -> list[tuple[datetime, str]]:
-    feed = feedparser.parse(rss_url)
+    try:
+        feed = feedparser.parse(rss_url)
+    except Exception:
+        return []
+
     parsed: list[tuple[datetime, str]] = []
-    for entry in feed.entries[:max_items]:
+    entries = getattr(feed, "entries", None) or []
+    for entry in entries[:max_items]:
         title = _clean_text(entry.get("title", ""))
         published = entry.get("published_parsed")
         if not published or not title:
             continue
-        parsed.append((datetime(*published[:6]), title))
+        try:
+            parsed.append((datetime(*published[:6]), title))
+        except Exception:
+            continue
     return parsed
+
+
+def _extract_symbol_df(raw: pd.DataFrame, symbol: str) -> pd.DataFrame | None:
+    if raw is None or raw.empty:
+        return None
+    if isinstance(raw.columns, pd.MultiIndex):
+        level_0 = raw.columns.get_level_values(0)
+        if symbol not in level_0:
+            return None
+        df = raw[symbol].copy()
+    else:
+        df = raw.copy()
+    if "Close" not in df.columns:
+        return None
+    df = df.dropna(subset=["Close"]).copy()
+    if df.empty:
+        return None
+    df.index = pd.to_datetime(df.index).tz_localize(None)
+    return df.sort_index()
 
 
 def load_universe(universe_path: str | Path = "data/bist_universe.json") -> list[str]:
@@ -123,7 +162,9 @@ def load_universe(universe_path: str | Path = "data/bist_universe.json") -> list
         tickers = data.get("tickers", [])
         if tickers:
             normalized = [
-                str(t).strip().upper() if str(t).strip().upper().endswith(".IS") else f"{str(t).strip().upper()}.IS"
+                str(t).strip().upper()
+                if str(t).strip().upper().endswith(".IS")
+                else f"{str(t).strip().upper()}.IS"
                 for t in tickers
                 if str(t).strip()
             ]
@@ -142,29 +183,28 @@ def filter_liquid_candidates(
     if len(clean_tickers) <= max_candidates:
         return clean_tickers
 
-    raw = yf.download(
-        tickers=clean_tickers,
-        period="1mo",
-        interval="1d",
-        group_by="ticker",
-        auto_adjust=True,
-        progress=False,
-        threads=True,
-    )
+    try:
+        raw = yf.download(
+            tickers=clean_tickers,
+            period="1mo",
+            interval="1d",
+            group_by="ticker",
+            auto_adjust=True,
+            progress=False,
+            threads=True,
+        )
+    except Exception:
+        return clean_tickers[:max_candidates]
 
-    if raw.empty:
+    if raw is None or raw.empty:
         return clean_tickers[:max_candidates]
 
     scores: list[tuple[str, float]] = []
     for sym in clean_tickers:
         try:
-            if isinstance(raw.columns, pd.MultiIndex):
-                if sym not in raw.columns.get_level_values(0):
-                    continue
-                df = raw[sym].copy()
-            else:
-                df = raw.copy()
-
+            df = _extract_symbol_df(raw, sym)
+            if df is None or "Volume" not in df.columns:
+                continue
             df = df.dropna(subset=["Close", "Volume"])
             if len(df) < 10:
                 continue
@@ -204,15 +244,14 @@ def fetch_ohlcv(
         threads=True,
     )
 
-    if raw.empty:
+    if raw is None or raw.empty:
         raise RuntimeError("yfinance üzerinden OHLCV verisi çekilemedi.")
 
     stock_frames: list[pd.DataFrame] = []
     for sym in symbols:
-        if sym not in raw.columns.get_level_values(0):
+        df_sym = _extract_symbol_df(raw, sym)
+        if df_sym is None:
             continue
-        df_sym = raw[sym].dropna(subset=["Close"]).copy()
-        df_sym.index = pd.to_datetime(df_sym.index).tz_localize(None)
         df_sym["symbol"] = sym
         stock_frames.append(df_sym)
 
@@ -221,9 +260,9 @@ def fetch_ohlcv(
 
     stocks_df = pd.concat(stock_frames).sort_index()
 
-    bench_df = raw[benchmark].dropna(subset=["Close"]).copy()
-    bench_df.index = pd.to_datetime(bench_df.index).tz_localize(None)
-    bench_df = bench_df.sort_index()
+    bench_df = _extract_symbol_df(raw, benchmark)
+    if bench_df is None:
+        raise RuntimeError(f"Benchmark ({benchmark}) için geçerli OHLCV satırı bulunamadı.")
 
     return stocks_df, bench_df
 

@@ -15,11 +15,16 @@ def build_classifier(random_state: int = 42) -> LGBMClassifier:
         n_estimators=200,
         learning_rate=0.03,
         num_leaves=15,
+        min_child_samples=50,
+        subsample=0.8,
+        subsample_freq=1,
+        colsample_bytree=0.8,
+        reg_alpha=0.1,
+        reg_lambda=1.0,
         subsample_for_bin=5000,
         random_state=random_state,
         verbose=-1,
     )
-
 
 def run_walk_forward(
     df: pd.DataFrame,
@@ -27,8 +32,9 @@ def run_walk_forward(
     train_days: int = 504,
     test_days: int = 63,
     step_days: int = 63,
+    top_k: int = 10,
 ) -> pd.DataFrame:
-    """Gelecek sızıntısı olmadan kayan pencere walk-forward metriklerini üretir."""
+    """Gelecek sızıntısı olmadan kayan pencere walk-forward ve Top-K metriklerini üretir."""
     labeled = df.dropna(subset=["target"]).sort_index()
     unique_dates = np.sort(labeled.index.unique())
     results: list[dict] = []
@@ -41,7 +47,7 @@ def run_walk_forward(
         ]
 
         tr = labeled[labeled.index.isin(train_dates)]
-        te = labeled[labeled.index.isin(test_dates)]
+        te = labeled[labeled.index.isin(test_dates)].copy()
 
         if tr["target"].nunique() < 2 or te["target"].nunique() < 2:
             start_idx += step_days
@@ -50,6 +56,28 @@ def run_walk_forward(
         clf = build_classifier()
         clf.fit(tr[feature_cols], tr["target"])
         probs = clf.predict_proba(te[feature_cols])[:, 1]
+        te = te.assign(_prob=probs)
+
+        top_picks = (
+            te.sort_values("_prob", ascending=False)
+            .groupby(level=0)
+            .head(max(1, min(top_k, 10)))
+        )
+        top_k_hit = float(top_picks["target"].mean()) if not top_picks.empty else np.nan
+        if "rel_ret_1d" in top_picks.columns:
+            # rel_ret_1d T günü fazla getirisi; bir sonraki gün için shift(-1) varsa onu alalım
+            if "_next_rel_ret" in te.columns:
+                top_k_ret = float(
+                    te.sort_values("_prob", ascending=False)
+                    .groupby(level=0)
+                    .head(max(1, min(top_k, 10)))["_next_rel_ret"]
+                    .mean()
+                    * 100.0
+                )
+            else:
+                top_k_ret = np.nan
+        else:
+            top_k_ret = np.nan
 
         results.append(
             {
@@ -58,6 +86,10 @@ def run_walk_forward(
                 "rows": int(len(te)),
                 "roc_auc": round(float(roc_auc_score(te["target"], probs)), 4),
                 "brier": round(float(brier_score_loss(te["target"], probs)), 4),
+                "top_k_hit_rate": round(top_k_hit, 4) if pd.notna(top_k_hit) else None,
+                "top_k_mean_next_rel_ret_pct": (
+                    round(top_k_ret, 3) if pd.notna(top_k_ret) else None
+                ),
             }
         )
         start_idx += step_days
@@ -100,6 +132,18 @@ def save_model_artifacts(
         "windows_count": int(len(wf_df)),
         "mean_roc_auc": round(float(wf_df["roc_auc"].mean()), 4) if not wf_df.empty else None,
         "mean_brier": round(float(wf_df["brier"].mean()), 4) if not wf_df.empty else None,
+        "mean_top_k_hit_rate": (
+            round(float(wf_df["top_k_hit_rate"].dropna().mean()), 4)
+            if not wf_df.empty and "top_k_hit_rate" in wf_df.columns and wf_df["top_k_hit_rate"].notna().any()
+            else None
+        ),
+        "mean_top_k_next_rel_ret_pct": (
+            round(float(wf_df["top_k_mean_next_rel_ret_pct"].dropna().mean()), 3)
+            if not wf_df.empty
+            and "top_k_mean_next_rel_ret_pct" in wf_df.columns
+            and wf_df["top_k_mean_next_rel_ret_pct"].notna().any()
+            else None
+        ),
         "windows": wf_df.to_dict(orient="records") if not wf_df.empty else [],
     }
     s_path.write_text(json.dumps(summary, ensure_ascii=False, indent=2), encoding="utf-8")

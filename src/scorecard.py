@@ -21,25 +21,24 @@ def record_evening_picks(
     if not selected and sorted_sigs:
         selected = sorted_sigs[:top_n]
 
-    rows = []
-    for rank, item in enumerate(selected, start=1):
-        rows.append(
-            {
-                "signal_date": as_of_date,
-                "rank": rank,
-                "symbol": item["symbol"],
-                "ref_close": item["close"],
-                "prob_up_t1": item["prob_up_t1"],
-                "news_sentiment": item["news_sentiment"],
-                "has_kap_event": item["has_kap_event"],
-                "macro_sentiment": item["macro_sentiment"],
-                "target_date": np.nan,
-                "intraday_high": np.nan,
-                "next_close": np.nan,
-                "max_intraday_up_pct": np.nan,
-                "close_ret_pct": np.nan,
-            }
-        )
+    rows = [
+        {
+            "signal_date": as_of_date,
+            "rank": rank,
+            "symbol": item["symbol"],
+            "ref_close": item["close"],
+            "prob_up_t1": item["prob_up_t1"],
+            "news_sentiment": item["news_sentiment"],
+            "has_kap_event": item["has_kap_event"],
+            "macro_sentiment": item["macro_sentiment"],
+            "target_date": np.nan,
+            "intraday_high": np.nan,
+            "next_close": np.nan,
+            "max_intraday_up_pct": np.nan,
+            "close_ret_pct": np.nan,
+        }
+        for rank, item in enumerate(selected, start=1)
+    ]
 
     new_df = pd.DataFrame(rows)
     if path.exists() and path.stat().st_size > 0:
@@ -64,16 +63,20 @@ def evaluate_yesterday_picks(
         return pd.DataFrame(), ["Henüz değerlendirilecek geçmiş akşam tahmini bulunmuyor."]
 
     df = pd.read_csv(path)
+    if df.empty or stocks_df.empty:
+        return df, ["Bugün için sonuçlanan dünkü tahmin kaydı henüz oluşmadı."]
+
     lines: list[str] = []
 
     for sym, grp in stocks_df.groupby("symbol"):
         g = grp.sort_index()
+        g = g[~g.index.duplicated(keep="last")]
         dates = list(g.index)
-        date_to_pos = {d: i for i, d in enumerate(dates)}
+        date_to_pos = {pd.Timestamp(d).normalize(): i for i, d in enumerate(dates)}
 
         mask = (df["symbol"] == sym) & (df["max_intraday_up_pct"].isna())
         for idx in df[mask].index:
-            sig_d = pd.Timestamp(df.loc[idx, "signal_date"])
+            sig_d = pd.Timestamp(df.loc[idx, "signal_date"]).normalize()
             if sig_d not in date_to_pos:
                 continue
             pos = date_to_pos[sig_d]
@@ -91,7 +94,7 @@ def evaluate_yesterday_picks(
             max_up_pct = ((day_high - ref_close) / (ref_close + 1e-9)) * 100.0
             close_pct = ((next_close - ref_close) / (ref_close + 1e-9)) * 100.0
 
-            df.loc[idx, "target_date"] = str(next_d.date())
+            df.loc[idx, "target_date"] = str(pd.Timestamp(next_d).date())
             df.loc[idx, "intraday_high"] = round(day_high, 2)
             df.loc[idx, "next_close"] = round(next_close, 2)
             df.loc[idx, "max_intraday_up_pct"] = round(max_up_pct, 2)
