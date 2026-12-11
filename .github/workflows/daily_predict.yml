@@ -2,7 +2,7 @@ name: Daily BIST T+1 Signal & Scorecard
 
 on:
   schedule:
-    # Her işlem gününden önce akşam 21:00 TSİ (UTC+3) = 18:00 UTC (Pzt-Cuma)
+    # Her işlem günü akşam 21:00 TSİ (UTC+3) = 18:00 UTC (Pzt-Cuma)
     - cron: "0 18 * * 1-5"
   workflow_dispatch: {}
 
@@ -39,5 +39,6 @@ jobs:
             echo "Degisiklik yok, commit atlandi."
           else
             git commit -m "chore: daily BIST signal & scorecard update ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git pull --rebase origin main
             git push
           fi
